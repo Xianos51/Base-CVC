@@ -1,0 +1,252 @@
+[
+  {
+    "id": "M11-Q01",
+    "module_id": "M11",
+    "official_ids": [
+      "S8.B-B8",
+      "S8.B-B8-1",
+      "S8.B-B8-2",
+      "S8.B-B11",
+      "S8.D-D1",
+      "S8.D-D1-1",
+      "S8.D-D1-2",
+      "S8.D-D2",
+      "S8.D-D2-1",
+      "S8.D-D2-2",
+      "S8.D-D2-3"
+    ],
+    "calculator_ids": [
+      "CALC-42",
+      "CALC-43"
+    ],
+    "case_ids": [
+      "CASE-02",
+      "CASE-05"
+    ],
+    "domain": "Régulation",
+    "difficulty": "découverte",
+    "prompt": "En analyse EXE, pour le thème « Capteurs et actionneurs » du module M11, quelle démarche est la plus défendable ?",
+    "options": [
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Capteurs et actionneurs », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M11-Q02",
+    "module_id": "M11",
+    "official_ids": [
+      "S8.B-B8",
+      "S8.B-B8-1",
+      "S8.B-B8-2",
+      "S8.B-B11",
+      "S8.D-D1",
+      "S8.D-D1-1",
+      "S8.D-D1-2",
+      "S8.D-D2",
+      "S8.D-D2-1",
+      "S8.D-D2-2",
+      "S8.D-D2-3"
+    ],
+    "calculator_ids": [
+      "CALC-42",
+      "CALC-43"
+    ],
+    "case_ids": [
+      "CASE-02",
+      "CASE-05"
+    ],
+    "domain": "Régulation",
+    "difficulty": "découverte",
+    "prompt": "Dans une note de calcul, pour le thème « Boucles et régulation PID » du module M11, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Boucles et régulation PID », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M11-Q03",
+    "module_id": "M11",
+    "official_ids": [
+      "S8.B-B8",
+      "S8.B-B8-1",
+      "S8.B-B8-2",
+      "S8.B-B11",
+      "S8.D-D1",
+      "S8.D-D1-1",
+      "S8.D-D1-2",
+      "S8.D-D2",
+      "S8.D-D2-1",
+      "S8.D-D2-2",
+      "S8.D-D2-3"
+    ],
+    "calculator_ids": [
+      "CALC-42",
+      "CALC-43"
+    ],
+    "case_ids": [
+      "CASE-02",
+      "CASE-05"
+    ],
+    "domain": "Régulation",
+    "difficulty": "découverte",
+    "prompt": "En visa ou pendant les essais, pour le thème « Listes de points et analyse fonctionnelle » du module M11, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Listes de points et analyse fonctionnelle », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M11-Q04",
+    "module_id": "M11",
+    "official_ids": [
+      "S8.B-B8",
+      "S8.B-B8-1",
+      "S8.B-B8-2",
+      "S8.B-B11",
+      "S8.D-D1",
+      "S8.D-D1-1",
+      "S8.D-D1-2",
+      "S8.D-D2",
+      "S8.D-D2-1",
+      "S8.D-D2-2",
+      "S8.D-D2-3"
+    ],
+    "calculator_ids": [
+      "CALC-42",
+      "CALC-43"
+    ],
+    "case_ids": [
+      "CASE-02",
+      "CASE-05"
+    ],
+    "domain": "Régulation",
+    "difficulty": "application",
+    "prompt": "En analyse EXE, pour le thème « Supervision, alarmes et tendances » du module M11, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Supervision, alarmes et tendances », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M11-Q05",
+    "module_id": "M11",
+    "official_ids": [
+      "S8.B-B8",
+      "S8.B-B8-1",
+      "S8.B-B8-2",
+      "S8.B-B11",
+      "S8.D-D1",
+      "S8.D-D1-1",
+      "S8.D-D1-2",
+      "S8.D-D2",
+      "S8.D-D2-1",
+      "S8.D-D2-2",
+      "S8.D-D2-3"
+    ],
+    "calculator_ids": [
+      "CALC-42",
+      "CALC-43"
+    ],
+    "case_ids": [
+      "CASE-02",
+      "CASE-05"
+    ],
+    "domain": "Régulation",
+    "difficulty": "application",
+    "prompt": "Dans une note de calcul, pour le thème « Protocoles et interopérabilité » du module M11, quelle démarche est la plus défendable ?",
+    "options": [
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Protocoles et interopérabilité », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  }
+]

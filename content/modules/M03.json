@@ -1,0 +1,252 @@
+{
+  "id": "M03",
+  "module_id": "M03",
+  "title_fr": "Hydraulique",
+  "status": "approfondi",
+  "domain": "Hydraulique",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à débit, diamètre et vitesse.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.A-A3",
+    "S8.B-B4",
+    "S8.B-B4-1"
+  ],
+  "prerequisite_ids": [
+    "M02"
+  ],
+  "calculator_ids": [
+    "CALC-07",
+    "CALC-08",
+    "CALC-09",
+    "CALC-10",
+    "CALC-11",
+    "CALC-12",
+    "CALC-13",
+    "CALC-14",
+    "CALC-15",
+    "CALC-16",
+    "CALC-18"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-06"
+  ],
+  "sections": [
+    {
+      "id": "M03-S1",
+      "title": "Débit, diamètre et vitesse",
+      "summary": "Cette séquence replace « Débit, diamètre et vitesse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Débit, diamètre et vitesse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S2",
+      "title": "Reynolds et régime d’écoulement",
+      "summary": "Cette séquence replace « Reynolds et régime d’écoulement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-08 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Reynolds et régime d’écoulement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S3",
+      "title": "Darcy et Colebrook",
+      "summary": "Cette séquence replace « Darcy et Colebrook » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-09 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Darcy et Colebrook », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S4",
+      "title": "Pertes singulières",
+      "summary": "Cette séquence replace « Pertes singulières » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-10 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Pertes singulières », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S5",
+      "title": "Réseaux série et parallèle",
+      "summary": "Cette séquence replace « Réseaux série et parallèle » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-11 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Réseaux série et parallèle », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S6",
+      "title": "Pompe, HMT et point de fonctionnement",
+      "summary": "Cette séquence replace « Pompe, HMT et point de fonctionnement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-12 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Pompe, HMT et point de fonctionnement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S7",
+      "title": "NPSH et cavitation",
+      "summary": "Cette séquence replace « NPSH et cavitation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-13 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « NPSH et cavitation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S8",
+      "title": "Vase d’expansion et sécurité",
+      "summary": "Cette séquence replace « Vase d’expansion et sécurité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-14 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Vase d’expansion et sécurité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M03-S9",
+      "title": "Vannes Kv et équilibrage",
+      "summary": "Cette séquence replace « Vannes Kv et équilibrage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-15 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Vannes Kv et équilibrage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M03-EX1",
+      "title": "Exemple synthétique : Débit, diamètre et vitesse",
+      "statement": "Un dossier pédagogique demande de vérifier débit, diamètre et vitesse avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M03-EX2",
+      "title": "Exemple synthétique : Reynolds et régime d’écoulement",
+      "statement": "Un dossier pédagogique demande de vérifier reynolds et régime d’écoulement avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M03-Q01",
+    "M03-Q02",
+    "M03-Q03",
+    "M03-Q04",
+    "M03-Q05",
+    "M03-Q06",
+    "M03-Q07",
+    "M03-Q08",
+    "M03-Q09",
+    "M03-Q10",
+    "M03-Q11",
+    "M03-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

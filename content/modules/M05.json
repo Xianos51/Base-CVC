@@ -1,0 +1,206 @@
+{
+  "id": "M05",
+  "module_id": "M05",
+  "title_fr": "Aéraulique",
+  "status": "approfondi",
+  "domain": "Aéraulique",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à gaines circulaires et rectangulaires.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.B-B4-2",
+    "S8.A-A3"
+  ],
+  "prerequisite_ids": [
+    "M03"
+  ],
+  "calculator_ids": [
+    "CALC-19",
+    "CALC-20",
+    "CALC-21",
+    "CALC-22",
+    "CALC-23",
+    "CALC-47"
+  ],
+  "case_ids": [
+    "CASE-02",
+    "CASE-03"
+  ],
+  "sections": [
+    {
+      "id": "M05-S1",
+      "title": "Gaines circulaires et rectangulaires",
+      "summary": "Cette séquence replace « Gaines circulaires et rectangulaires » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-19 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Gaines circulaires et rectangulaires », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S2",
+      "title": "Raccords et pertes de charge",
+      "summary": "Cette séquence replace « Raccords et pertes de charge » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Raccords et pertes de charge », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S3",
+      "title": "Ventilateurs et lois de similitude",
+      "summary": "Cette séquence replace « Ventilateurs et lois de similitude » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Ventilateurs et lois de similitude », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S4",
+      "title": "SFP et point de fonctionnement",
+      "summary": "Cette séquence replace « SFP et point de fonctionnement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « SFP et point de fonctionnement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S5",
+      "title": "Diffuseurs et diffusion",
+      "summary": "Cette séquence replace « Diffuseurs et diffusion » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Diffuseurs et diffusion », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S6",
+      "title": "Étanchéité et mesure au Pitot",
+      "summary": "Cette séquence replace « Étanchéité et mesure au Pitot » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Étanchéité et mesure au Pitot », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M05-S7",
+      "title": "Équilibrage aéraulique",
+      "summary": "Cette séquence replace « Équilibrage aéraulique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-19 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Équilibrage aéraulique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M05-EX1",
+      "title": "Exemple synthétique : Gaines circulaires et rectangulaires",
+      "statement": "Un dossier pédagogique demande de vérifier gaines circulaires et rectangulaires avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M05-EX2",
+      "title": "Exemple synthétique : Raccords et pertes de charge",
+      "statement": "Un dossier pédagogique demande de vérifier raccords et pertes de charge avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M05-Q01",
+    "M05-Q02",
+    "M05-Q03",
+    "M05-Q04",
+    "M05-Q05",
+    "M05-Q06",
+    "M05-Q07",
+    "M05-Q08",
+    "M05-Q09",
+    "M05-Q10",
+    "M05-Q11",
+    "M05-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

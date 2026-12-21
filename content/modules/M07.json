@@ -1,0 +1,208 @@
+{
+  "id": "M07",
+  "module_id": "M07",
+  "title_fr": "Ventilation et qualité d’air",
+  "status": "approfondi",
+  "domain": "Ventilation",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à vmc simple flux.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S5.5",
+    "S8.B-B2",
+    "S8.B-B2-1",
+    "S8.B-B2-3"
+  ],
+  "prerequisite_ids": [
+    "M05",
+    "M06"
+  ],
+  "calculator_ids": [
+    "CALC-21",
+    "CALC-22",
+    "CALC-23",
+    "CALC-28",
+    "CALC-47"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-03"
+  ],
+  "sections": [
+    {
+      "id": "M07-S1",
+      "title": "VMC simple flux",
+      "summary": "Cette séquence replace « VMC simple flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « VMC simple flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S2",
+      "title": "VMC double flux",
+      "summary": "Cette séquence replace « VMC double flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « VMC double flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S3",
+      "title": "Ventilation des logements",
+      "summary": "Cette séquence replace « Ventilation des logements » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Ventilation des logements », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S4",
+      "title": "Ventilation tertiaire et ERP",
+      "summary": "Cette séquence replace « Ventilation tertiaire et ERP » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-28 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Ventilation tertiaire et ERP », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S5",
+      "title": "Cuisines et interfaces incendie",
+      "summary": "Cette séquence replace « Cuisines et interfaces incendie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Cuisines et interfaces incendie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S6",
+      "title": "CO2, filtres et qualité d’air",
+      "summary": "Cette séquence replace « CO2, filtres et qualité d’air » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « CO2, filtres et qualité d’air », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M07-S7",
+      "title": "Mesures et équilibrage",
+      "summary": "Cette séquence replace « Mesures et équilibrage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Mesures et équilibrage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M07-EX1",
+      "title": "Exemple synthétique : VMC simple flux",
+      "statement": "Un dossier pédagogique demande de vérifier vmc simple flux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M07-EX2",
+      "title": "Exemple synthétique : VMC double flux",
+      "statement": "Un dossier pédagogique demande de vérifier vmc double flux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M07-Q01",
+    "M07-Q02",
+    "M07-Q03",
+    "M07-Q04",
+    "M07-Q05",
+    "M07-Q06",
+    "M07-Q07",
+    "M07-Q08",
+    "M07-Q09",
+    "M07-Q10",
+    "M07-Q11",
+    "M07-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

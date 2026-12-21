@@ -1,0 +1,202 @@
+{
+  "id": "M15",
+  "module_id": "M15",
+  "title_fr": "CAO, BIM et dessins EXE",
+  "status": "approfondi",
+  "domain": "CAO BIM",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à plans, sections et détails exe.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "C4",
+    "S7-1",
+    "RNCP37292BC01"
+  ],
+  "prerequisite_ids": [
+    "M01"
+  ],
+  "calculator_ids": [
+    "CALC-44"
+  ],
+  "case_ids": [
+    "CASE-04",
+    "CASE-05"
+  ],
+  "sections": [
+    {
+      "id": "M15-S1",
+      "title": "Plans, sections et détails EXE",
+      "summary": "Cette séquence replace « Plans, sections et détails EXE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Plans, sections et détails EXE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S2",
+      "title": "Schémas de principe et synoptiques",
+      "summary": "Cette séquence replace « Schémas de principe et synoptiques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Schémas de principe et synoptiques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S3",
+      "title": "Réservations, trémies et fourreaux",
+      "summary": "Cette séquence replace « Réservations, trémies et fourreaux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Réservations, trémies et fourreaux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S4",
+      "title": "Supports, pentes et encombrements",
+      "summary": "Cette séquence replace « Supports, pentes et encombrements » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Supports, pentes et encombrements », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S5",
+      "title": "Accès de maintenance",
+      "summary": "Cette séquence replace « Accès de maintenance » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Accès de maintenance », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S6",
+      "title": "Synthèse technique et révisions",
+      "summary": "Cette séquence replace « Synthèse technique et révisions » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Synthèse technique et révisions », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M15-S7",
+      "title": "AutoCAD, Revit et échanges BIM",
+      "summary": "Cette séquence replace « AutoCAD, Revit et échanges BIM » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « AutoCAD, Revit et échanges BIM », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M15-EX1",
+      "title": "Exemple synthétique : Plans, sections et détails EXE",
+      "statement": "Un dossier pédagogique demande de vérifier plans, sections et détails exe avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M15-EX2",
+      "title": "Exemple synthétique : Schémas de principe et synoptiques",
+      "statement": "Un dossier pédagogique demande de vérifier schémas de principe et synoptiques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M15-Q01",
+    "M15-Q02",
+    "M15-Q03",
+    "M15-Q04",
+    "M15-Q05",
+    "M15-Q06",
+    "M15-Q07",
+    "M15-Q08",
+    "M15-Q09",
+    "M15-Q10",
+    "M15-Q11",
+    "M15-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

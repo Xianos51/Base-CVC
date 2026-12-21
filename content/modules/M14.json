@@ -1,0 +1,175 @@
+{
+  "id": "M14",
+  "module_id": "M14",
+  "title_fr": "Incendie et désenfumage",
+  "status": "essentiel",
+  "domain": "Sécurité incendie",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à compartimentage et reports.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S5.3",
+    "S8.B-B2-3"
+  ],
+  "prerequisite_ids": [
+    "M05",
+    "M07"
+  ],
+  "calculator_ids": [
+    "CALC-20",
+    "CALC-44"
+  ],
+  "case_ids": [
+    "CASE-03"
+  ],
+  "sections": [
+    {
+      "id": "M14-S1",
+      "title": "Compartimentage et reports",
+      "summary": "Cette séquence replace « Compartimentage et reports » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Compartimentage et reports », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M14-S2",
+      "title": "Clapets coupe-feu",
+      "summary": "Cette séquence replace « Clapets coupe-feu » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Clapets coupe-feu », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M14-S3",
+      "title": "Désenfumage naturel et mécanique",
+      "summary": "Cette séquence replace « Désenfumage naturel et mécanique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Désenfumage naturel et mécanique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M14-S4",
+      "title": "Interfaces ERP et habitation",
+      "summary": "Cette séquence replace « Interfaces ERP et habitation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Interfaces ERP et habitation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M14-S5",
+      "title": "Asservissements et contrôles",
+      "summary": "Cette séquence replace « Asservissements et contrôles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Asservissements et contrôles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M14-S6",
+      "title": "Limites de compétence et validation",
+      "summary": "Cette séquence replace « Limites de compétence et validation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Limites de compétence et validation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M14-EX1",
+      "title": "Exemple synthétique : Compartimentage et reports",
+      "statement": "Un dossier pédagogique demande de vérifier compartimentage et reports avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M14-EX2",
+      "title": "Exemple synthétique : Clapets coupe-feu",
+      "statement": "Un dossier pédagogique demande de vérifier clapets coupe-feu avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M14-Q01",
+    "M14-Q02",
+    "M14-Q03",
+    "M14-Q04",
+    "M14-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

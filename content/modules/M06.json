@@ -1,0 +1,247 @@
+{
+  "id": "M06",
+  "module_id": "M06",
+  "title_fr": "Psychrométrie et CTA",
+  "status": "approfondi",
+  "domain": "Psychrométrie",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à propriétés de l’air humide.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.A-A4",
+    "S8.B-B2-2"
+  ],
+  "prerequisite_ids": [
+    "M00",
+    "M05"
+  ],
+  "calculator_ids": [
+    "CALC-24",
+    "CALC-25",
+    "CALC-26",
+    "CALC-27",
+    "CALC-28",
+    "CALC-29"
+  ],
+  "case_ids": [
+    "CASE-02",
+    "CASE-05"
+  ],
+  "sections": [
+    {
+      "id": "M06-S1",
+      "title": "Propriétés de l’air humide",
+      "summary": "Cette séquence replace « Propriétés de l’air humide » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Propriétés de l’air humide », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S2",
+      "title": "Point de rosée et température humide",
+      "summary": "Cette séquence replace « Point de rosée et température humide » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-25 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Point de rosée et température humide », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S3",
+      "title": "Mélange de deux flux",
+      "summary": "Cette séquence replace « Mélange de deux flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-26 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Mélange de deux flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S4",
+      "title": "Chauffage et refroidissement sensible",
+      "summary": "Cette séquence replace « Chauffage et refroidissement sensible » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-27 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Chauffage et refroidissement sensible », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S5",
+      "title": "Refroidissement avec condensation",
+      "summary": "Cette séquence replace « Refroidissement avec condensation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-28 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Refroidissement avec condensation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S6",
+      "title": "Batterie froide et facteur de contournement",
+      "summary": "Cette séquence replace « Batterie froide et facteur de contournement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-29 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Batterie froide et facteur de contournement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S7",
+      "title": "Humidification et bilan de masse",
+      "summary": "Cette séquence replace « Humidification et bilan de masse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Humidification et bilan de masse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S8",
+      "title": "Récupération d’énergie",
+      "summary": "Cette séquence replace « Récupération d’énergie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-25 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Récupération d’énergie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M06-S9",
+      "title": "Filtration, givre et régulation",
+      "summary": "Cette séquence replace « Filtration, givre et régulation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-26 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Filtration, givre et régulation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M06-EX1",
+      "title": "Exemple synthétique : Propriétés de l’air humide",
+      "statement": "Un dossier pédagogique demande de vérifier propriétés de l’air humide avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M06-EX2",
+      "title": "Exemple synthétique : Point de rosée et température humide",
+      "statement": "Un dossier pédagogique demande de vérifier point de rosée et température humide avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M06-Q01",
+    "M06-Q02",
+    "M06-Q03",
+    "M06-Q04",
+    "M06-Q05",
+    "M06-Q06",
+    "M06-Q07",
+    "M06-Q08",
+    "M06-Q09",
+    "M06-Q10",
+    "M06-Q11",
+    "M06-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

@@ -1,0 +1,373 @@
+{
+  "id": "CASE-04",
+  "title": "Rénovation en site occupé",
+  "domain": "Rénovation",
+  "context": "Rénovation d’un bâtiment existant avec plafonds contraints, réservations et continuité d’exploitation.",
+  "constraints": [
+    "Travaux par phases",
+    "Relevés à vérifier sur site",
+    "Arrêts limités et validés"
+  ],
+  "cctp": [
+    "Les hypothèses issues des relevés sont distinguées des documents contractuels.",
+    "Chaque réservation est acceptée par les lots concernés.",
+    "Les coupures sont préparées et tracées.",
+    "Les matériaux déposés sont identifiés pour leur filière.",
+    "Le DOE intègre les différences avec le projet initial."
+  ],
+  "rooms": [
+    {
+      "name": "Plateau rénové",
+      "area_m2": 180,
+      "heating_w": 7200,
+      "cooling_w": 4000,
+      "airflow_m3h": 900,
+      "origin": "educational_default"
+    },
+    {
+      "name": "Noyau existant",
+      "area_m2": 45,
+      "heating_w": 0,
+      "cooling_w": 0,
+      "airflow_m3h": 180,
+      "origin": "educational_default"
+    },
+    {
+      "name": "Extension",
+      "area_m2": 60,
+      "heating_w": 2400,
+      "cooling_w": 1800,
+      "airflow_m3h": 360,
+      "origin": "educational_default"
+    },
+    {
+      "name": "Local technique",
+      "area_m2": 16,
+      "heating_w": 0,
+      "cooling_w": 0,
+      "airflow_m3h": 60,
+      "origin": "educational_default"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "PAC pédagogique",
+      "characteristic": "Puissance 28 kW",
+      "origin": "Donnée fictive"
+    },
+    {
+      "name": "CTA compacte pédagogique",
+      "characteristic": "Débit 1 300 m³/h",
+      "origin": "Donnée fictive"
+    },
+    {
+      "name": "Compteur pédagogique",
+      "characteristic": "4 départs",
+      "origin": "Donnée fictive"
+    }
+  ],
+  "calculators": [
+    "CALC-03",
+    "CALC-44",
+    "CALC-45",
+    "CALC-48"
+  ],
+  "module_id": "M22",
+  "official_ids": [
+    "T1",
+    "T4",
+    "T7",
+    "T15",
+    "T16",
+    "C3",
+    "C7",
+    "C8",
+    "RNCP37292BC02",
+    "RNCP37292BC03"
+  ],
+  "data_status": "educational_default",
+  "confidentiality": "Dossier original synthétique. Ne pas y ajouter de données confidentielles de projet.",
+  "schematic_url": "schematics/CASE-04.svg",
+  "question_ids": [
+    "CASE-04-Q01",
+    "CASE-04-Q02",
+    "CASE-04-Q03",
+    "CASE-04-Q04",
+    "CASE-04-Q05",
+    "CASE-04-Q06",
+    "CASE-04-Q07",
+    "CASE-04-Q08",
+    "CASE-04-Q09",
+    "CASE-04-Q10",
+    "CASE-04-Q11",
+    "CASE-04-Q12",
+    "CASE-04-Q13",
+    "CASE-04-Q14",
+    "CASE-04-Q15",
+    "CASE-04-Q16",
+    "CASE-04-Q17",
+    "CASE-04-Q18",
+    "CASE-04-Q19",
+    "CASE-04-Q20"
+  ],
+  "deliverables": [
+    "Analyser le CCTP et lister les pièces manquantes.",
+    "Établir la matrice des limites de prestation.",
+    "Déclarer les hypothèses et leurs origines.",
+    "Calculer les besoins thermiques pièce par pièce.",
+    "Vérifier les débits et les vitesses.",
+    "Calculer les pertes de charge du chemin critique.",
+    "Comparer deux solutions techniques.",
+    "Sélectionner les équipements sur données fabricant fictives.",
+    "Produire le schéma de principe.",
+    "Coordonner les réservations.",
+    "Vérifier les accès de maintenance.",
+    "Établir le quantitatif.",
+    "Chiffrer la DPGF pédagogique.",
+    "Comparer une variante chiffrée.",
+    "Rédiger la note de calcul.",
+    "Préparer la fiche de visa.",
+    "Définir les essais et les critères de mesure.",
+    "Analyser les incertitudes.",
+    "Rédiger le rapport d’essais.",
+    "Constituer le DOE et les réserves à lever."
+  ],
+  "correction": [
+    {
+      "question_id": "CASE-04-Q01",
+      "expected": "Analyser le CCTP et lister les pièces manquantes.",
+      "explanation": "Analyser le CCTP et lister les pièces manquantes. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q02",
+      "expected": "Établir la matrice des limites de prestation.",
+      "explanation": "Établir la matrice des limites de prestation. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q03",
+      "expected": "Déclarer les hypothèses et leurs origines.",
+      "explanation": "Déclarer les hypothèses et leurs origines. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q04",
+      "expected": "Calculer les besoins thermiques pièce par pièce.",
+      "explanation": "Calculer les besoins thermiques pièce par pièce. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q05",
+      "expected": "Vérifier les débits et les vitesses.",
+      "explanation": "Vérifier les débits et les vitesses. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q06",
+      "expected": "Calculer les pertes de charge du chemin critique.",
+      "explanation": "Calculer les pertes de charge du chemin critique. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q07",
+      "expected": "Comparer deux solutions techniques.",
+      "explanation": "Comparer deux solutions techniques. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q08",
+      "expected": "Sélectionner les équipements sur données fabricant fictives.",
+      "explanation": "Sélectionner les équipements sur données fabricant fictives. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q09",
+      "expected": "Produire le schéma de principe.",
+      "explanation": "Produire le schéma de principe. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q10",
+      "expected": "Coordonner les réservations.",
+      "explanation": "Coordonner les réservations. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q11",
+      "expected": "Vérifier les accès de maintenance.",
+      "explanation": "Vérifier les accès de maintenance. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q12",
+      "expected": "Établir le quantitatif.",
+      "explanation": "Établir le quantitatif. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q13",
+      "expected": "Chiffrer la DPGF pédagogique.",
+      "explanation": "Chiffrer la DPGF pédagogique. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q14",
+      "expected": "Comparer une variante chiffrée.",
+      "explanation": "Comparer une variante chiffrée. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q15",
+      "expected": "Rédiger la note de calcul.",
+      "explanation": "Rédiger la note de calcul. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q16",
+      "expected": "Préparer la fiche de visa.",
+      "explanation": "Préparer la fiche de visa. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q17",
+      "expected": "Définir les essais et les critères de mesure.",
+      "explanation": "Définir les essais et les critères de mesure. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q18",
+      "expected": "Analyser les incertitudes.",
+      "explanation": "Analyser les incertitudes. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q19",
+      "expected": "Rédiger le rapport d’essais.",
+      "explanation": "Rédiger le rapport d’essais. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    },
+    {
+      "question_id": "CASE-04-Q20",
+      "expected": "Constituer le DOE et les réserves à lever.",
+      "explanation": "Constituer le DOE et les réserves à lever. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
+      "acceptable_variants": [
+        "Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées."
+      ]
+    }
+  ],
+  "self_assessment": [
+    "Documents et interfaces analysés",
+    "Hypothèses et origines tracées",
+    "Calculs et unités vérifiés",
+    "Choix techniques justifiés",
+    "Essais et incertitudes documentés",
+    "DOE et réserves finalisés"
+  ],
+  "exports": {
+    "calculation_note": {
+      "title": "Note de calcul CASE-04",
+      "rooms": [
+        [
+          "Plateau rénové",
+          180,
+          7200,
+          4000,
+          900
+        ],
+        [
+          "Noyau existant",
+          45,
+          0,
+          0,
+          180
+        ],
+        [
+          "Extension",
+          60,
+          2400,
+          1800,
+          360
+        ],
+        [
+          "Local technique",
+          16,
+          0,
+          0,
+          60
+        ]
+      ],
+      "hypotheses": [
+        "Valeurs pédagogiques synthétiques",
+        "Validation professionnelle requise"
+      ]
+    },
+    "reservations": [
+      {
+        "id": "RES-01",
+        "discipline": "CVC",
+        "status": "à coordonner",
+        "origin": "educational_default"
+      }
+    ],
+    "dpgf": [
+      {
+        "id": "DPGF-01",
+        "designation": "Prestation pédagogique",
+        "quantity": 1,
+        "unit": "forfait",
+        "unit_price": 1000,
+        "origin": "educational_default"
+      }
+    ],
+    "test_report": [
+      {
+        "id": "ESSAI-01",
+        "parameter": "Débit",
+        "target": "selon note de calcul",
+        "measured": "à renseigner",
+        "uncertainty": "à renseigner"
+      }
+    ]
+  },
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

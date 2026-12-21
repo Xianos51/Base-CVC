@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "CARD-M00-1",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Unités et conversions » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Unités et conversions"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M00-2",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Algèbre et résolution d’équations » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Algèbre et résolution d’équations"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M00-3",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Géométrie et trigonométrie » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Géométrie et trigonométrie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M00-4",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Dérivées et intégrales utiles » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Dérivées et intégrales utiles"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M00-5",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Statistiques et incertitudes » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Statistiques et incertitudes"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M00-6",
+    "module_id": "M00",
+    "front": "Que faut-il vérifier pour « Physique et thermodynamique » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Socle",
+      "Physique et thermodynamique"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-1",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « Analyse du DCE et du CCTP » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "Analyse du DCE et du CCTP"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-2",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « CCAP et limites de prestation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "CCAP et limites de prestation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-3",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « Plans, fiches techniques et interfaces » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "Plans, fiches techniques et interfaces"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-4",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « Base de calcul et hypothèses » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "Base de calcul et hypothèses"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-5",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « Matrice des livrables et révisions » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "Matrice des livrables et révisions"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M01-6",
+    "module_id": "M01",
+    "front": "Que faut-il vérifier pour « Visa et gestion des demandes d’information » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage EXE",
+      "Visa et gestion des demandes d’information"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-1",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « Résistances et coefficient U » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "Résistances et coefficient U"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-2",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « Ponts thermiques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "Ponts thermiques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-3",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « Déperditions par transmission » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "Déperditions par transmission"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-4",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « Apports internes et solaires » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "Apports internes et solaires"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-5",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « Infiltration et ventilation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "Infiltration et ventilation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M02-6",
+    "module_id": "M02",
+    "front": "Que faut-il vérifier pour « DJU et besoins annuels » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Thermique",
+      "DJU et besoins annuels"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-1",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Débit, diamètre et vitesse » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Débit, diamètre et vitesse"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-2",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Reynolds et régime d’écoulement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Reynolds et régime d’écoulement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-3",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Darcy et Colebrook » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Darcy et Colebrook"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-4",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Pertes singulières » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Pertes singulières"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-5",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Réseaux série et parallèle » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Réseaux série et parallèle"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M03-6",
+    "module_id": "M03",
+    "front": "Que faut-il vérifier pour « Pompe, HMT et point de fonctionnement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Hydraulique",
+      "Pompe, HMT et point de fonctionnement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-1",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Production de chaleur » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Production de chaleur"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-2",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Radiateurs et ventilo-convecteurs » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Radiateurs et ventilo-convecteurs"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-3",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Plancher chauffant » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Plancher chauffant"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-4",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Sous-stations et découplage » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Sous-stations et découplage"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-5",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Pompe à chaleur et appoint » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Pompe à chaleur et appoint"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M04-6",
+    "module_id": "M04",
+    "front": "Que faut-il vérifier pour « Courbes fabricant et régulation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Chauffage",
+      "Courbes fabricant et régulation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-1",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « Gaines circulaires et rectangulaires » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "Gaines circulaires et rectangulaires"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-2",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « Raccords et pertes de charge » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "Raccords et pertes de charge"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-3",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « Ventilateurs et lois de similitude » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "Ventilateurs et lois de similitude"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-4",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « SFP et point de fonctionnement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "SFP et point de fonctionnement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-5",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « Diffuseurs et diffusion » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "Diffuseurs et diffusion"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M05-6",
+    "module_id": "M05",
+    "front": "Que faut-il vérifier pour « Étanchéité et mesure au Pitot » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Aéraulique",
+      "Étanchéité et mesure au Pitot"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-1",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Propriétés de l’air humide » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Propriétés de l’air humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-2",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Point de rosée et température humide » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Point de rosée et température humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-3",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Mélange de deux flux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Mélange de deux flux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-4",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Chauffage et refroidissement sensible » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Chauffage et refroidissement sensible"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-5",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Refroidissement avec condensation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Refroidissement avec condensation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-6",
+    "module_id": "M06",
+    "front": "Que faut-il vérifier pour « Batterie froide et facteur de contournement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Psychrométrie",
+      "Batterie froide et facteur de contournement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-1",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « VMC simple flux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "VMC simple flux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-2",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « VMC double flux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "VMC double flux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-3",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « Ventilation des logements » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "Ventilation des logements"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-4",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « Ventilation tertiaire et ERP » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "Ventilation tertiaire et ERP"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-5",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « Cuisines et interfaces incendie » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "Cuisines et interfaces incendie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M07-6",
+    "module_id": "M07",
+    "front": "Que faut-il vérifier pour « CO2, filtres et qualité d’air » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Ventilation",
+      "CO2, filtres et qualité d’air"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-1",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « Cycle frigorifique et composants » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "Cycle frigorifique et composants"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-2",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « Diagramme pression enthalpie » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "Diagramme pression enthalpie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-3",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « COP, EER et bilans » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "COP, EER et bilans"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-4",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « Surchauffe et sous-refroidissement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "Surchauffe et sous-refroidissement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-5",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « Fluides frigorigènes et F-Gas » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "Fluides frigorigènes et F-Gas"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M08-6",
+    "module_id": "M08",
+    "front": "Que faut-il vérifier pour « Sécurité et rejet de chaleur » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Froid",
+      "Sécurité et rejet de chaleur"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-1",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Eau froide sanitaire » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Eau froide sanitaire"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-2",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Besoins et production ECS » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Besoins et production ECS"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-3",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Bouclage ECS » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Bouclage ECS"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-4",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Évacuations EU et EV » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Évacuations EU et EV"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-5",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Eaux pluviales » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Eaux pluviales"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M09-6",
+    "module_id": "M09",
+    "front": "Que faut-il vérifier pour « Relevage et protection sanitaire » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Plomberie",
+      "Relevage et protection sanitaire"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-1",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Solaire thermique » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Solaire thermique"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-2",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Photovoltaïque en interface » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Photovoltaïque en interface"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-3",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Géothermie » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Géothermie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-4",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Biomasse et cogénération » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Biomasse et cogénération"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-5",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Réseaux de chaleur » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Réseaux de chaleur"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M10-6",
+    "module_id": "M10",
+    "front": "Que faut-il vérifier pour « Stockage thermique et comptage » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Énergie",
+      "Stockage thermique et comptage"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-1",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Capteurs et actionneurs » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Capteurs et actionneurs"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-2",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Boucles et régulation PID » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Boucles et régulation PID"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-3",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Listes de points et analyse fonctionnelle » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Listes de points et analyse fonctionnelle"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-4",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Supervision, alarmes et tendances » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Supervision, alarmes et tendances"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-5",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Protocoles et interopérabilité » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Protocoles et interopérabilité"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M11-6",
+    "module_id": "M11",
+    "front": "Que faut-il vérifier pour « Cybersécurité de base et BACS » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Régulation",
+      "Cybersécurité de base et BACS"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-1",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Monophasé et triphasé » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Monophasé et triphasé"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-2",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Puissance, courant et cos phi » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Puissance, courant et cos phi"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-3",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Chute de tension et câbles » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Chute de tension et câbles"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-4",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Protections et moteurs » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Protections et moteurs"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-5",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Variateurs de vitesse » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Variateurs de vitesse"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M12-6",
+    "module_id": "M12",
+    "front": "Que faut-il vérifier pour « Signaux 4-20 mA et 0-10 V » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Électricité",
+      "Signaux 4-20 mA et 0-10 V"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-1",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Niveaux en décibels » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Niveaux en décibels"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-2",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Puissance et pression acoustiques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Puissance et pression acoustiques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-3",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Propagation et distance » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Propagation et distance"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-4",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Transmission dans les gaines » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Transmission dans les gaines"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-5",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Silencieux et sélection fabricant » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Silencieux et sélection fabricant"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M13-6",
+    "module_id": "M13",
+    "front": "Que faut-il vérifier pour « Supports et découplage vibratoire » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Acoustique",
+      "Supports et découplage vibratoire"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-1",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Compartimentage et reports » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Compartimentage et reports"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-2",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Clapets coupe-feu » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Clapets coupe-feu"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-3",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Désenfumage naturel et mécanique » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Désenfumage naturel et mécanique"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-4",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Interfaces ERP et habitation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Interfaces ERP et habitation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-5",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Asservissements et contrôles » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Asservissements et contrôles"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M14-6",
+    "module_id": "M14",
+    "front": "Que faut-il vérifier pour « Limites de compétence et validation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Sécurité incendie",
+      "Limites de compétence et validation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-1",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Plans, sections et détails EXE » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Plans, sections et détails EXE"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-2",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Schémas de principe et synoptiques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Schémas de principe et synoptiques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-3",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Réservations, trémies et fourreaux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Réservations, trémies et fourreaux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-4",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Supports, pentes et encombrements » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Supports, pentes et encombrements"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-5",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Accès de maintenance » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Accès de maintenance"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M15-6",
+    "module_id": "M15",
+    "front": "Que faut-il vérifier pour « Synthèse technique et révisions » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "CAO BIM",
+      "Synthèse technique et révisions"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-1",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « DPGF et bordereaux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "DPGF et bordereaux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-2",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « Unités et ratios de quantité » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "Unités et ratios de quantité"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-3",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « Main-d’œuvre et matériel » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "Main-d’œuvre et matériel"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-4",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « Comparaison des offres » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "Comparaison des offres"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-5",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « Délais, commandes et avenants » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "Délais, commandes et avenants"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M16-6",
+    "module_id": "M16",
+    "front": "Que faut-il vérifier pour « Coût réel et prévisionnel » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Économie",
+      "Coût réel et prévisionnel"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-1",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « Revue et visa des documents » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "Revue et visa des documents"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-2",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « Fiches techniques et non-conformités » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "Fiches techniques et non-conformités"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-3",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « Demandes d’information » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "Demandes d’information"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-4",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « Contrôles et plans de prévention » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "Contrôles et plans de prévention"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-5",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « Essais et réception » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "Essais et réception"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M17-6",
+    "module_id": "M17",
+    "front": "Que faut-il vérifier pour « OPR, réserves et DOE » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Qualité",
+      "OPR, réserves et DOE"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-1",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Métrologie et incertitudes » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Métrologie et incertitudes"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-2",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Mesures de débit air et eau » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Mesures de débit air et eau"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-3",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Températures et pressions » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Températures et pressions"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-4",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Courbes et points de fonctionnement » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Courbes et points de fonctionnement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-5",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Tests fonctionnels » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Tests fonctionnels"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M18-6",
+    "module_id": "M18",
+    "front": "Que faut-il vérifier pour « Rapports, optimisation et DOE » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Mise en service",
+      "Rapports, optimisation et DOE"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-1",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « Registre réglementaire daté et applicabilité » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "Registre réglementaire daté et applicabilité"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-2",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « RE2020 et règlementation de l’existant » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "RE2020 et règlementation de l’existant"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-3",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « Ventilation et qualité d’air » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "Ventilation et qualité d’air"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-4",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « Incendie et accessibilité » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "Incendie et accessibilité"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-5",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « Acoustique et électricité » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "Acoustique et électricité"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M19-6",
+    "module_id": "M19",
+    "front": "Que faut-il vérifier pour « Sanitaire, F-Gas et équipements sous pression » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Réglementation",
+      "Sanitaire, F-Gas et équipements sous pression"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-1",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Planning et plan de charge » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Planning et plan de charge"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-2",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Réunions et comptes rendus » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Réunions et comptes rendus"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-3",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Relation client et hiérarchie » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Relation client et hiérarchie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-4",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Coordination des interfaces » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Coordination des interfaces"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-5",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Gestion des actions et des risques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Gestion des actions et des risques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M20-6",
+    "module_id": "M20",
+    "front": "Que faut-il vérifier pour « Animation d’équipe » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Pilotage",
+      "Animation d’équipe"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-1",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Lecture de notices fabricant » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Lecture de notices fabricant"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-2",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Vocabulaire des réseaux » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Vocabulaire des réseaux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-3",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Vocabulaire CTA et régulation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Vocabulaire CTA et régulation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-4",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Fiches techniques et courbes » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Fiches techniques et courbes"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-5",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Courriels professionnels » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Courriels professionnels"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M21-6",
+    "module_id": "M21",
+    "front": "Que faut-il vérifier pour « Comptes rendus techniques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Anglais",
+      "Comptes rendus techniques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-1",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « Analyse du dossier et bases de calcul » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "Analyse du dossier et bases de calcul"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-2",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « Dimensionnement et choix techniques » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "Dimensionnement et choix techniques"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-3",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « Plans et réservations » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "Plans et réservations"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-4",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « DPGF et consultation » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "DPGF et consultation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-5",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « Visa et suivi de chantier » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "Visa et suivi de chantier"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M22-6",
+    "module_id": "M22",
+    "front": "Que faut-il vérifier pour « Essais, réception et DOE » en EXE ?",
+    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "tags": [
+      "Synthèse EXE",
+      "Essais, réception et DOE"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-1",
+    "module_id": "M06",
+    "front": "Définition essentielle pour « Propriétés de l’air humide » ?",
+    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "tags": [
+      "Psychrométrie",
+      "Propriétés de l’air humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-2",
+    "module_id": "M06",
+    "front": "Unité essentielle pour « Point de rosée et température humide » ?",
+    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "tags": [
+      "Psychrométrie",
+      "Point de rosée et température humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-3",
+    "module_id": "M06",
+    "front": "Limite essentielle pour « Mélange de deux flux » ?",
+    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "tags": [
+      "Psychrométrie",
+      "Mélange de deux flux"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-4",
+    "module_id": "M06",
+    "front": "Définition essentielle pour « Chauffage et refroidissement sensible » ?",
+    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "tags": [
+      "Psychrométrie",
+      "Chauffage et refroidissement sensible"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-5",
+    "module_id": "M06",
+    "front": "Unité essentielle pour « Refroidissement avec condensation » ?",
+    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "tags": [
+      "Psychrométrie",
+      "Refroidissement avec condensation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-6",
+    "module_id": "M06",
+    "front": "Limite essentielle pour « Batterie froide et facteur de contournement » ?",
+    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "tags": [
+      "Psychrométrie",
+      "Batterie froide et facteur de contournement"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-7",
+    "module_id": "M06",
+    "front": "Définition essentielle pour « Humidification et bilan de masse » ?",
+    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "tags": [
+      "Psychrométrie",
+      "Humidification et bilan de masse"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-8",
+    "module_id": "M06",
+    "front": "Unité essentielle pour « Récupération d’énergie » ?",
+    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "tags": [
+      "Psychrométrie",
+      "Récupération d’énergie"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-9",
+    "module_id": "M06",
+    "front": "Limite essentielle pour « Filtration, givre et régulation » ?",
+    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "tags": [
+      "Psychrométrie",
+      "Filtration, givre et régulation"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-10",
+    "module_id": "M06",
+    "front": "Définition essentielle pour « Propriétés de l’air humide » ?",
+    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "tags": [
+      "Psychrométrie",
+      "Propriétés de l’air humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-11",
+    "module_id": "M06",
+    "front": "Unité essentielle pour « Point de rosée et température humide » ?",
+    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "tags": [
+      "Psychrométrie",
+      "Point de rosée et température humide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "CARD-M06-EXTRA-12",
+    "module_id": "M06",
+    "front": "Limite essentielle pour « Mélange de deux flux » ?",
+    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "tags": [
+      "Psychrométrie",
+      "Mélange de deux flux"
+    ],
+    "reviewed_at": "2026-12-21"
+  }
+]

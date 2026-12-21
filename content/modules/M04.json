@@ -1,0 +1,188 @@
+{
+  "id": "M04",
+  "module_id": "M04",
+  "title_fr": "Chauffage et pompes à chaleur",
+  "status": "approfondi",
+  "domain": "Chauffage",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à production de chaleur.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.B-B1",
+    "S8.B-B1-1",
+    "S8.B-B1-2",
+    "S8.A-A5"
+  ],
+  "prerequisite_ids": [
+    "M02",
+    "M03"
+  ],
+  "calculator_ids": [
+    "CALC-07",
+    "CALC-13",
+    "CALC-17",
+    "CALC-34",
+    "CALC-35"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-02"
+  ],
+  "sections": [
+    {
+      "id": "M04-S1",
+      "title": "Production de chaleur",
+      "summary": "Cette séquence replace « Production de chaleur » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Production de chaleur », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M04-S2",
+      "title": "Radiateurs et ventilo-convecteurs",
+      "summary": "Cette séquence replace « Radiateurs et ventilo-convecteurs » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-13 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Radiateurs et ventilo-convecteurs », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M04-S3",
+      "title": "Plancher chauffant",
+      "summary": "Cette séquence replace « Plancher chauffant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-17 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Plancher chauffant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M04-S4",
+      "title": "Sous-stations et découplage",
+      "summary": "Cette séquence replace « Sous-stations et découplage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-34 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Sous-stations et découplage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M04-S5",
+      "title": "Pompe à chaleur et appoint",
+      "summary": "Cette séquence replace « Pompe à chaleur et appoint » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-35 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Pompe à chaleur et appoint », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M04-S6",
+      "title": "Courbes fabricant et régulation",
+      "summary": "Cette séquence replace « Courbes fabricant et régulation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Courbes fabricant et régulation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M04-EX1",
+      "title": "Exemple synthétique : Production de chaleur",
+      "statement": "Un dossier pédagogique demande de vérifier production de chaleur avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M04-EX2",
+      "title": "Exemple synthétique : Radiateurs et ventilo-convecteurs",
+      "statement": "Un dossier pédagogique demande de vérifier radiateurs et ventilo-convecteurs avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M04-Q01",
+    "M04-Q02",
+    "M04-Q03",
+    "M04-Q04",
+    "M04-Q05",
+    "M04-Q06",
+    "M04-Q07",
+    "M04-Q08",
+    "M04-Q09",
+    "M04-Q10",
+    "M04-Q11",
+    "M04-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

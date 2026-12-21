@@ -1,0 +1,32 @@
+[
+  {
+    "id": "RV-RE2020-001",
+    "value": "Extension de la RE2020 à plusieurs bâtiments tertiaires et industriels à compter du 1er mai 2026",
+    "origin": "normative",
+    "source_id": "re2020",
+    "locator": "Page RE2020, rubrique entrée en vigueur, mise à jour du 18 septembre 2026",
+    "effective_date": "2026-05-01",
+    "scope": "Construction neuve, périmètres listés sur la page officielle",
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "RV-EET-001",
+    "value": "Objectifs affichés de réduction de consommation d’énergie finale : -40 % en 2030, -50 % en 2040, -60 % en 2050 par rapport à 2010",
+    "origin": "normative",
+    "source_id": "eet",
+    "locator": "Page Éco Énergie Tertiaire, rubrique Objectifs, mise à jour du 9 septembre 2025",
+    "effective_date": "2030-01-01",
+    "scope": "Bâtiments tertiaires concernés par le dispositif",
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "RV-RNCP38361-001",
+    "value": "Date d’échéance de l’enregistrement RNCP38361 : 31 décembre 2028",
+    "origin": "normative",
+    "source_id": "rncp38361",
+    "locator": "Fiche RNCP38361, rubrique L’essentiel",
+    "effective_date": "2028-12-31",
+    "scope": "Enregistrement de la certification, distinct de la dernière session d’examen",
+    "reviewed_at": "2026-12-21"
+  }
+]

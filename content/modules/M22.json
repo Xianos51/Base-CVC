@@ -1,0 +1,206 @@
+{
+  "id": "M22",
+  "module_id": "M22",
+  "title_fr": "Études de cas capitales",
+  "status": "approfondi",
+  "domain": "Synthèse EXE",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à analyse du dossier et bases de calcul.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "T1",
+    "T4",
+    "T7",
+    "T15",
+    "T16",
+    "C3",
+    "C7",
+    "C8",
+    "RNCP37292BC02",
+    "RNCP37292BC03"
+  ],
+  "prerequisite_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M05",
+    "M06",
+    "M15",
+    "M16",
+    "M17",
+    "M18"
+  ],
+  "calculator_ids": [
+    "CALC-03",
+    "CALC-10",
+    "CALC-24",
+    "CALC-45",
+    "CALC-47",
+    "CALC-48"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-02",
+    "CASE-03",
+    "CASE-04",
+    "CASE-05",
+    "CASE-06"
+  ],
+  "sections": [
+    {
+      "id": "M22-S1",
+      "title": "Analyse du dossier et bases de calcul",
+      "summary": "Cette séquence replace « Analyse du dossier et bases de calcul » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-03 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Analyse du dossier et bases de calcul », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M22-S2",
+      "title": "Dimensionnement et choix techniques",
+      "summary": "Cette séquence replace « Dimensionnement et choix techniques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-10 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Dimensionnement et choix techniques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M22-S3",
+      "title": "Plans et réservations",
+      "summary": "Cette séquence replace « Plans et réservations » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Plans et réservations », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M22-S4",
+      "title": "DPGF et consultation",
+      "summary": "Cette séquence replace « DPGF et consultation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « DPGF et consultation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M22-S5",
+      "title": "Visa et suivi de chantier",
+      "summary": "Cette séquence replace « Visa et suivi de chantier » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Visa et suivi de chantier », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M22-S6",
+      "title": "Essais, réception et DOE",
+      "summary": "Cette séquence replace « Essais, réception et DOE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Essais, réception et DOE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M22-EX1",
+      "title": "Exemple synthétique : Analyse du dossier et bases de calcul",
+      "statement": "Un dossier pédagogique demande de vérifier analyse du dossier et bases de calcul avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M22-EX2",
+      "title": "Exemple synthétique : Dimensionnement et choix techniques",
+      "statement": "Un dossier pédagogique demande de vérifier dimensionnement et choix techniques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M22-Q01",
+    "M22-Q02",
+    "M22-Q03",
+    "M22-Q04",
+    "M22-Q05",
+    "M22-Q06",
+    "M22-Q07",
+    "M22-Q08",
+    "M22-Q09",
+    "M22-Q10",
+    "M22-Q11",
+    "M22-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

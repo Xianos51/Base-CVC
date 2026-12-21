@@ -1,0 +1,194 @@
+{
+  "id": "M17",
+  "module_id": "M17",
+  "title_fr": "Visa, chantier et qualité",
+  "status": "approfondi",
+  "domain": "Qualité",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à revue et visa des documents.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "T11",
+    "T16",
+    "T18",
+    "T19",
+    "C5",
+    "C7",
+    "S6.1",
+    "S6.2",
+    "S6.3",
+    "S6.4",
+    "S6.5",
+    "S6.6"
+  ],
+  "prerequisite_ids": [
+    "M01",
+    "M15"
+  ],
+  "calculator_ids": [
+    "CALC-44",
+    "CALC-46",
+    "CALC-48"
+  ],
+  "case_ids": [
+    "CASE-03",
+    "CASE-04"
+  ],
+  "sections": [
+    {
+      "id": "M17-S1",
+      "title": "Revue et visa des documents",
+      "summary": "Cette séquence replace « Revue et visa des documents » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Revue et visa des documents », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M17-S2",
+      "title": "Fiches techniques et non-conformités",
+      "summary": "Cette séquence replace « Fiches techniques et non-conformités » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Fiches techniques et non-conformités », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M17-S3",
+      "title": "Demandes d’information",
+      "summary": "Cette séquence replace « Demandes d’information » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Demandes d’information », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M17-S4",
+      "title": "Contrôles et plans de prévention",
+      "summary": "Cette séquence replace « Contrôles et plans de prévention » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Contrôles et plans de prévention », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M17-S5",
+      "title": "Essais et réception",
+      "summary": "Cette séquence replace « Essais et réception » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Essais et réception », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M17-S6",
+      "title": "OPR, réserves et DOE",
+      "summary": "Cette séquence replace « OPR, réserves et DOE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « OPR, réserves et DOE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M17-EX1",
+      "title": "Exemple synthétique : Revue et visa des documents",
+      "statement": "Un dossier pédagogique demande de vérifier revue et visa des documents avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M17-EX2",
+      "title": "Exemple synthétique : Fiches techniques et non-conformités",
+      "statement": "Un dossier pédagogique demande de vérifier fiches techniques et non-conformités avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M17-Q01",
+    "M17-Q02",
+    "M17-Q03",
+    "M17-Q04",
+    "M17-Q05",
+    "M17-Q06",
+    "M17-Q07",
+    "M17-Q08",
+    "M17-Q09",
+    "M17-Q10",
+    "M17-Q11",
+    "M17-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

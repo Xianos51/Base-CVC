@@ -1,0 +1,212 @@
+{
+  "id": "M02",
+  "module_id": "M02",
+  "title_fr": "Thermique du bâtiment",
+  "status": "approfondi",
+  "domain": "Thermique",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à résistances et coefficient u.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.A-A1",
+    "S8.A-A1-1",
+    "S8.A-A1-2",
+    "S8.A-A2",
+    "S8.A-A2-1",
+    "S8.A-A2-2",
+    "S8.A-A2-3",
+    "S8.A-A2-4"
+  ],
+  "prerequisite_ids": [
+    "M00"
+  ],
+  "calculator_ids": [
+    "CALC-02",
+    "CALC-03",
+    "CALC-04",
+    "CALC-05",
+    "CALC-06",
+    "CALC-07"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-04"
+  ],
+  "sections": [
+    {
+      "id": "M02-S1",
+      "title": "Résistances et coefficient U",
+      "summary": "Cette séquence replace « Résistances et coefficient U » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-02 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Résistances et coefficient U », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S2",
+      "title": "Ponts thermiques",
+      "summary": "Cette séquence replace « Ponts thermiques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-03 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Ponts thermiques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S3",
+      "title": "Déperditions par transmission",
+      "summary": "Cette séquence replace « Déperditions par transmission » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-04 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Déperditions par transmission », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S4",
+      "title": "Apports internes et solaires",
+      "summary": "Cette séquence replace « Apports internes et solaires » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-05 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Apports internes et solaires », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S5",
+      "title": "Infiltration et ventilation",
+      "summary": "Cette séquence replace « Infiltration et ventilation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Infiltration et ventilation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S6",
+      "title": "DJU et besoins annuels",
+      "summary": "Cette séquence replace « DJU et besoins annuels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « DJU et besoins annuels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M02-S7",
+      "title": "Confort d’été",
+      "summary": "Cette séquence replace « Confort d’été » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-02 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Confort d’été », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M02-EX1",
+      "title": "Exemple synthétique : Résistances et coefficient U",
+      "statement": "Un dossier pédagogique demande de vérifier résistances et coefficient u avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M02-EX2",
+      "title": "Exemple synthétique : Ponts thermiques",
+      "statement": "Un dossier pédagogique demande de vérifier ponts thermiques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M02-Q01",
+    "M02-Q02",
+    "M02-Q03",
+    "M02-Q04",
+    "M02-Q05",
+    "M02-Q06",
+    "M02-Q07",
+    "M02-Q08",
+    "M02-Q09",
+    "M02-Q10",
+    "M02-Q11",
+    "M02-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

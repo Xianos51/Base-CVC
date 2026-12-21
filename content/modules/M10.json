@@ -1,0 +1,180 @@
+{
+  "id": "M10",
+  "module_id": "M10",
+  "title_fr": "Renouvelables, réseaux et stockage",
+  "status": "essentiel",
+  "domain": "Énergie",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à solaire thermique.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.B-B6",
+    "S8.B-B6-1",
+    "S8.B-B6-2",
+    "S8.B-B6-3",
+    "S8.B-B6-4",
+    "S8.B-B9",
+    "S8.B-B10"
+  ],
+  "prerequisite_ids": [
+    "M02",
+    "M04"
+  ],
+  "calculator_ids": [
+    "CALC-06",
+    "CALC-37"
+  ],
+  "case_ids": [
+    "CASE-06"
+  ],
+  "sections": [
+    {
+      "id": "M10-S1",
+      "title": "Solaire thermique",
+      "summary": "Cette séquence replace « Solaire thermique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Solaire thermique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M10-S2",
+      "title": "Photovoltaïque en interface",
+      "summary": "Cette séquence replace « Photovoltaïque en interface » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Photovoltaïque en interface », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M10-S3",
+      "title": "Géothermie",
+      "summary": "Cette séquence replace « Géothermie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Géothermie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M10-S4",
+      "title": "Biomasse et cogénération",
+      "summary": "Cette séquence replace « Biomasse et cogénération » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Biomasse et cogénération », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M10-S5",
+      "title": "Réseaux de chaleur",
+      "summary": "Cette séquence replace « Réseaux de chaleur » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Réseaux de chaleur », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M10-S6",
+      "title": "Stockage thermique et comptage",
+      "summary": "Cette séquence replace « Stockage thermique et comptage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Stockage thermique et comptage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M10-EX1",
+      "title": "Exemple synthétique : Solaire thermique",
+      "statement": "Un dossier pédagogique demande de vérifier solaire thermique avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M10-EX2",
+      "title": "Exemple synthétique : Photovoltaïque en interface",
+      "statement": "Un dossier pédagogique demande de vérifier photovoltaïque en interface avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M10-Q01",
+    "M10-Q02",
+    "M10-Q03",
+    "M10-Q04",
+    "M10-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}
