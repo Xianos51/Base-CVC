@@ -16,7 +16,7 @@ Cette URL est une cible de déploiement, pas une affirmation que la publication 
 
 - installation avec `npm ci` ;
 - lint, typage et validateurs ;
-- 225 tests et seuils de couverture ;
+- 234 tests et seuils de couverture ;
 - audit npm ;
 - build et 27 tests Playwright sur Chromium, Firefox et WebKit.
 

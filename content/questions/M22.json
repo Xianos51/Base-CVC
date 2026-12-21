@@ -431,19 +431,19 @@
     ],
     "domain": "Synthèse EXE",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Dimensionnement et choix techniques » du module M22, quelle démarche est la plus défendable ?",
+    "prompt": "Un calcul donne une puissance en kW alors que le CCTP l’exprime en W. Que faire avant de comparer les valeurs ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+      "Convertir dans la même unité et vérifier le domaine de validité",
+      "Comparer directement les nombres",
+      "Arrondir le résultat avant de convertir",
+      "Modifier le CCTP pour correspondre au calcul"
     ],
-    "correct_index": 3,
+    "correct_index": 0,
     "hints": [
       "Revenir aux documents du projet et aux grandeurs physiques.",
       "Chercher quelle vérification permet de passer du calcul à une décision traçable."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Dimensionnement et choix techniques », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Il faut convertir dans une unité commune, conserver une précision adaptée et vérifier que les deux valeurs décrivent le même domaine et la même grandeur.",
     "common_errors": [
       "Mélanger les unités ou les référentiels de pression.",
       "Utiliser une donnée pédagogique comme une exigence normative.",

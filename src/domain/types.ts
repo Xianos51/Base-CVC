@@ -200,10 +200,12 @@ export interface QuestionProgress {
   mastery: Mastery
 }
 
+export type DiagnosticAnswer = boolean | 'not_studied'
+
 export interface DiagnosticDraft {
   step: number
   questionIds: string[]
-  answers: Record<string, boolean>
+  answers: Record<string, DiagnosticAnswer>
   adapted: boolean
 }
 

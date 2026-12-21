@@ -9,16 +9,16 @@ Build Vite de production avec la base `/Base-CVC/`. Les tailles ci-dessous sont 
 | HTML | 1,56 ko | 0,59 ko |
 | CSS principal | 16,08 ko | 4,28 ko |
 | Runtime | 0,59 ko | 0,35 ko |
-| Application | 101,49 ko | 30,85 ko |
+| Application | 102,84 ko | 31,28 ko |
 | React | 217,87 ko | 67,92 ko |
 | PsychroLib | 9,63 ko | 2,56 ko |
-| Questions | 455,52 ko | 16,03 ko |
+| Questions | 450,59 ko | 17,49 ko |
 | Modules | 178,32 ko | 10,24 ko |
 | Cas | 70,52 ko | 5,52 ko |
 | Inventaire | 304,52 ko | 22,44 ko |
 | Registres | 179,22 ko | 27,76 ko |
 
-Le JavaScript des fragments listés représente environ 183,67 ko gzip, hors schémas, icônes et en-têtes HTTP. Tous les fragments sont sous le seuil d’avertissement Vite de 500 ko brut. Les source maps sont générées pour la traçabilité et ne contiennent pas de données utilisateur.
+Le JavaScript des fragments listés représente environ 185,56 ko gzip, hors schémas, icônes et en-têtes HTTP. Tous les fragments sont sous le seuil d’avertissement Vite de 500 ko brut. Les source maps sont générées pour la traçabilité et ne contiennent pas de données utilisateur.
 
 Les contenus sont des imports statiques et les `modulepreload` sont présents dans le HTML. Ce choix favorise le fonctionnement hors ligne complet plutôt que le chargement différé de routes jamais visitées.
 

@@ -233,6 +233,22 @@ describe('brouillon de diagnostic dans la sauvegarde', () => {
     expect(readDiagnosticDraft()).toBeNull()
   })
 
+  it('conserve une notion marquée comme pas encore étudiée', () => {
+    const draftWithUnstudied = { ...draft, answers: { 'M00-Q01': 'not_studied' as const } }
+    expect(writeDiagnosticDraft(draftWithUnstudied)).toBe(true)
+    expect(readDiagnosticDraft()).toEqual(draftWithUnstudied)
+    expect(parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: draftWithUnstudied })).diagnosticDraft).toEqual(draftWithUnstudied)
+  })
+
+  it('accepte les deux blocs dans un brouillon adapté et refuse les mélanges incohérents', () => {
+    const adaptedDraft = { step: 1, questionIds: ['M00-Q02', 'M02-Q02'], answers: { 'M00-Q01': true, 'M02-Q01': 'not_studied' as const, 'M00-Q02': false }, adapted: true }
+    expect(writeDiagnosticDraft(adaptedDraft)).toBe(true)
+    expect(readDiagnosticDraft()).toEqual(adaptedDraft)
+    expect(parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: adaptedDraft })).diagnosticDraft).toEqual(adaptedDraft)
+    expect(() => parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: { ...adaptedDraft, answers: { ...adaptedDraft.answers, 'M16-Q08': true } } }))).toThrow(/Brouillon/)
+    expect(() => parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: { ...adaptedDraft, adapted: false } }))).toThrow(/Brouillon/)
+  })
+
   it('refuse un brouillon incohérent sans remplacer la progression', () => {
     expect(() => parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: { ...draft, step: 3 } }))).toThrow(/Brouillon/)
     localStorage.setItem(DIAGNOSTIC_DRAFT_KEY, JSON.stringify({ ...draft, answers: { 'M00-Q01': 'oui' } }))

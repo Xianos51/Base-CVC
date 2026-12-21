@@ -1,4 +1,5 @@
 import type { AppState, DiagnosticDraft, QuestionProgress, Scenario } from '../domain/types'
+import { DIAGNOSTIC_BLOCKS, DIAGNOSTIC_INITIAL_IDS } from '../domain/diagnostic'
 
 export const STORAGE_KEY = 'cvc-execution-academy-state'
 export const DIAGNOSTIC_DRAFT_KEY = 'cvc-execution-academy-diagnostic-draft'
@@ -42,10 +43,13 @@ const validProgress = (value: unknown): boolean => {
 const validDiagnosticDraft = (value: unknown): value is DiagnosticDraft => {
   if (!isRecord(value) || !Array.isArray(value.questionIds) || value.questionIds.length === 0 || value.questionIds.length > 8) return false
   if (!value.questionIds.every(id => typeof id === 'string') || new Set(value.questionIds).size !== value.questionIds.length) return false
-  const questionIds = value.questionIds
-  if (!Number.isInteger(value.step) || Number(value.step) < 0 || Number(value.step) > questionIds.length || typeof value.adapted !== 'boolean') return false
-  if (!isRecord(value.answers)) return false
-  return Object.entries(value.answers).every(([id, correct]) => questionIds.includes(id) && typeof correct === 'boolean')
+  const questionIds = value.questionIds as string[]
+  const currentBlock = DIAGNOSTIC_BLOCKS.find(block => questionIds.every(id => block.includes(id)))
+  if (!currentBlock || !Number.isInteger(value.step) || Number(value.step) < 0 || Number(value.step) > questionIds.length || typeof value.adapted !== 'boolean') return false
+  if ((value.adapted && currentBlock === DIAGNOSTIC_INITIAL_IDS) || (!value.adapted && currentBlock !== DIAGNOSTIC_INITIAL_IDS)) return false
+  if (!isRecord(value.answers) || Object.keys(value.answers).length > 8) return false
+  const allowedAnswerIds = value.adapted ? [...DIAGNOSTIC_INITIAL_IDS, ...questionIds] : DIAGNOSTIC_INITIAL_IDS
+  return Object.entries(value.answers).every(([id, answer]) => allowedAnswerIds.includes(id) && (typeof answer === 'boolean' || answer === 'not_studied'))
 }
 
 export const parseDiagnosticDraft = (value: unknown): DiagnosticDraft | null => {
