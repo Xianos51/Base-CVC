@@ -1,0 +1,175 @@
+{
+  "id": "M21",
+  "module_id": "M21",
+  "title_fr": "Anglais technique CVC",
+  "status": "essentiel",
+  "domain": "Anglais",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à lecture de notices fabricant.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S2",
+    "RNCP43120BC06",
+    "RNCP43163BC05",
+    "RNCP43165BC06"
+  ],
+  "prerequisite_ids": [
+    "M00"
+  ],
+  "calculator_ids": [
+    "CALC-01"
+  ],
+  "case_ids": [
+    "CASE-02"
+  ],
+  "sections": [
+    {
+      "id": "M21-S1",
+      "title": "Lecture de notices fabricant",
+      "summary": "Cette séquence replace « Lecture de notices fabricant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Lecture de notices fabricant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M21-S2",
+      "title": "Vocabulaire des réseaux",
+      "summary": "Cette séquence replace « Vocabulaire des réseaux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Vocabulaire des réseaux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M21-S3",
+      "title": "Vocabulaire CTA et régulation",
+      "summary": "Cette séquence replace « Vocabulaire CTA et régulation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Vocabulaire CTA et régulation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M21-S4",
+      "title": "Fiches techniques et courbes",
+      "summary": "Cette séquence replace « Fiches techniques et courbes » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Fiches techniques et courbes », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M21-S5",
+      "title": "Courriels professionnels",
+      "summary": "Cette séquence replace « Courriels professionnels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Courriels professionnels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M21-S6",
+      "title": "Comptes rendus techniques",
+      "summary": "Cette séquence replace « Comptes rendus techniques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Comptes rendus techniques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M21-EX1",
+      "title": "Exemple synthétique : Lecture de notices fabricant",
+      "statement": "Un dossier pédagogique demande de vérifier lecture de notices fabricant avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M21-EX2",
+      "title": "Exemple synthétique : Vocabulaire des réseaux",
+      "statement": "Un dossier pédagogique demande de vérifier vocabulaire des réseaux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M21-Q01",
+    "M21-Q02",
+    "M21-Q03",
+    "M21-Q04",
+    "M21-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

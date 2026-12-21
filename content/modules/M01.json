@@ -1,0 +1,184 @@
+{
+  "id": "M01",
+  "module_id": "M01",
+  "title_fr": "Dossier EXE et limites de prestation",
+  "status": "approfondi",
+  "domain": "Pilotage EXE",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à analyse du dce et du cctp.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "T1",
+    "T11",
+    "C1",
+    "C12",
+    "S9-5"
+  ],
+  "prerequisite_ids": [
+    "M00"
+  ],
+  "calculator_ids": [
+    "CALC-44",
+    "CALC-45"
+  ],
+  "case_ids": [
+    "CASE-04"
+  ],
+  "sections": [
+    {
+      "id": "M01-S1",
+      "title": "Analyse du DCE et du CCTP",
+      "summary": "Cette séquence replace « Analyse du DCE et du CCTP » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Analyse du DCE et du CCTP », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M01-S2",
+      "title": "CCAP et limites de prestation",
+      "summary": "Cette séquence replace « CCAP et limites de prestation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « CCAP et limites de prestation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M01-S3",
+      "title": "Plans, fiches techniques et interfaces",
+      "summary": "Cette séquence replace « Plans, fiches techniques et interfaces » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Plans, fiches techniques et interfaces », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M01-S4",
+      "title": "Base de calcul et hypothèses",
+      "summary": "Cette séquence replace « Base de calcul et hypothèses » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Base de calcul et hypothèses », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M01-S5",
+      "title": "Matrice des livrables et révisions",
+      "summary": "Cette séquence replace « Matrice des livrables et révisions » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Matrice des livrables et révisions », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M01-S6",
+      "title": "Visa et gestion des demandes d’information",
+      "summary": "Cette séquence replace « Visa et gestion des demandes d’information » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Visa et gestion des demandes d’information », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M01-EX1",
+      "title": "Exemple synthétique : Analyse du DCE et du CCTP",
+      "statement": "Un dossier pédagogique demande de vérifier analyse du dce et du cctp avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M01-EX2",
+      "title": "Exemple synthétique : CCAP et limites de prestation",
+      "statement": "Un dossier pédagogique demande de vérifier ccap et limites de prestation avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M01-Q01",
+    "M01-Q02",
+    "M01-Q03",
+    "M01-Q04",
+    "M01-Q05",
+    "M01-Q06",
+    "M01-Q07",
+    "M01-Q08",
+    "M01-Q09",
+    "M01-Q10",
+    "M01-Q11",
+    "M01-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

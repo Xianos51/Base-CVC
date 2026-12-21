@@ -1,0 +1,208 @@
+{
+  "id": "M19",
+  "module_id": "M19",
+  "title_fr": "Réglementation et QHSE",
+  "status": "essentiel",
+  "domain": "Réglementation",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à registre réglementaire daté et applicabilité.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S5",
+    "S5.1",
+    "S5.2",
+    "S5.3",
+    "S5.4",
+    "S5.5",
+    "S5.6",
+    "S5.7",
+    "S5.8",
+    "S5.9",
+    "S5.10",
+    "S5.11",
+    "S6"
+  ],
+  "prerequisite_ids": [
+    "M01",
+    "M17"
+  ],
+  "calculator_ids": [
+    "CALC-23",
+    "CALC-37",
+    "CALC-46"
+  ],
+  "case_ids": [
+    "CASE-03",
+    "CASE-04"
+  ],
+  "sections": [
+    {
+      "id": "M19-S1",
+      "title": "Registre réglementaire daté et applicabilité",
+      "summary": "Cette séquence replace « Registre réglementaire daté et applicabilité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Registre réglementaire daté et applicabilité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S2",
+      "title": "RE2020 et règlementation de l’existant",
+      "summary": "Cette séquence replace « RE2020 et règlementation de l’existant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « RE2020 et règlementation de l’existant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S3",
+      "title": "Ventilation et qualité d’air",
+      "summary": "Cette séquence replace « Ventilation et qualité d’air » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Ventilation et qualité d’air », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S4",
+      "title": "Incendie et accessibilité",
+      "summary": "Cette séquence replace « Incendie et accessibilité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Incendie et accessibilité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S5",
+      "title": "Acoustique et électricité",
+      "summary": "Cette séquence replace « Acoustique et électricité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Acoustique et électricité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S6",
+      "title": "Sanitaire, F-Gas et équipements sous pression",
+      "summary": "Cette séquence replace « Sanitaire, F-Gas et équipements sous pression » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Sanitaire, F-Gas et équipements sous pression », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M19-S7",
+      "title": "Travail, déchets et environnement",
+      "summary": "Cette séquence replace « Travail, déchets et environnement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Travail, déchets et environnement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M19-EX1",
+      "title": "Exemple synthétique : Registre réglementaire daté et applicabilité",
+      "statement": "Un dossier pédagogique demande de vérifier registre réglementaire daté et applicabilité avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M19-EX2",
+      "title": "Exemple synthétique : RE2020 et règlementation de l’existant",
+      "statement": "Un dossier pédagogique demande de vérifier re2020 et règlementation de l’existant avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M19-Q01",
+    "M19-Q02",
+    "M19-Q03",
+    "M19-Q04",
+    "M19-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

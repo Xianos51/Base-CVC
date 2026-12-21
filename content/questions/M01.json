@@ -1,0 +1,518 @@
+[
+  {
+    "id": "M01-Q01",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "découverte",
+    "prompt": "En analyse EXE, pour le thème « Analyse du DCE et du CCTP » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Analyse du DCE et du CCTP », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q02",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "découverte",
+    "prompt": "Dans une note de calcul, pour le thème « CCAP et limites de prestation » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « CCAP et limites de prestation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q03",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "découverte",
+    "prompt": "En visa ou pendant les essais, pour le thème « Plans, fiches techniques et interfaces » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Plans, fiches techniques et interfaces », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q04",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "application",
+    "prompt": "En analyse EXE, pour le thème « Base de calcul et hypothèses » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Base de calcul et hypothèses », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q05",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "application",
+    "prompt": "Dans une note de calcul, pour le thème « Matrice des livrables et révisions » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Matrice des livrables et révisions », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q06",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "application",
+    "prompt": "En visa ou pendant les essais, pour le thème « Visa et gestion des demandes d’information » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Visa et gestion des demandes d’information », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q07",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "application",
+    "prompt": "En analyse EXE, pour le thème « Analyse du DCE et du CCTP » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Analyse du DCE et du CCTP », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q08",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "application",
+    "prompt": "Dans une note de calcul, pour le thème « CCAP et limites de prestation » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « CCAP et limites de prestation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q09",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "synthèse",
+    "prompt": "En visa ou pendant les essais, pour le thème « Plans, fiches techniques et interfaces » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Plans, fiches techniques et interfaces », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q10",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "synthèse",
+    "prompt": "En analyse EXE, pour le thème « Base de calcul et hypothèses » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Base de calcul et hypothèses », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q11",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "synthèse",
+    "prompt": "Dans une note de calcul, pour le thème « Matrice des livrables et révisions » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Matrice des livrables et révisions », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  },
+  {
+    "id": "M01-Q12",
+    "module_id": "M01",
+    "official_ids": [
+      "T1",
+      "T11",
+      "C1",
+      "C12",
+      "S9-5"
+    ],
+    "calculator_ids": [
+      "CALC-44",
+      "CALC-45"
+    ],
+    "case_ids": [
+      "CASE-04"
+    ],
+    "domain": "Pilotage EXE",
+    "difficulty": "synthèse",
+    "prompt": "En visa ou pendant les essais, pour le thème « Visa et gestion des demandes d’information » du module M01, quelle démarche est la plus défendable ?",
+    "options": [
+      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
+      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
+      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
+      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Revenir aux documents du projet et aux grandeurs physiques.",
+      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+    ],
+    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Visa et gestion des demandes d’information », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "common_errors": [
+      "Mélanger les unités ou les référentiels de pression.",
+      "Utiliser une donnée pédagogique comme une exigence normative.",
+      "Oublier de consigner les écarts et les validations."
+    ],
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "reviewed_at": "2026-12-21"
+  }
+]

@@ -1,0 +1,175 @@
+{
+  "id": "M13",
+  "module_id": "M13",
+  "title_fr": "Acoustique et vibrations",
+  "status": "essentiel",
+  "domain": "Acoustique",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à niveaux en décibels.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S5.2",
+    "S8.A-A7"
+  ],
+  "prerequisite_ids": [
+    "M05"
+  ],
+  "calculator_ids": [
+    "CALC-38",
+    "CALC-39"
+  ],
+  "case_ids": [
+    "CASE-02",
+    "CASE-05"
+  ],
+  "sections": [
+    {
+      "id": "M13-S1",
+      "title": "Niveaux en décibels",
+      "summary": "Cette séquence replace « Niveaux en décibels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Niveaux en décibels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M13-S2",
+      "title": "Puissance et pression acoustiques",
+      "summary": "Cette séquence replace « Puissance et pression acoustiques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Puissance et pression acoustiques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M13-S3",
+      "title": "Propagation et distance",
+      "summary": "Cette séquence replace « Propagation et distance » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Propagation et distance », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M13-S4",
+      "title": "Transmission dans les gaines",
+      "summary": "Cette séquence replace « Transmission dans les gaines » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Transmission dans les gaines », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M13-S5",
+      "title": "Silencieux et sélection fabricant",
+      "summary": "Cette séquence replace « Silencieux et sélection fabricant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Silencieux et sélection fabricant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M13-S6",
+      "title": "Supports et découplage vibratoire",
+      "summary": "Cette séquence replace « Supports et découplage vibratoire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Supports et découplage vibratoire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M13-EX1",
+      "title": "Exemple synthétique : Niveaux en décibels",
+      "statement": "Un dossier pédagogique demande de vérifier niveaux en décibels avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M13-EX2",
+      "title": "Exemple synthétique : Puissance et pression acoustiques",
+      "statement": "Un dossier pédagogique demande de vérifier puissance et pression acoustiques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M13-Q01",
+    "M13-Q02",
+    "M13-Q03",
+    "M13-Q04",
+    "M13-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

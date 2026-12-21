@@ -1,0 +1,182 @@
+{
+  "id": "M12",
+  "module_id": "M12",
+  "title_fr": "Électricité associée",
+  "status": "essentiel",
+  "domain": "Électricité",
+  "duration_minutes": 35,
+  "objectives": [
+    "Analyser une situation EXE liée à monophasé et triphasé.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S5.4",
+    "S8.C-C1",
+    "S8.C-C1-1",
+    "S8.C-C1-2",
+    "S8.C-C2",
+    "S8.C-C2-1",
+    "S8.C-C2-2",
+    "S8.C-C3"
+  ],
+  "prerequisite_ids": [
+    "M00",
+    "M11"
+  ],
+  "calculator_ids": [
+    "CALC-40",
+    "CALC-41",
+    "CALC-42"
+  ],
+  "case_ids": [
+    "CASE-02"
+  ],
+  "sections": [
+    {
+      "id": "M12-S1",
+      "title": "Monophasé et triphasé",
+      "summary": "Cette séquence replace « Monophasé et triphasé » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-40 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Monophasé et triphasé », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M12-S2",
+      "title": "Puissance, courant et cos phi",
+      "summary": "Cette séquence replace « Puissance, courant et cos phi » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-41 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Puissance, courant et cos phi », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M12-S3",
+      "title": "Chute de tension et câbles",
+      "summary": "Cette séquence replace « Chute de tension et câbles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Chute de tension et câbles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M12-S4",
+      "title": "Protections et moteurs",
+      "summary": "Cette séquence replace « Protections et moteurs » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-40 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Protections et moteurs », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M12-S5",
+      "title": "Variateurs de vitesse",
+      "summary": "Cette séquence replace « Variateurs de vitesse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-41 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Variateurs de vitesse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M12-S6",
+      "title": "Signaux 4-20 mA et 0-10 V",
+      "summary": "Cette séquence replace « Signaux 4-20 mA et 0-10 V » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Signaux 4-20 mA et 0-10 V », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M12-EX1",
+      "title": "Exemple synthétique : Monophasé et triphasé",
+      "statement": "Un dossier pédagogique demande de vérifier monophasé et triphasé avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M12-EX2",
+      "title": "Exemple synthétique : Puissance, courant et cos phi",
+      "statement": "Un dossier pédagogique demande de vérifier puissance, courant et cos phi avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M12-Q01",
+    "M12-Q02",
+    "M12-Q03",
+    "M12-Q04",
+    "M12-Q05"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

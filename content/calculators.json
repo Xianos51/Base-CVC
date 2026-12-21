@@ -1,0 +1,6357 @@
+[
+  {
+    "id": "CALC-01",
+    "title": "Conversions et cohérence d’unités",
+    "module_id": "M00",
+    "domain": "Socle",
+    "objective": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution.",
+    "method": "cible = valeur × facteur_vers_SI / facteur_depuis_SI",
+    "source_ids": [
+      "internal-method"
+    ],
+    "validity": "Les facteurs sont fournis et documentés par l’utilisateur. Le contrôle dimensionnel reste à valider.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "cible = valeur × facteur_vers_SI / facteur_depuis_SI",
+    "fields": [
+      {
+        "key": "value",
+        "label": "Valeur à convertir",
+        "unit": "unité initiale",
+        "default": 1000,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "toSi",
+        "label": "Facteur de conversion vers SI",
+        "unit": "facteur",
+        "default": 1,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "fromSi",
+        "label": "Facteur de conversion depuis SI",
+        "unit": "facteur",
+        "default": 1000,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Valeur convertie",
+        "unit": "unité cible",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Contrôle inverse",
+        "unit": "unité initiale",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M00-Q01",
+      "M00-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-01",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "value": 1000,
+          "toSi": 1,
+          "fromSi": 1000
+        },
+        "expected": {
+          "r1": 1,
+          "r2": 1000
+        }
+      },
+      "limit": {
+        "inputs": {
+          "value": 0,
+          "toSi": 1,
+          "fromSi": 1000
+        }
+      },
+      "error": {
+        "inputs": {
+          "value": 1000,
+          "toSi": 1,
+          "fromSi": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-02",
+    "title": "Résistances et coefficient U",
+    "module_id": "M02",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution.",
+    "method": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+    "source_ids": [
+      "fed-consolide"
+    ],
+    "validity": "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+    "fields": [
+      {
+        "key": "area",
+        "label": "Surface de la paroi",
+        "unit": "m²",
+        "default": 12,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "rsi",
+        "label": "Résistance superficielle interne",
+        "unit": "m².K/W",
+        "default": 0.13,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "rse",
+        "label": "Résistance superficielle externe",
+        "unit": "m².K/W",
+        "default": 0.04,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "r1",
+        "label": "Résistance couche 1",
+        "unit": "m².K/W",
+        "default": 1.2,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "r2",
+        "label": "Résistance couche 2",
+        "unit": "m².K/W",
+        "default": 2.1,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "bridge",
+        "label": "Pont thermique linéique ou ponctuel rapporté",
+        "unit": "W/K",
+        "default": 2,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart de température",
+        "unit": "K",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Résistance totale",
+        "unit": "m².K/W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Coefficient U",
+        "unit": "W/(m².K)",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Flux surfacique",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Flux avec pont thermique",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M02-Q01",
+      "M02-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-02",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "area": 12,
+          "rsi": 0.13,
+          "rse": 0.04,
+          "r1": 1.2,
+          "r2": 2.1,
+          "bridge": 2,
+          "deltaT": 20
+        },
+        "expected": {
+          "r1": 3.47,
+          "r2": 0.288184,
+          "r3": 69.164,
+          "r4": 109.164
+        }
+      },
+      "limit": {
+        "inputs": {
+          "area": 12,
+          "rsi": 0.13,
+          "rse": 0.04,
+          "r1": 1.2,
+          "r2": 2.1,
+          "bridge": 2,
+          "deltaT": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "area": 0,
+          "rsi": 0.13,
+          "rse": 0.04,
+          "r1": 1.2,
+          "r2": 2.1,
+          "bridge": 2,
+          "deltaT": 20
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-03",
+    "title": "Déperditions par transmission et air",
+    "module_id": "M02",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution.",
+    "method": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+    "fields": [
+      {
+        "key": "area",
+        "label": "Surface déperditive",
+        "unit": "m²",
+        "default": 50,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "u",
+        "label": "Coefficient U moyen",
+        "unit": "W/(m².K)",
+        "default": 0.5,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart intérieur extérieur",
+        "unit": "K",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "bridge",
+        "label": "Somme des ponts thermiques",
+        "unit": "W/K",
+        "default": 5,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "airFlow",
+        "label": "Débit d’air",
+        "unit": "m³/h",
+        "default": 30,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique de l’air",
+        "unit": "kg/m³",
+        "default": 1.2,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique de l’air",
+        "unit": "J/(kg.K)",
+        "default": 1006,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Transmission surfacique",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Déperdition par air",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Déperdition totale",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M02-Q01",
+      "M02-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-03",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "area": 50,
+          "u": 0.5,
+          "deltaT": 20,
+          "bridge": 5,
+          "airFlow": 30,
+          "density": 1.2,
+          "cp": 1006
+        },
+        "expected": {
+          "r1": 600,
+          "r2": 201.2,
+          "r3": 801.2
+        }
+      },
+      "limit": {
+        "inputs": {
+          "area": 50,
+          "u": 0.5,
+          "deltaT": 0,
+          "bridge": 5,
+          "airFlow": 30,
+          "density": 1.2,
+          "cp": 1006
+        }
+      },
+      "error": {
+        "inputs": {
+          "area": 50,
+          "u": 0,
+          "deltaT": 20,
+          "bridge": 5,
+          "airFlow": 30,
+          "density": 1.2,
+          "cp": 1006
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-04",
+    "title": "Déperditions et gains par air",
+    "module_id": "M02",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier déperditions et gains par air dans une situation d’études d’exécution.",
+    "method": "Qs = Qv/3600×ρ×cp×ΔT ; Ql = Qv/3600×ρ×Δw×L",
+    "source_ids": [
+      "mit-psychrometrics",
+      "internal-method"
+    ],
+    "validity": "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Qs = Qv/3600×ρ×cp×ΔT ; Ql = Qv/3600×ρ×Δw×L",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit volumique",
+        "unit": "m³/h",
+        "default": 100,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 1.2,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique sensible",
+        "unit": "J/(kg.K)",
+        "default": 1006,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart de température",
+        "unit": "K",
+        "default": 10,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "deltaW",
+        "label": "Écart de rapport d’humidité",
+        "unit": "kg/kg air sec",
+        "default": 0.002,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "latentHeat",
+        "label": "Chaleur latente fournie",
+        "unit": "J/kg",
+        "default": 2500000,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance sensible",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance latente",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Puissance totale",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M02-Q01",
+      "M02-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-04",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 100,
+          "density": 1.2,
+          "cp": 1006,
+          "deltaT": 10,
+          "deltaW": 0.002,
+          "latentHeat": 2500000
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 100,
+          "density": 1.2,
+          "cp": 1006,
+          "deltaT": 0,
+          "deltaW": 0,
+          "latentHeat": 2500000
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 0,
+          "density": 1.2,
+          "cp": 1006,
+          "deltaT": 10,
+          "deltaW": 0.002,
+          "latentHeat": 2500000
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-05",
+    "title": "Apports et besoins de froid simplifiés",
+    "module_id": "M02",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution.",
+    "method": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+    "limitations": [
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
+    ],
+    "mode": "standard",
+    "formula": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+    "fields": [
+      {
+        "key": "internal",
+        "label": "Apports internes",
+        "unit": "W",
+        "default": 1500,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "solar",
+        "label": "Apports solaires calculés séparément",
+        "unit": "W",
+        "default": 2000,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "ventS",
+        "label": "Apport ventilation sensible",
+        "unit": "W",
+        "default": 800,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "ventL",
+        "label": "Apport ventilation latent",
+        "unit": "W",
+        "default": 400,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "margin",
+        "label": "Marge pédagogique",
+        "unit": "%",
+        "default": 10,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Besoin sensible avec marge",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Besoin latent avec marge",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Besoin total avec marge",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M02-Q01",
+      "M02-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-05",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "internal": 1500,
+          "solar": 2000,
+          "ventS": 800,
+          "ventL": 400,
+          "margin": 10
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "internal": 0,
+          "solar": 0,
+          "ventS": 0,
+          "ventL": 0,
+          "margin": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "internal": -1,
+          "solar": 2000,
+          "ventS": 800,
+          "ventL": 400,
+          "margin": 10
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-06",
+    "title": "DJU et énergie utile",
+    "module_id": "M02",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution.",
+    "method": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+    "fields": [
+      {
+        "key": "ua",
+        "label": "Coefficient UA",
+        "unit": "W/K",
+        "default": 250,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "dju",
+        "label": "Degrés-jours unifiés fournis",
+        "unit": "K.jour",
+        "default": 2200,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "hours",
+        "label": "Heures par jour",
+        "unit": "h/jour",
+        "default": 24,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": 24
+      },
+      {
+        "key": "efficiency",
+        "label": "Rendement du système",
+        "unit": "%",
+        "default": 90,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": 100
+      },
+      {
+        "key": "coolHours",
+        "label": "Heures de refroidissement",
+        "unit": "h",
+        "default": 500,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "coolLoad",
+        "label": "Puissance frigorifique moyenne",
+        "unit": "W",
+        "default": 2000,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Besoin de chauffage",
+        "unit": "kWh",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Consommation avec rendement",
+        "unit": "kWh",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Besoin de refroidissement",
+        "unit": "kWh",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M02-Q01",
+      "M02-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-06",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "ua": 250,
+          "dju": 2200,
+          "hours": 24,
+          "efficiency": 90,
+          "coolHours": 500,
+          "coolLoad": 2000
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "ua": 250,
+          "dju": 0,
+          "hours": 24,
+          "efficiency": 90,
+          "coolHours": 0,
+          "coolLoad": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "ua": 250,
+          "dju": 2200,
+          "hours": 24,
+          "efficiency": 0,
+          "coolHours": 500,
+          "coolLoad": 2000
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-07",
+    "title": "Puissance et débit thermique",
+    "module_id": "M03",
+    "domain": "Thermique",
+    "objective": "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution.",
+    "method": "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+    "fields": [
+      {
+        "key": "power",
+        "label": "Puissance thermique",
+        "unit": "W",
+        "default": 10000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique du fluide",
+        "unit": "J/(kg.K)",
+        "default": 4180,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart de température",
+        "unit": "K",
+        "default": 10,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Débit massique",
+        "unit": "kg/s",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit volumique",
+        "unit": "m³/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit volumique",
+        "unit": "m³/h",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-07",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "power": 10000,
+          "cp": 4180,
+          "deltaT": 10,
+          "density": 980
+        },
+        "expected": {
+          "r1": 0.239234,
+          "r3": 0.87882
+        }
+      },
+      "limit": {
+        "inputs": {
+          "power": 0.000001,
+          "cp": 4180,
+          "deltaT": 10,
+          "density": 980
+        }
+      },
+      "error": {
+        "inputs": {
+          "power": 10000,
+          "cp": 4180,
+          "deltaT": 0,
+          "density": 980
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-08",
+    "title": "Diamètre et vitesse en conduite",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution.",
+    "method": "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit volumique",
+        "unit": "m³/h",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "diameter",
+        "label": "Diamètre intérieur",
+        "unit": "m",
+        "default": 0.032,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "target",
+        "label": "Vitesse cible fournie",
+        "unit": "m/s",
+        "default": 1.5,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Section intérieure",
+        "unit": "m²",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Vitesse réelle",
+        "unit": "m/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Diamètre pour la vitesse cible",
+        "unit": "m",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-08",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 2,
+          "diameter": 0.032,
+          "target": 1.5
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 0.000001,
+          "diameter": 0.032,
+          "target": 1.5
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 2,
+          "diameter": 0,
+          "target": 1.5
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-09",
+    "title": "Reynolds et régime d’écoulement",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier reynolds et régime d’écoulement dans une situation d’études d’exécution.",
+    "method": "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
+    "fields": [
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "velocity",
+        "label": "Vitesse moyenne",
+        "unit": "m/s",
+        "default": 1.2,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "diameter",
+        "label": "Diamètre hydraulique",
+        "unit": "m",
+        "default": 0.032,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "viscosity",
+        "label": "Viscosité dynamique fournie",
+        "unit": "Pa.s",
+        "default": 0.0005,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Nombre de Reynolds",
+        "unit": "sans unité",
+        "rounding": 0
+      },
+      {
+        "key": "r2",
+        "label": "Indice de régime",
+        "unit": "0 laminaire, 1 transition, 2 turbulent",
+        "rounding": 0
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-09",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "density": 980,
+          "velocity": 1.2,
+          "diameter": 0.032,
+          "viscosity": 0.0005
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "density": 980,
+          "velocity": 0,
+          "diameter": 0.032,
+          "viscosity": 0.0005
+        }
+      },
+      "error": {
+        "inputs": {
+          "density": 980,
+          "velocity": 1.2,
+          "diameter": 0.032,
+          "viscosity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-10",
+    "title": "Darcy et Colebrook",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution.",
+    "method": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+    "source_ids": [
+      "psu-colebrook"
+    ],
+    "validity": "Colebrook pour écoulement turbulent en conduite pleine. Solveurs à 100 itérations maximum et tolérance 1e-12.",
+    "limitations": [
+      "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+      "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
+    ],
+    "mode": "standard",
+    "formula": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+    "fields": [
+      {
+        "key": "reynolds",
+        "label": "Nombre de Reynolds",
+        "unit": "sans unité",
+        "default": 50000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "roughness",
+        "label": "Rugosité relative ε/D",
+        "unit": "sans unité",
+        "default": 0.0002,
+        "origin": "assumption",
+        "min": 0,
+        "max": 0.2
+      },
+      {
+        "key": "diameter",
+        "label": "Diamètre intérieur",
+        "unit": "m",
+        "default": 0.05,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "length",
+        "label": "Longueur",
+        "unit": "m",
+        "default": 40,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "velocity",
+        "label": "Vitesse moyenne",
+        "unit": "m/s",
+        "default": 1.5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Facteur de Darcy",
+        "unit": "sans unité",
+        "rounding": 5
+      },
+      {
+        "key": "r2",
+        "label": "Perte de charge linéaire",
+        "unit": "Pa",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Itérations",
+        "unit": "nombre",
+        "rounding": 0
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-10",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "reynolds": 50000,
+          "roughness": 0.0002,
+          "diameter": 0.05,
+          "length": 40,
+          "density": 980,
+          "velocity": 1.5
+        },
+        "expected": {
+          "r1": 0.021593
+        }
+      },
+      "limit": {
+        "inputs": {
+          "reynolds": 2000,
+          "roughness": 0,
+          "diameter": 0.05,
+          "length": 40,
+          "density": 980,
+          "velocity": 1.5
+        }
+      },
+      "error": {
+        "inputs": {
+          "reynolds": 0,
+          "roughness": 0.0002,
+          "diameter": 0.05,
+          "length": 40,
+          "density": 980,
+          "velocity": 1.5
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-11",
+    "title": "Pertes singulières",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier pertes singulières dans une situation d’études d’exécution.",
+    "method": "Δp = ΣK × ρv²/2",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Les coefficients K doivent provenir d’une source identifiée et correspondre à la même vitesse de référence.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Δp = ΣK × ρv²/2",
+    "fields": [
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "velocity",
+        "label": "Vitesse de référence",
+        "unit": "m/s",
+        "default": 1.5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "k1",
+        "label": "Coefficient K 1",
+        "unit": "sans unité",
+        "default": 0.5,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "k2",
+        "label": "Coefficient K 2",
+        "unit": "sans unité",
+        "default": 1.2,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "k3",
+        "label": "Coefficient K 3",
+        "unit": "sans unité",
+        "default": 0.3,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Pression dynamique",
+        "unit": "Pa",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Perte singulière totale",
+        "unit": "Pa",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-11",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "density": 980,
+          "velocity": 1.5,
+          "k1": 0.5,
+          "k2": 1.2,
+          "k3": 0.3
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "density": 980,
+          "velocity": 1.5,
+          "k1": 0,
+          "k2": 0,
+          "k3": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "density": 980,
+          "velocity": 0,
+          "k1": 0.5,
+          "k2": 1.2,
+          "k3": 0.3
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-12",
+    "title": "Réseaux série et parallèle",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier réseaux série et parallèle dans une situation d’études d’exécution.",
+    "method": "Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune.",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Modèle pédagogique à deux branches et lois quadratiques supposées. Un réseau réel nécessite ses tronçons et courbes.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune.",
+    "fields": [
+      {
+        "key": "pressure",
+        "label": "Pression disponible aux branches",
+        "unit": "Pa",
+        "default": 12000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "r1",
+        "label": "Résistance branche 1",
+        "unit": "Pa/(m³/h)²",
+        "default": 20,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "r2",
+        "label": "Résistance branche 2",
+        "unit": "Pa/(m³/h)²",
+        "default": 45,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "series",
+        "label": "Perte du tronçon commun",
+        "unit": "Pa",
+        "default": 1500,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Débit branche 1",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit branche 2",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit total",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Pression du chemin critique",
+        "unit": "Pa",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-12",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "pressure": 12000,
+          "r1": 20,
+          "r2": 45,
+          "series": 1500
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "pressure": 12000,
+          "r1": 20,
+          "r2": 45,
+          "series": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "pressure": 0,
+          "r1": 20,
+          "r2": 45,
+          "series": 1500
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-13",
+    "title": "Pompe et HMT",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+    "method": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit",
+        "unit": "m³/h",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "head",
+        "label": "Hauteur manométrique totale",
+        "unit": "m",
+        "default": 18,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "pumpEff",
+        "label": "Rendement pompe fourni",
+        "unit": "%",
+        "default": 70,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": 100
+      },
+      {
+        "key": "motorEff",
+        "label": "Rendement moteur et variateur fourni",
+        "unit": "%",
+        "default": 90,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance hydraulique",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance absorbée estimée",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Énergie spécifique",
+        "unit": "Wh/m³",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-13",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 5,
+          "head": 18,
+          "density": 980,
+          "pumpEff": 70,
+          "motorEff": 90
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 0.000001,
+          "head": 0.000001,
+          "density": 980,
+          "pumpEff": 70,
+          "motorEff": 90
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 5,
+          "head": 18,
+          "density": 980,
+          "pumpEff": 0,
+          "motorEff": 90
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-14",
+    "title": "NPSH disponible",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+    "method": "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+    "fields": [
+      {
+        "key": "surface",
+        "label": "Pression absolue sur la surface",
+        "unit": "Pa",
+        "default": 101325,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "staticHead",
+        "label": "Hauteur statique positive en charge",
+        "unit": "m",
+        "default": 2,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "losses",
+        "label": "Pertes sur la conduite d’aspiration",
+        "unit": "Pa",
+        "default": 4000,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "vapor",
+        "label": "Tension de vapeur absolue fournie",
+        "unit": "Pa",
+        "default": 2300,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "required",
+        "label": "NPSH requis fabricant",
+        "unit": "m",
+        "default": 3,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "NPSH disponible",
+        "unit": "m",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Marge par rapport au NPSH requis",
+        "unit": "m",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-14",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "surface": 101325,
+          "staticHead": 2,
+          "losses": 4000,
+          "vapor": 2300,
+          "density": 980,
+          "required": 3
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "surface": 101325,
+          "staticHead": 0,
+          "losses": 0,
+          "vapor": 2300,
+          "density": 980,
+          "required": 3
+        }
+      },
+      "error": {
+        "inputs": {
+          "surface": 101325,
+          "staticHead": 2,
+          "losses": 4000,
+          "vapor": 2300,
+          "density": 0,
+          "required": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-15",
+    "title": "Vase d’expansion pédagogique",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+    "method": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+    "limitations": [
+      "Ne dimensionne pas un équipement de sécurité.",
+      "Ne vaut pas vérification réglementaire des équipements sous pression."
+    ],
+    "mode": "standard",
+    "formula": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+    "fields": [
+      {
+        "key": "volume",
+        "label": "Volume d’eau de l’installation",
+        "unit": "L",
+        "default": 1000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "expansion",
+        "label": "Coefficient de dilatation fourni",
+        "unit": "%",
+        "default": 3,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "precharge",
+        "label": "Pression absolue de gonflage",
+        "unit": "bar abs",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "maximum",
+        "label": "Pression absolue maximale admissible",
+        "unit": "bar abs",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Volume de dilatation",
+        "unit": "L",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Facteur d’acceptation simplifié",
+        "unit": "sans unité",
+        "rounding": 5
+      },
+      {
+        "key": "r3",
+        "label": "Volume utile minimal estimé",
+        "unit": "L",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-15",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "volume": 1000,
+          "expansion": 3,
+          "precharge": 2,
+          "maximum": 5
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "volume": 1000,
+          "expansion": 0,
+          "precharge": 2,
+          "maximum": 5
+        }
+      },
+      "error": {
+        "inputs": {
+          "volume": 1000,
+          "expansion": 3,
+          "precharge": 2,
+          "maximum": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-16",
+    "title": "Vanne Kv et autorité",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution.",
+    "method": "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Formule Kv pour eau, avec unités précisées. Sélection et réglage sur données fabricant.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit d’eau",
+        "unit": "m³/h",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaP",
+        "label": "Perte de charge de la vanne",
+        "unit": "bar",
+        "default": 0.2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "circuit",
+        "label": "Perte de charge du circuit variable",
+        "unit": "bar",
+        "default": 0.8,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Kv requis",
+        "unit": "m³/h/√bar",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Autorité de la vanne",
+        "unit": "%",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-16",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 2,
+          "deltaP": 0.2,
+          "density": 980,
+          "circuit": 0.8
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 2,
+          "deltaP": 0.2,
+          "density": 980,
+          "circuit": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 2,
+          "deltaP": 0,
+          "density": 980,
+          "circuit": 0.8
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-17",
+    "title": "Émetteurs et correction de puissance",
+    "module_id": "M04",
+    "domain": "Chauffage",
+    "objective": "Calculer et vérifier émetteurs et correction de puissance dans une situation d’études d’exécution.",
+    "method": "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
+    "source_ids": [
+      "user-data"
+    ],
+    "validity": "Aucune loi universelle implémentée. Les quatre données doivent venir de la documentation de l’émetteur.",
+    "limitations": [
+      "Le résultat n’est pas validé sans notice fabricant identifiée."
+    ],
+    "mode": "user_data",
+    "formula": "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
+    "fields": [
+      {
+        "key": "catalog",
+        "label": "Puissance du catalogue",
+        "unit": "W",
+        "default": 1200,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "catalogDt",
+        "label": "ΔT de référence du catalogue",
+        "unit": "K",
+        "default": 50,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "actualDt",
+        "label": "ΔT réel du projet",
+        "unit": "K",
+        "default": 30,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "exponent",
+        "label": "Exposant de la notice fabricant",
+        "unit": "sans unité",
+        "default": 1,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance corrigée",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M04-Q01",
+      "M04-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-17",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "catalog": 1200,
+          "catalogDt": 50,
+          "actualDt": 30,
+          "exponent": 1
+        },
+        "expected": {
+          "r1": 720
+        }
+      },
+      "limit": {
+        "inputs": {
+          "catalog": 1200,
+          "catalogDt": 50,
+          "actualDt": 0.000001,
+          "exponent": 1
+        }
+      },
+      "error": {
+        "inputs": {
+          "catalog": 1200,
+          "catalogDt": 50,
+          "actualDt": 30,
+          "exponent": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-18",
+    "title": "Glycol et protection hors gel",
+    "module_id": "M03",
+    "domain": "Hydraulique",
+    "objective": "Calculer et vérifier glycol et protection hors gel dans une situation d’études d’exécution.",
+    "method": "qm = Qv/3600×ρ ; P = qm×cp×ΔT",
+    "source_ids": [
+      "user-data"
+    ],
+    "validity": "Propriétés du mélange obligatoirement fournies pour la concentration et la température considérées.",
+    "limitations": [
+      "Aucune propriété du glycol n’est interpolée ou inventée.",
+      "Vérifier la réduction de performance des équipements et la protection hors gel avec le fabricant."
+    ],
+    "mode": "user_data",
+    "formula": "qm = Qv/3600×ρ ; P = qm×cp×ΔT",
+    "fields": [
+      {
+        "key": "concentration",
+        "label": "Concentration fournie",
+        "unit": "% massique",
+        "default": 30,
+        "origin": "user_data",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "freeze",
+        "label": "Point de congélation fabricant",
+        "unit": "°C",
+        "default": -15,
+        "origin": "user_data",
+        "min": null,
+        "max": 0
+      },
+      {
+        "key": "flow",
+        "label": "Débit volumique",
+        "unit": "m³/h",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique du mélange fournie",
+        "unit": "J/(kg.K)",
+        "default": 3800,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique du mélange fournie",
+        "unit": "kg/m³",
+        "default": 1040,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart de température",
+        "unit": "K",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance thermique du mélange",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit massique",
+        "unit": "kg/s",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M03-Q01",
+      "M03-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-18",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "concentration": 30,
+          "freeze": -15,
+          "flow": 2,
+          "cp": 3800,
+          "density": 1040,
+          "deltaT": 5
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "concentration": 0,
+          "freeze": 0,
+          "flow": 2,
+          "cp": 3800,
+          "density": 1040,
+          "deltaT": 5
+        }
+      },
+      "error": {
+        "inputs": {
+          "concentration": 30,
+          "freeze": -15,
+          "flow": 2,
+          "cp": 0,
+          "density": 1040,
+          "deltaT": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-19",
+    "title": "Gaine circulaire et rectangulaire",
+    "module_id": "M05",
+    "domain": "Aéraulique",
+    "objective": "Calculer et vérifier gaine circulaire et rectangulaire dans une situation d’études d’exécution.",
+    "method": "v = (Q/3600)/A ; Dh = 2ab/(a+b). Le diamètre équivalent est une donnée utilisateur sourcée.",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Sections pleines et débit permanent. Aucune équivalence de perte de charge n’est déduite sans méthode sourcée.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "user_data",
+    "formula": "v = (Q/3600)/A ; Dh = 2ab/(a+b). Le diamètre équivalent est une donnée utilisateur sourcée.",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit d’air",
+        "unit": "m³/h",
+        "default": 1000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "width",
+        "label": "Largeur rectangulaire",
+        "unit": "m",
+        "default": 0.4,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "height",
+        "label": "Hauteur rectangulaire",
+        "unit": "m",
+        "default": 0.25,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "equivalent",
+        "label": "Diamètre équivalent fourni par une méthode sourcée",
+        "unit": "m",
+        "default": 0.35,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Section rectangulaire",
+        "unit": "m²",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Vitesse rectangulaire",
+        "unit": "m/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Diamètre hydraulique",
+        "unit": "m",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Vitesse dans le circulaire équivalent",
+        "unit": "m/s",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M05-Q01",
+      "M05-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-19",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 1000,
+          "width": 0.4,
+          "height": 0.25,
+          "equivalent": 0.35
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 0.000001,
+          "width": 0.4,
+          "height": 0.25,
+          "equivalent": 0.35
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 1000,
+          "width": 0,
+          "height": 0.25,
+          "equivalent": 0.35
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-20",
+    "title": "Réseau aéraulique à deux branches",
+    "module_id": "M05",
+    "domain": "Aéraulique",
+    "objective": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution.",
+    "method": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+    "fields": [
+      {
+        "key": "pressure",
+        "label": "Pression disponible aux branches",
+        "unit": "Pa",
+        "default": 250,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "r1",
+        "label": "Résistance branche 1",
+        "unit": "Pa/(m³/h)²",
+        "default": 0.02,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "r2",
+        "label": "Résistance branche 2",
+        "unit": "Pa/(m³/h)²",
+        "default": 0.04,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "series",
+        "label": "Perte du tronçon commun",
+        "unit": "Pa",
+        "default": 40,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Débit branche 1",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit branche 2",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit total",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Pression du chemin critique",
+        "unit": "Pa",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M05-Q01",
+      "M05-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-20",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "pressure": 250,
+          "r1": 0.02,
+          "r2": 0.04,
+          "series": 40
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "pressure": 250,
+          "r1": 0.02,
+          "r2": 0.04,
+          "series": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "pressure": 0,
+          "r1": 0.02,
+          "r2": 0.04,
+          "series": 40
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-21",
+    "title": "Ventilateur, SFP et similitude",
+    "module_id": "M05",
+    "domain": "Aéraulique",
+    "objective": "Calculer et vérifier ventilateur, sfp et similitude dans une situation d’études d’exécution.",
+    "method": "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Lois de similitude pour même ventilateur, même rendement supposé et conditions proches. SFP exprimé ici en W/(m³/h).",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit",
+        "unit": "m³/h",
+        "default": 2000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "pressure",
+        "label": "Pression totale",
+        "unit": "Pa",
+        "default": 400,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "fanEff",
+        "label": "Rendement ventilateur fourni",
+        "unit": "%",
+        "default": 65,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": 100
+      },
+      {
+        "key": "driveEff",
+        "label": "Rendement moteur et transmission fourni",
+        "unit": "%",
+        "default": 90,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": 100
+      },
+      {
+        "key": "speedRatio",
+        "label": "Rapport de vitesse N2/N1",
+        "unit": "sans unité",
+        "default": 1.1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "densityRatio",
+        "label": "Rapport de masse volumique ρ2/ρ1",
+        "unit": "sans unité",
+        "default": 1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance aéraulique",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance électrique estimée",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "SFP",
+        "unit": "W/(m³/h)",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Débit à vitesse 2",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r5",
+        "label": "Pression à vitesse 2",
+        "unit": "Pa",
+        "rounding": 3
+      },
+      {
+        "key": "r6",
+        "label": "Puissance aéraulique à vitesse 2",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M05-Q01",
+      "M05-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-21",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 2000,
+          "pressure": 400,
+          "fanEff": 65,
+          "driveEff": 90,
+          "speedRatio": 1.1,
+          "densityRatio": 1
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 2000,
+          "pressure": 400,
+          "fanEff": 65,
+          "driveEff": 90,
+          "speedRatio": 1,
+          "densityRatio": 1
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 2000,
+          "pressure": 400,
+          "fanEff": 0,
+          "driveEff": 90,
+          "speedRatio": 1.1,
+          "densityRatio": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-22",
+    "title": "Mesure au tube de Pitot",
+    "module_id": "M05",
+    "domain": "Aéraulique",
+    "objective": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution.",
+    "method": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Vitesse uniforme équivalente. Une traverse et un profil de vitesse réels sont nécessaires pour une mesure représentative.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+    "fields": [
+      {
+        "key": "velocityPressure",
+        "label": "Pression vitesse moyenne",
+        "unit": "Pa",
+        "default": 25,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique de l’air",
+        "unit": "kg/m³",
+        "default": 1.2,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "area",
+        "label": "Section de mesure",
+        "unit": "m²",
+        "default": 0.2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "pressureUncertainty",
+        "label": "Incertitude relative sur pression vitesse",
+        "unit": "%",
+        "default": 4,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "areaUncertainty",
+        "label": "Incertitude relative sur section",
+        "unit": "%",
+        "default": 2,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Vitesse moyenne estimée",
+        "unit": "m/s",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit volumique",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Incertitude relative composée simplifiée",
+        "unit": "%",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M05-Q01",
+      "M05-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-22",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "velocityPressure": 25,
+          "density": 1.2,
+          "area": 0.2,
+          "pressureUncertainty": 4,
+          "areaUncertainty": 2
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "velocityPressure": 0.000001,
+          "density": 1.2,
+          "area": 0.2,
+          "pressureUncertainty": 0,
+          "areaUncertainty": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "velocityPressure": 25,
+          "density": 1.2,
+          "area": 0,
+          "pressureUncertainty": 4,
+          "areaUncertainty": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-23",
+    "title": "Étanchéité des gaines en données utilisateur",
+    "module_id": "M07",
+    "domain": "Aéraulique",
+    "objective": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution.",
+    "method": "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+    "source_ids": [
+      "user-data"
+    ],
+    "validity": "Aucune classe ni coefficient normatif n’est intégré.",
+    "limitations": [
+      "Le coefficient, l’exposant, la classe et le périmètre d’essai doivent être validés avant conclusion."
+    ],
+    "mode": "user_data",
+    "formula": "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+    "fields": [
+      {
+        "key": "pressure",
+        "label": "Pression d’essai",
+        "unit": "Pa",
+        "default": 400,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "coefficient",
+        "label": "Coefficient de fuite fourni",
+        "unit": "m³/(h.m².Pa^n)",
+        "default": 0.01,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "exponent",
+        "label": "Exposant de la méthode fournie",
+        "unit": "sans unité",
+        "default": 0.65,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "surface",
+        "label": "Surface de gaine concernée",
+        "unit": "m²",
+        "default": 100,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "measured",
+        "label": "Fuite mesurée",
+        "unit": "m³/h",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Fuite admissible calculée",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Écart mesure moins admissible",
+        "unit": "m³/h",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Ratio mesure sur admissible",
+        "unit": "sans unité",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M07-Q01",
+      "M07-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-23",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "pressure": 400,
+          "coefficient": 0.01,
+          "exponent": 0.65,
+          "surface": 100,
+          "measured": 20
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "pressure": 400,
+          "coefficient": 0.01,
+          "exponent": 0.65,
+          "surface": 100,
+          "measured": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "pressure": 400,
+          "coefficient": 0,
+          "exponent": 0.65,
+          "surface": 100,
+          "measured": 20
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-24",
+    "title": "Propriétés de l’air humide",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution.",
+    "method": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+    "source_ids": [
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
+    ],
+    "validity": "Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé.",
+    "limitations": [
+      "Vérifier la pression et le domaine avant usage.",
+      "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
+    ],
+    "mode": "standard",
+    "formula": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+    "fields": [
+      {
+        "key": "dryBulb",
+        "label": "Température sèche",
+        "unit": "°C",
+        "default": 25,
+        "origin": "educational_default",
+        "min": -100,
+        "max": 200
+      },
+      {
+        "key": "rh",
+        "label": "Humidité relative",
+        "unit": "%",
+        "default": 50,
+        "origin": "educational_default",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "pressure",
+        "label": "Pression atmosphérique absolue si altitude = 0",
+        "unit": "Pa",
+        "default": 101325,
+        "origin": "assumption",
+        "min": 10000,
+        "max": 200000
+      },
+      {
+        "key": "altitude",
+        "label": "Altitude, ou 0 pour utiliser la pression manuelle",
+        "unit": "m",
+        "default": 0,
+        "origin": "assumption",
+        "min": -500,
+        "max": 10000
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Rapport d’humidité",
+        "unit": "kg/kg air sec",
+        "rounding": 6
+      },
+      {
+        "key": "r2",
+        "label": "Point de rosée",
+        "unit": "°C",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Température humide thermodynamique",
+        "unit": "°C",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Enthalpie massique",
+        "unit": "kJ/kg air sec",
+        "rounding": 4
+      },
+      {
+        "key": "r5",
+        "label": "Volume massique",
+        "unit": "m³/kg air sec",
+        "rounding": 5
+      },
+      {
+        "key": "r6",
+        "label": "Masse volumique humide",
+        "unit": "kg/m³",
+        "rounding": 4
+      },
+      {
+        "key": "r7",
+        "label": "Pression partielle de vapeur",
+        "unit": "Pa",
+        "rounding": 2
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-24",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "dryBulb": 25,
+          "rh": 50,
+          "pressure": 101325,
+          "altitude": 0
+        },
+        "expected": {
+          "r2": 13.863973
+        }
+      },
+      "limit": {
+        "inputs": {
+          "dryBulb": 25,
+          "rh": 0,
+          "pressure": 101325,
+          "altitude": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "dryBulb": 25,
+          "rh": 50,
+          "pressure": 0,
+          "altitude": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-25",
+    "title": "Mélange et processus sur l’air",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution.",
+    "method": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+    "source_ids": [
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
+    ],
+    "validity": "Mélange adiabatique sans apport ni retrait d’eau. Chauffage ultérieur à rapport d’humidité constant.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+    "fields": [
+      {
+        "key": "flow1",
+        "label": "Débit massique d’air sec 1",
+        "unit": "kg/s",
+        "default": 0.5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "t1",
+        "label": "Température sèche 1",
+        "unit": "°C",
+        "default": 30,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "w1",
+        "label": "Rapport d’humidité 1",
+        "unit": "kg/kg",
+        "default": 0.01,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "flow2",
+        "label": "Débit massique d’air sec 2",
+        "unit": "kg/s",
+        "default": 0.5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "t2",
+        "label": "Température sèche 2",
+        "unit": "°C",
+        "default": 20,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "w2",
+        "label": "Rapport d’humidité 2",
+        "unit": "kg/kg",
+        "default": 0.005,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "targetT",
+        "label": "Température cible après chauffage",
+        "unit": "°C",
+        "default": 25,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Débit massique total d’air sec",
+        "unit": "kg/s",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Température du mélange",
+        "unit": "°C",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Rapport d’humidité du mélange",
+        "unit": "kg/kg",
+        "rounding": 6
+      },
+      {
+        "key": "r4",
+        "label": "Enthalpie du mélange",
+        "unit": "kJ/kg air sec",
+        "rounding": 4
+      },
+      {
+        "key": "r5",
+        "label": "Puissance pour atteindre la cible à humidité constante",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-25",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow1": 0.5,
+          "t1": 30,
+          "w1": 0.01,
+          "flow2": 0.5,
+          "t2": 20,
+          "w2": 0.005,
+          "targetT": 25
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow1": 0.5,
+          "t1": 30,
+          "w1": 0.01,
+          "flow2": 0.5,
+          "t2": 20,
+          "w2": 0.005,
+          "targetT": 20
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow1": 0,
+          "t1": 30,
+          "w1": 0.01,
+          "flow2": 0.5,
+          "t2": 20,
+          "w2": 0.005,
+          "targetT": 25
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-26",
+    "title": "Batterie froide et condensation",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution.",
+    "method": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+    "source_ids": [
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
+    ],
+    "validity": "Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+    "limitations": [
+      "Détecte la sursaturation et les états incohérents.",
+      "Ne remplace pas le profil réel de la batterie."
+    ],
+    "mode": "standard",
+    "formula": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit massique d’air sec",
+        "unit": "kg/s",
+        "default": 1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "inT",
+        "label": "Température sèche entrante",
+        "unit": "°C",
+        "default": 30,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "inW",
+        "label": "Rapport d’humidité entrant",
+        "unit": "kg/kg",
+        "default": 0.012,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "adp",
+        "label": "Point de rosée de l’appareil",
+        "unit": "°C",
+        "default": 10,
+        "origin": "educational_default",
+        "min": -50,
+        "max": 100
+      },
+      {
+        "key": "bypass",
+        "label": "Facteur de contournement",
+        "unit": "sans unité",
+        "default": 0.15,
+        "origin": "assumption",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "key": "pressure",
+        "label": "Pression atmosphérique absolue",
+        "unit": "Pa",
+        "default": 101325,
+        "origin": "assumption",
+        "min": 10000,
+        "max": 200000
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance sensible",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance latente",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Puissance totale",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Condensats",
+        "unit": "kg/h",
+        "rounding": 4
+      },
+      {
+        "key": "r5",
+        "label": "Température sèche sortante estimée",
+        "unit": "°C",
+        "rounding": 3
+      },
+      {
+        "key": "r6",
+        "label": "Rapport d’humidité sortant estimé",
+        "unit": "kg/kg",
+        "rounding": 6
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-26",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 1,
+          "inT": 30,
+          "inW": 0.012,
+          "adp": 10,
+          "bypass": 0.15,
+          "pressure": 101325
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 1,
+          "inT": 30,
+          "inW": 0.012,
+          "adp": 10,
+          "bypass": 0,
+          "pressure": 101325
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 1,
+          "inT": 30,
+          "inW": 0.012,
+          "adp": 10,
+          "bypass": 1.1,
+          "pressure": 101325
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-27",
+    "title": "Batterie chaude et débit d’eau",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier batterie chaude et débit d’eau dans une situation d’études d’exécution.",
+    "method": "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+    "source_ids": [
+      "psychrolib",
+      "internal-method"
+    ],
+    "validity": "Bilan permanent sans pertes. Les rapports d’humidité sont supposés constants dans cette version.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+    "fields": [
+      {
+        "key": "airFlow",
+        "label": "Débit massique d’air sec",
+        "unit": "kg/s",
+        "default": 1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "airIn",
+        "label": "Température air entrante",
+        "unit": "°C",
+        "default": 15,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "airOut",
+        "label": "Température air sortante",
+        "unit": "°C",
+        "default": 25,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "humidity",
+        "label": "Rapport d’humidité constant de l’air",
+        "unit": "kg/kg air sec",
+        "default": 0.005,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "waterIn",
+        "label": "Température eau entrante",
+        "unit": "°C",
+        "default": 60,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "waterOut",
+        "label": "Température eau sortante",
+        "unit": "°C",
+        "default": 45,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique de l’eau",
+        "unit": "J/(kg.K)",
+        "default": 4180,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "measuredWater",
+        "label": "Débit massique d’eau mesuré",
+        "unit": "kg/s",
+        "default": 0.2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance transférée à l’air",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit d’eau théorique",
+        "unit": "kg/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Écart du débit mesuré",
+        "unit": "%",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-27",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "airFlow": 1,
+          "airIn": 15,
+          "airOut": 25,
+          "humidity": 0.005,
+          "waterIn": 60,
+          "waterOut": 45,
+          "cp": 4180,
+          "measuredWater": 0.2
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "airFlow": 1,
+          "airIn": 15,
+          "airOut": 15,
+          "humidity": 0.005,
+          "waterIn": 60,
+          "waterOut": 45,
+          "cp": 4180,
+          "measuredWater": 0.2
+        }
+      },
+      "error": {
+        "inputs": {
+          "airFlow": 1,
+          "airIn": 15,
+          "airOut": 25,
+          "humidity": 0.005,
+          "waterIn": 60,
+          "waterOut": 60,
+          "cp": 4180,
+          "measuredWater": 0.2
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-28",
+    "title": "Récupération d’énergie",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution.",
+    "method": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+    "source_ids": [
+      "psychrolib",
+      "user-data"
+    ],
+    "validity": "Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "user_data",
+    "formula": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+    "fields": [
+      {
+        "key": "flow",
+        "label": "Débit massique d’air sec neuf",
+        "unit": "kg/s",
+        "default": 1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "outdoorT",
+        "label": "Température air neuf",
+        "unit": "°C",
+        "default": 5,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "exhaustT",
+        "label": "Température air extrait",
+        "unit": "°C",
+        "default": 20,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "sensibleEff",
+        "label": "Efficacité sensible fournie",
+        "unit": "%",
+        "default": 70,
+        "origin": "user_data",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "latentEff",
+        "label": "Efficacité latente fournie",
+        "unit": "%",
+        "default": 50,
+        "origin": "user_data",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "outdoorW",
+        "label": "Rapport d’humidité air neuf",
+        "unit": "kg/kg",
+        "default": 0.004,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "exhaustW",
+        "label": "Rapport d’humidité air extrait",
+        "unit": "kg/kg",
+        "default": 0.008,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "pressure",
+        "label": "Pression atmosphérique absolue",
+        "unit": "Pa",
+        "default": 101325,
+        "origin": "assumption",
+        "min": 10000,
+        "max": 200000
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Température air neuf après récupération",
+        "unit": "°C",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Rapport d’humidité après récupération",
+        "unit": "kg/kg",
+        "rounding": 6
+      },
+      {
+        "key": "r3",
+        "label": "Puissance sensible récupérée",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Puissance latente récupérée",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r5",
+        "label": "Puissance totale récupérée",
+        "unit": "kW",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-28",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "flow": 1,
+          "outdoorT": 5,
+          "exhaustT": 20,
+          "sensibleEff": 70,
+          "latentEff": 50,
+          "outdoorW": 0.004,
+          "exhaustW": 0.008,
+          "pressure": 101325
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "flow": 1,
+          "outdoorT": 5,
+          "exhaustT": 20,
+          "sensibleEff": 0,
+          "latentEff": 0,
+          "outdoorW": 0.004,
+          "exhaustW": 0.008,
+          "pressure": 101325
+        }
+      },
+      "error": {
+        "inputs": {
+          "flow": 1,
+          "outdoorT": 5,
+          "exhaustT": 20,
+          "sensibleEff": 101,
+          "latentEff": 50,
+          "outdoorW": 0.004,
+          "exhaustW": 0.008,
+          "pressure": 101325
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-29",
+    "title": "Diagramme de l’air humide interactif",
+    "module_id": "M06",
+    "domain": "Psychrométrie",
+    "objective": "Calculer et vérifier diagramme de l’air humide interactif dans une situation d’études d’exécution.",
+    "method": "Courbes calculées avec PsychroLib. Le composant SVG permet zoom, déplacement, points et trajectoires, avec exports SVG, PNG et CSV.",
+    "source_ids": [
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
+    ],
+    "validity": "Domaine PsychroLib. Le graphique est une aide à l’analyse, pas une validation de processus.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Courbes calculées avec PsychroLib. Le composant SVG permet zoom, déplacement, points et trajectoires, avec exports SVG, PNG et CSV.",
+    "fields": [
+      {
+        "key": "pressure",
+        "label": "Pression atmosphérique",
+        "unit": "Pa",
+        "default": 101325,
+        "origin": "assumption",
+        "min": 10000,
+        "max": 200000
+      },
+      {
+        "key": "minT",
+        "label": "Température minimale du graphique",
+        "unit": "°C",
+        "default": 0,
+        "origin": "educational_default",
+        "min": -50,
+        "max": 100
+      },
+      {
+        "key": "maxT",
+        "label": "Température maximale du graphique",
+        "unit": "°C",
+        "default": 40,
+        "origin": "educational_default",
+        "min": -49,
+        "max": 150
+      },
+      {
+        "key": "pointT",
+        "label": "Température du point",
+        "unit": "°C",
+        "default": 25,
+        "origin": "educational_default",
+        "min": -50,
+        "max": 150
+      },
+      {
+        "key": "pointRh",
+        "label": "Humidité relative du point",
+        "unit": "%",
+        "default": 50,
+        "origin": "educational_default",
+        "min": 0,
+        "max": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Rapport d’humidité à saturation à Tmin",
+        "unit": "kg/kg",
+        "rounding": 6
+      },
+      {
+        "key": "r2",
+        "label": "Rapport d’humidité à saturation à Tmax",
+        "unit": "kg/kg",
+        "rounding": 6
+      },
+      {
+        "key": "r3",
+        "label": "Rapport d’humidité du point",
+        "unit": "kg/kg",
+        "rounding": 6
+      },
+      {
+        "key": "r4",
+        "label": "Enthalpie du point",
+        "unit": "kJ/kg air sec",
+        "rounding": 4
+      },
+      {
+        "key": "r5",
+        "label": "Point de rosée du point",
+        "unit": "°C",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M06-Q01",
+      "M06-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-29",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "pressure": 101325,
+          "minT": 0,
+          "maxT": 40,
+          "pointT": 25,
+          "pointRh": 50
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "pressure": 101325,
+          "minT": 0,
+          "maxT": 40,
+          "pointT": 25,
+          "pointRh": 100
+        }
+      },
+      "error": {
+        "inputs": {
+          "pressure": 101325,
+          "minT": 0,
+          "maxT": -100,
+          "pointT": 25,
+          "pointRh": 50
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-30",
+    "title": "Besoins et production ECS",
+    "module_id": "M09",
+    "domain": "Plomberie",
+    "objective": "Calculer et vérifier besoins et production ecs dans une situation d’études d’exécution.",
+    "method": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "La chaleur massique de l’eau est approximée à 4,186 kJ/(kg.K). Profil et simultanéité doivent être sourcés.",
+    "limitations": [
+      "Ne valide pas le risque sanitaire ni la réglementation applicable."
+    ],
+    "mode": "user_data",
+    "formula": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+    "fields": [
+      {
+        "key": "occupants",
+        "label": "Nombre d’occupants",
+        "unit": "personnes",
+        "default": 12,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "profile",
+        "label": "Volume de puisage unitaire fourni",
+        "unit": "L/(personne.jour)",
+        "default": 60,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "simultaneity",
+        "label": "Facteur de simultanéité fourni",
+        "unit": "sans unité",
+        "default": 2,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "coldT",
+        "label": "Température eau froide",
+        "unit": "°C",
+        "default": 10,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "hotT",
+        "label": "Température ECS",
+        "unit": "°C",
+        "default": 55,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "storageHours",
+        "label": "Heures de puisage représentées par le stockage",
+        "unit": "h",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": 24
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Volume quotidien",
+        "unit": "L/jour",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance moyenne",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Puissance de pointe avec facteur fourni",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Volume de stockage estimé",
+        "unit": "L",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M09-Q01",
+      "M09-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-30",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "occupants": 12,
+          "profile": 60,
+          "simultaneity": 2,
+          "coldT": 10,
+          "hotT": 55,
+          "storageHours": 2
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "occupants": 12,
+          "profile": 60,
+          "simultaneity": 2,
+          "coldT": 10,
+          "hotT": 55,
+          "storageHours": 0.000001
+        }
+      },
+      "error": {
+        "inputs": {
+          "occupants": 12,
+          "profile": 60,
+          "simultaneity": 2,
+          "coldT": 10,
+          "hotT": 10,
+          "storageHours": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-31",
+    "title": "Bouclage ECS",
+    "module_id": "M09",
+    "domain": "Plomberie",
+    "objective": "Calculer et vérifier bouclage ecs dans une situation d’études d’exécution.",
+    "method": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Bilan thermique permanent. Les pertes linéiques doivent intégrer tube, isolation et conditions réelles.",
+    "limitations": [
+      "Aucune consigne sanitaire n’est validée par cet outil.",
+      "Vérifier légionelles, équilibrage et notices des équipements."
+    ],
+    "mode": "user_data",
+    "formula": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+    "fields": [
+      {
+        "key": "length",
+        "label": "Longueur de bouclage",
+        "unit": "m",
+        "default": 80,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "lossPerM",
+        "label": "Perte thermique linéique fournie",
+        "unit": "W/m",
+        "default": 8,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "deltaT",
+        "label": "Écart de température admissible",
+        "unit": "K",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "cp",
+        "label": "Chaleur massique de l’eau",
+        "unit": "J/(kg.K)",
+        "default": 4180,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "density",
+        "label": "Masse volumique de l’eau",
+        "unit": "kg/m³",
+        "default": 980,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Pertes totales",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit massique de recirculation",
+        "unit": "kg/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit volumique de recirculation",
+        "unit": "L/h",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M09-Q01",
+      "M09-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-31",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "length": 80,
+          "lossPerM": 8,
+          "deltaT": 5,
+          "cp": 4180,
+          "density": 980
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "length": 80,
+          "lossPerM": 8,
+          "deltaT": 0.000001,
+          "cp": 4180,
+          "density": 980
+        }
+      },
+      "error": {
+        "inputs": {
+          "length": 80,
+          "lossPerM": 8,
+          "deltaT": 0,
+          "cp": 4180,
+          "density": 980
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-32",
+    "title": "Évacuation gravitaire avec rayon hydraulique fourni",
+    "module_id": "M09",
+    "domain": "Plomberie",
+    "objective": "Calculer et vérifier évacuation gravitaire avec rayon hydraulique fourni dans une situation d’études d’exécution.",
+    "method": "A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Modèle de Manning avec rayon hydraulique fourni. L’approximation de section ne constitue pas un calcul de profil de remplissage.",
+    "limitations": [
+      "Aucune validation DTU automatique.",
+      "Vérifier pente, remplissage, vitesse, capacité et prescriptions du projet avec une méthode complète."
+    ],
+    "mode": "user_data",
+    "formula": "A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600",
+    "fields": [
+      {
+        "key": "diameter",
+        "label": "Diamètre intérieur",
+        "unit": "m",
+        "default": 0.1,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "slope",
+        "label": "Pente",
+        "unit": "m/m",
+        "default": 0.02,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "roughness",
+        "label": "Coefficient de Manning fourni",
+        "unit": "sans unité",
+        "default": 0.013,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "fill",
+        "label": "Taux de remplissage de la section",
+        "unit": "%",
+        "default": 50,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": 100
+      },
+      {
+        "key": "radius",
+        "label": "Rayon hydraulique fourni par la méthode retenue",
+        "unit": "m",
+        "default": 0.025,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Section mouillée approximée",
+        "unit": "m²",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Vitesse de Manning",
+        "unit": "m/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit correspondant",
+        "unit": "m³/h",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M09-Q01",
+      "M09-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-32",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "diameter": 0.1,
+          "slope": 0.02,
+          "roughness": 0.013,
+          "fill": 50,
+          "radius": 0.025
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "diameter": 0.1,
+          "slope": 0.02,
+          "roughness": 0.013,
+          "fill": 100,
+          "radius": 0.025
+        }
+      },
+      "error": {
+        "inputs": {
+          "diameter": 0.1,
+          "slope": 0,
+          "roughness": 0.013,
+          "fill": 50,
+          "radius": 0.025
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-33",
+    "title": "Eaux pluviales par méthode rationnelle",
+    "module_id": "M09",
+    "domain": "Plomberie",
+    "objective": "Calculer et vérifier eaux pluviales par méthode rationnelle dans une situation d’études d’exécution.",
+    "method": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Méthode rationnelle simplifiée. Intensité, durée, période de retour et coefficient doivent être justifiés pour le projet.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "user_data",
+    "formula": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+    "fields": [
+      {
+        "key": "area",
+        "label": "Surface contributrice",
+        "unit": "m²",
+        "default": 500,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "coefficient",
+        "label": "Coefficient de ruissellement fourni",
+        "unit": "sans unité",
+        "default": 0.8,
+        "origin": "user_data",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "key": "intensity",
+        "label": "Intensité pluviométrique fournie",
+        "unit": "mm/h",
+        "default": 100,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "margin",
+        "label": "Marge pédagogique",
+        "unit": "%",
+        "default": 10,
+        "origin": "assumption",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Débit rationnel",
+        "unit": "L/s",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Débit avec marge",
+        "unit": "L/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Débit avec marge",
+        "unit": "m³/h",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M09-Q01",
+      "M09-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-33",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "area": 500,
+          "coefficient": 0.8,
+          "intensity": 100,
+          "margin": 10
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "area": 500,
+          "coefficient": 0,
+          "intensity": 100,
+          "margin": 10
+        }
+      },
+      "error": {
+        "inputs": {
+          "area": 0,
+          "coefficient": 0.8,
+          "intensity": 100,
+          "margin": 10
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-34",
+    "title": "Cycle frigorifique en enthalpies utilisateur",
+    "module_id": "M08",
+    "domain": "Froid",
+    "objective": "Calculer et vérifier cycle frigorifique en enthalpies utilisateur dans une situation d’études d’exécution.",
+    "method": "Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W",
+    "source_ids": [
+      "user-data",
+      "fed-consolide"
+    ],
+    "validity": "Les enthalpies doivent provenir de propriétés validées pour le fluide, la pression et la température. h4 est supposée égale à h1 après détente.",
+    "limitations": [
+      "Aucune table de fluide frigorigène n’est simulée.",
+      "Le COP électrique et le COP enthalpique peuvent différer, l’écart doit être analysé."
+    ],
+    "mode": "user_data",
+    "formula": "Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W",
+    "fields": [
+      {
+        "key": "h1",
+        "label": "Enthalpie entrée évaporateur h1",
+        "unit": "kJ/kg",
+        "default": 250,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "h2",
+        "label": "Enthalpie sortie évaporateur h2",
+        "unit": "kJ/kg",
+        "default": 400,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "h3",
+        "label": "Enthalpie sortie compresseur h3",
+        "unit": "kJ/kg",
+        "default": 430,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "h4",
+        "label": "Enthalpie sortie condenseur h4",
+        "unit": "kJ/kg",
+        "default": 250,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "massFlow",
+        "label": "Débit massique de fluide",
+        "unit": "kg/s",
+        "default": 0.05,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "electric",
+        "label": "Puissance électrique mesurée",
+        "unit": "kW",
+        "default": 2,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance frigorifique",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance de compression par bilan",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Puissance rejetée",
+        "unit": "kW",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "COP par bilan enthalpique",
+        "unit": "sans unité",
+        "rounding": 3
+      },
+      {
+        "key": "r5",
+        "label": "COP électrique mesuré",
+        "unit": "sans unité",
+        "rounding": 3
+      },
+      {
+        "key": "r6",
+        "label": "Écart de bilan énergétique",
+        "unit": "kW",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M08-Q01",
+      "M08-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-34",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "h1": 250,
+          "h2": 400,
+          "h3": 430,
+          "h4": 250,
+          "massFlow": 0.05,
+          "electric": 2
+        },
+        "expected": {
+          "r1": 7.5,
+          "r2": 1.5,
+          "r3": 9,
+          "r4": 5
+        }
+      },
+      "limit": {
+        "inputs": {
+          "h1": 250,
+          "h2": 400,
+          "h3": 430,
+          "h4": 250,
+          "massFlow": 0.000001,
+          "electric": 2
+        }
+      },
+      "error": {
+        "inputs": {
+          "h1": 250,
+          "h2": 200,
+          "h3": 430,
+          "h4": 250,
+          "massFlow": 0.05,
+          "electric": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-35",
+    "title": "Surchauffe et sous-refroidissement",
+    "module_id": "M08",
+    "domain": "Froid",
+    "objective": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution.",
+    "method": "Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
+    "source_ids": [
+      "user-data",
+      "fed-consolide"
+    ],
+    "validity": "Les températures de saturation doivent être obtenues avec les propriétés validées du fluide et les pressions mesurées.",
+    "limitations": [
+      "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
+    ],
+    "mode": "user_data",
+    "formula": "Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
+    "fields": [
+      {
+        "key": "suctionT",
+        "label": "Température mesurée à l’aspiration",
+        "unit": "°C",
+        "default": 8,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "suctionSat",
+        "label": "Température de saturation à la pression d’aspiration",
+        "unit": "°C",
+        "default": 2,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "liquidT",
+        "label": "Température mesurée sur la ligne liquide",
+        "unit": "°C",
+        "default": 35,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "liquidSat",
+        "label": "Température de saturation à la pression de condensation",
+        "unit": "°C",
+        "default": 40,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Surchauffe",
+        "unit": "K",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Sous-refroidissement",
+        "unit": "K",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M08-Q01",
+      "M08-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-35",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "suctionT": 8,
+          "suctionSat": 2,
+          "liquidT": 35,
+          "liquidSat": 40
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "suctionT": 2,
+          "suctionSat": 2,
+          "liquidT": 40,
+          "liquidSat": 40
+        }
+      },
+      "error": {
+        "inputs": {
+          "suctionT": 1,
+          "suctionSat": 2,
+          "liquidT": 35,
+          "liquidSat": 40
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-36",
+    "title": "Diagramme pression-enthalpie interactif",
+    "module_id": "M08",
+    "domain": "Froid",
+    "objective": "Calculer et vérifier diagramme pression-enthalpie interactif dans une situation d’études d’exécution.",
+    "method": "Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV.",
+    "source_ids": [
+      "user-data",
+      "fed-consolide"
+    ],
+    "validity": "Aucun calcul de propriétés ni isoligne de fluide sans bibliothèque validée. Les points sont entièrement fournis par l’utilisateur.",
+    "limitations": [
+      "Les isolignes ne sont tracées que si leurs données sourcées sont fournies.",
+      "Ne pas utiliser des enthalpies inventées pour conclure sur un cycle réel."
+    ],
+    "mode": "user_data",
+    "formula": "Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV.",
+    "fields": [
+      {
+        "key": "evapP",
+        "label": "Pression d’évaporation absolue",
+        "unit": "bar abs",
+        "default": 3,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "condP",
+        "label": "Pression de condensation absolue",
+        "unit": "bar abs",
+        "default": 12,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "h1",
+        "label": "Enthalpie h1 entrée évaporateur",
+        "unit": "kJ/kg",
+        "default": 250,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "h2",
+        "label": "Enthalpie h2 sortie évaporateur",
+        "unit": "kJ/kg",
+        "default": 400,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "h3",
+        "label": "Enthalpie h3 sortie compresseur",
+        "unit": "kJ/kg",
+        "default": 430,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "h4",
+        "label": "Enthalpie h4 sortie condenseur",
+        "unit": "kJ/kg",
+        "default": 250,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Ratio de compression",
+        "unit": "sans unité",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Effet frigorifique",
+        "unit": "kJ/kg",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Travail de compression",
+        "unit": "kJ/kg",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Chaleur rejetée",
+        "unit": "kJ/kg",
+        "rounding": 3
+      },
+      {
+        "key": "r5",
+        "label": "COP du cycle saisi",
+        "unit": "sans unité",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M08-Q01",
+      "M08-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-36",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "evapP": 3,
+          "condP": 12,
+          "h1": 250,
+          "h2": 400,
+          "h3": 430,
+          "h4": 250
+        },
+        "expected": {
+          "r1": 4,
+          "r2": 150,
+          "r3": 30,
+          "r4": 180,
+          "r5": 5
+        }
+      },
+      "limit": {
+        "inputs": {
+          "evapP": 12,
+          "condP": 12,
+          "h1": 250,
+          "h2": 400,
+          "h3": 430,
+          "h4": 250
+        }
+      },
+      "error": {
+        "inputs": {
+          "evapP": 3,
+          "condP": 2,
+          "h1": 250,
+          "h2": 400,
+          "h3": 430,
+          "h4": 250
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-37",
+    "title": "Équivalent CO2 et TEWI en données utilisateur",
+    "module_id": "M08",
+    "domain": "Environnement",
+    "objective": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution.",
+    "method": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+    "source_ids": [
+      "user-data",
+      "fgas"
+    ],
+    "validity": "TEWI simplifié hors fin de vie et autres postes. Les facteurs PRP et réseau sont volontairement à saisir depuis des sources datées.",
+    "limitations": [
+      "Ne présente pas le résultat comme une valeur réglementaire.",
+      "Documenter les sources, le périmètre et les incertitudes."
+    ],
+    "mode": "user_data",
+    "formula": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+    "fields": [
+      {
+        "key": "charge",
+        "label": "Charge de fluide",
+        "unit": "kg",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "gwp",
+        "label": "Facteur PRP daté et sourcé",
+        "unit": "kgCO2e/kg",
+        "default": 0,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "leak",
+        "label": "Taux de fuite annuel hypothétique",
+        "unit": "%/an",
+        "default": 5,
+        "origin": "assumption",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "years",
+        "label": "Durée de vie hypothétique",
+        "unit": "années",
+        "default": 15,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "energy",
+        "label": "Consommation électrique annuelle",
+        "unit": "kWh/an",
+        "default": 5000,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "grid",
+        "label": "Facteur réseau daté et sourcé",
+        "unit": "kgCO2e/kWh",
+        "default": 0,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Impact direct cumulé",
+        "unit": "kgCO2e",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Impact indirect cumulé",
+        "unit": "kgCO2e",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "TEWI simplifié",
+        "unit": "kgCO2e",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M08-Q01",
+      "M08-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-37",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "charge": 5,
+          "gwp": 0,
+          "leak": 5,
+          "years": 15,
+          "energy": 5000,
+          "grid": 0
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "charge": 5,
+          "gwp": 0,
+          "leak": 0,
+          "years": 0.000001,
+          "energy": 0,
+          "grid": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "charge": 5,
+          "gwp": 0,
+          "leak": 5,
+          "years": 0,
+          "energy": 5000,
+          "grid": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-38",
+    "title": "Acoustique en décibels",
+    "module_id": "M13",
+    "domain": "Acoustique",
+    "objective": "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution.",
+    "method": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Niveaux de même nature et même pondération. Atténuation sphérique en champ libre, sans sol ni obstacle.",
+    "limitations": [
+      "La soustraction exige L1 > L2.",
+      "Ne remplace pas une étude acoustique fréquentielle."
+    ],
+    "mode": "standard",
+    "formula": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+    "fields": [
+      {
+        "key": "l1",
+        "label": "Niveau 1",
+        "unit": "dB",
+        "default": 80,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "l2",
+        "label": "Niveau 2",
+        "unit": "dB",
+        "default": 80,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "l3",
+        "label": "Niveau 3 facultatif",
+        "unit": "dB",
+        "default": 75,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "distanceRatio",
+        "label": "Ratio distance 2 sur distance 1",
+        "unit": "sans unité",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Addition énergétique des trois niveaux",
+        "unit": "dB",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Soustraction niveau 1 moins niveau 2",
+        "unit": "dB",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Atténuation sphérique estimée",
+        "unit": "dB",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Niveau 1 à la distance 2",
+        "unit": "dB",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M13-Q01",
+      "M13-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-38",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "l1": 80,
+          "l2": 80,
+          "l3": 75,
+          "distanceRatio": 2
+        },
+        "expected": {
+          "r1": 83.647813,
+          "r3": 6.0206
+        }
+      },
+      "limit": {
+        "inputs": {
+          "l1": 80,
+          "l2": 80,
+          "l3": 75,
+          "distanceRatio": 1
+        }
+      },
+      "error": {
+        "inputs": {
+          "l1": 70,
+          "l2": 80,
+          "l3": 75,
+          "distanceRatio": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-39",
+    "title": "Silencieux et vibrations en données utilisateur",
+    "module_id": "M13",
+    "domain": "Acoustique",
+    "objective": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution.",
+    "method": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Insertion et vitesse maximale issues du fabricant. Modèle vibratoire à un degré de liberté sans amortissement.",
+    "limitations": [
+      "Ne constitue pas une sélection de silencieux ou de support.",
+      "Vérifier régénération acoustique, chute de pression et données fabricant."
+    ],
+    "mode": "user_data",
+    "formula": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+    "fields": [
+      {
+        "key": "level",
+        "label": "Niveau avant traitement",
+        "unit": "dB",
+        "default": 85,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "insertion",
+        "label": "Insertion acoustique fabricant fournie",
+        "unit": "dB",
+        "default": 15,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "velocity",
+        "label": "Vitesse d’air",
+        "unit": "m/s",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "maxVelocity",
+        "label": "Vitesse maximale fabricant",
+        "unit": "m/s",
+        "default": 8,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "natural",
+        "label": "Fréquence propre du support",
+        "unit": "Hz",
+        "default": 5,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "excitation",
+        "label": "Fréquence d’excitation",
+        "unit": "Hz",
+        "default": 25,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Niveau après insertion théorique",
+        "unit": "dB",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Marge de vitesse",
+        "unit": "m/s",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Ratio de fréquence",
+        "unit": "sans unité",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Isolation vibratoire simplifiée",
+        "unit": "dB",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M13-Q01",
+      "M13-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-39",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "level": 85,
+          "insertion": 15,
+          "velocity": 5,
+          "maxVelocity": 8,
+          "natural": 5,
+          "excitation": 25
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "level": 85,
+          "insertion": 15,
+          "velocity": 5,
+          "maxVelocity": 8,
+          "natural": 5,
+          "excitation": 5
+        }
+      },
+      "error": {
+        "inputs": {
+          "level": 85,
+          "insertion": 15,
+          "velocity": 5,
+          "maxVelocity": 8,
+          "natural": 0,
+          "excitation": 25
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-40",
+    "title": "Courant et puissance électrique",
+    "module_id": "M12",
+    "domain": "Électricité",
+    "objective": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution.",
+    "method": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Régime sinusoïdal équilibré. Vérifier si la tension saisie est simple ou composée.",
+    "limitations": [
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
+    ],
+    "mode": "standard",
+    "formula": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+    "fields": [
+      {
+        "key": "voltage",
+        "label": "Tension simple ou composée selon le schéma",
+        "unit": "V",
+        "default": 400,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "current",
+        "label": "Courant de ligne",
+        "unit": "A",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "cosPhi",
+        "label": "Facteur de puissance",
+        "unit": "sans unité",
+        "default": 0.9,
+        "origin": "educational_default",
+        "min": 0,
+        "max": 1
+      },
+      {
+        "key": "phases",
+        "label": "Nombre de phases",
+        "unit": "1 ou 3",
+        "default": 3,
+        "origin": "educational_default",
+        "min": 1,
+        "max": 3
+      },
+      {
+        "key": "efficiency",
+        "label": "Rendement de l’équipement",
+        "unit": "%",
+        "default": 90,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Puissance active",
+        "unit": "W",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Puissance apparente",
+        "unit": "VA",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Puissance absorbée avec rendement",
+        "unit": "W",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M12-Q01",
+      "M12-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-40",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "voltage": 400,
+          "current": 20,
+          "cosPhi": 0.9,
+          "phases": 3,
+          "efficiency": 90
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "voltage": 400,
+          "current": 0,
+          "cosPhi": 0.9,
+          "phases": 3,
+          "efficiency": 90
+        }
+      },
+      "error": {
+        "inputs": {
+          "voltage": 400,
+          "current": 20,
+          "cosPhi": 0,
+          "phases": 3,
+          "efficiency": 90
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-41",
+    "title": "Chute de tension et câble",
+    "module_id": "M12",
+    "domain": "Électricité",
+    "objective": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution.",
+    "method": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+    "limitations": [
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
+    ],
+    "mode": "user_data",
+    "formula": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+    "fields": [
+      {
+        "key": "current",
+        "label": "Courant de calcul",
+        "unit": "A",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "length",
+        "label": "Longueur aller du câble",
+        "unit": "m",
+        "default": 40,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "section",
+        "label": "Section du conducteur",
+        "unit": "mm²",
+        "default": 6,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "resistivity",
+        "label": "Résistivité à la température retenue",
+        "unit": "Ω.mm²/m",
+        "default": 0.0175,
+        "origin": "user_data",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "phases",
+        "label": "Nombre de phases",
+        "unit": "1 ou 3",
+        "default": 3,
+        "origin": "educational_default",
+        "min": 1,
+        "max": 3
+      },
+      {
+        "key": "voltage",
+        "label": "Tension du réseau",
+        "unit": "V",
+        "default": 400,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "allowed",
+        "label": "Chute de tension admissible du projet",
+        "unit": "%",
+        "default": 5,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Chute de tension estimée",
+        "unit": "V",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Chute de tension relative",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Marge par rapport à la limite saisie",
+        "unit": "points de %",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M12-Q01",
+      "M12-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-41",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "current": 20,
+          "length": 40,
+          "section": 6,
+          "resistivity": 0.0175,
+          "phases": 3,
+          "voltage": 400,
+          "allowed": 5
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "current": 20,
+          "length": 40,
+          "section": 6,
+          "resistivity": 0.0175,
+          "phases": 3,
+          "voltage": 400,
+          "allowed": 100
+        }
+      },
+      "error": {
+        "inputs": {
+          "current": 20,
+          "length": 40,
+          "section": 0,
+          "resistivity": 0.0175,
+          "phases": 3,
+          "voltage": 400,
+          "allowed": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-42",
+    "title": "Signaux 4-20 mA et 0-10 V",
+    "module_id": "M11",
+    "domain": "Régulation",
+    "objective": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution.",
+    "method": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+    "source_ids": [
+      "internal-method"
+    ],
+    "validity": "Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+    "limitations": [
+      "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+      "Vérifier saturation, incertitude et câblage."
+    ],
+    "mode": "standard",
+    "formula": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+    "fields": [
+      {
+        "key": "raw",
+        "label": "Valeur brute mesurée",
+        "unit": "mA ou V",
+        "default": 12,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "rawMin",
+        "label": "Minimum de l’échelle brute",
+        "unit": "mA ou V",
+        "default": 4,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "rawMax",
+        "label": "Maximum de l’échelle brute",
+        "unit": "mA ou V",
+        "default": 20,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "engMin",
+        "label": "Minimum de la grandeur",
+        "unit": "unité métier",
+        "default": 0,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "engMax",
+        "label": "Maximum de la grandeur",
+        "unit": "unité métier",
+        "default": 100,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Grandeur mise à l’échelle",
+        "unit": "unité métier",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Position dans l’échelle",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Code défaut",
+        "unit": "0 normal, 1 saturation, 2 défaut de boucle",
+        "rounding": 0
+      }
+    ],
+    "exercise_ids": [
+      "M11-Q01",
+      "M11-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-42",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "raw": 12,
+          "rawMin": 4,
+          "rawMax": 20,
+          "engMin": 0,
+          "engMax": 100
+        },
+        "expected": {
+          "r1": 50,
+          "r2": 50,
+          "r3": 0
+        }
+      },
+      "limit": {
+        "inputs": {
+          "raw": 4,
+          "rawMin": 4,
+          "rawMax": 20,
+          "engMin": 0,
+          "engMax": 100
+        }
+      },
+      "error": {
+        "inputs": {
+          "raw": 12,
+          "rawMin": 4,
+          "rawMax": 4,
+          "engMin": 0,
+          "engMax": 100
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-43",
+    "title": "Régulation PID avec simulation",
+    "module_id": "M11",
+    "domain": "Régulation",
+    "objective": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution.",
+    "method": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+    "source_ids": [
+      "internal-method",
+      "fed-consolide"
+    ],
+    "validity": "Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne.",
+    "limitations": [
+      "Ne règle pas un automate réel.",
+      "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
+    ],
+    "mode": "standard",
+    "formula": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+    "fields": [
+      {
+        "key": "kp",
+        "label": "Gain proportionnel Kp",
+        "unit": "sans unité",
+        "default": 1.2,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "ki",
+        "label": "Gain intégral Ki",
+        "unit": "1/s",
+        "default": 0.4,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "kd",
+        "label": "Gain dérivé Kd",
+        "unit": "s",
+        "default": 0.1,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "setpoint",
+        "label": "Consigne",
+        "unit": "unité",
+        "default": 20,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "initial",
+        "label": "Mesure initiale",
+        "unit": "unité",
+        "default": 15,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "disturbance",
+        "label": "Perturbation du procédé",
+        "unit": "unité/s",
+        "default": 0.2,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "gain",
+        "label": "Gain statique du procédé",
+        "unit": "unité/%",
+        "default": 0.25,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "tau",
+        "label": "Constante de temps du procédé",
+        "unit": "s",
+        "default": 8,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "dt",
+        "label": "Pas de simulation",
+        "unit": "s",
+        "default": 0.2,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": 5
+      },
+      {
+        "key": "steps",
+        "label": "Nombre de pas",
+        "unit": "nombre",
+        "default": 200,
+        "origin": "educational_default",
+        "min": 1,
+        "max": 1000
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Mesure finale simulée",
+        "unit": "unité",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Commande finale",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Erreur intégrale finale",
+        "unit": "unité.s",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Dépassement maximal",
+        "unit": "unité",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M11-Q01",
+      "M11-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-43",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "kp": 1.2,
+          "ki": 0.4,
+          "kd": 0.1,
+          "setpoint": 20,
+          "initial": 15,
+          "disturbance": 0.2,
+          "gain": 0.25,
+          "tau": 8,
+          "dt": 0.2,
+          "steps": 200
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "kp": 1.2,
+          "ki": 0.4,
+          "kd": 0.1,
+          "setpoint": 20,
+          "initial": 15,
+          "disturbance": 0.2,
+          "gain": 0.25,
+          "tau": 8,
+          "dt": 0.2,
+          "steps": 1
+        }
+      },
+      "error": {
+        "inputs": {
+          "kp": 1.2,
+          "ki": 0.4,
+          "kd": 0.1,
+          "setpoint": 20,
+          "initial": 15,
+          "disturbance": 0.2,
+          "gain": 0.25,
+          "tau": 0,
+          "dt": 0.2,
+          "steps": 200
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-44",
+    "title": "Réservations et supports",
+    "module_id": "M15",
+    "domain": "Synthèse",
+    "objective": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution.",
+    "method": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+    "limitations": [
+      "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
+    ],
+    "mode": "user_data",
+    "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+    "fields": [
+      {
+        "key": "planned",
+        "label": "Réservations planifiées",
+        "unit": "nombre",
+        "default": 20,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "validated",
+        "label": "Réservations validées",
+        "unit": "nombre",
+        "default": 18,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "conflicts",
+        "label": "Conflits de coexistence détectés",
+        "unit": "nombre",
+        "default": 2,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "usedWidth",
+        "label": "Encombrement cumulé",
+        "unit": "mm",
+        "default": 800,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "availableWidth",
+        "label": "Largeur disponible",
+        "unit": "mm",
+        "default": 1000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "clearance",
+        "label": "Espace de maintenance requis fourni",
+        "unit": "mm",
+        "default": 100,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Taux de validation",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Réservations restantes",
+        "unit": "nombre",
+        "rounding": 0
+      },
+      {
+        "key": "r3",
+        "label": "Marge d’encombrement",
+        "unit": "mm",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Marge après espace de maintenance",
+        "unit": "mm",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M15-Q01",
+      "M15-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-44",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "planned": 20,
+          "validated": 18,
+          "conflicts": 2,
+          "usedWidth": 800,
+          "availableWidth": 1000,
+          "clearance": 100
+        },
+        "expected": {}
+      },
+      "limit": {
+        "inputs": {
+          "planned": 20,
+          "validated": 20,
+          "conflicts": 0,
+          "usedWidth": 800,
+          "availableWidth": 1000,
+          "clearance": 100
+        }
+      },
+      "error": {
+        "inputs": {
+          "planned": 0,
+          "validated": 18,
+          "conflicts": 2,
+          "usedWidth": 800,
+          "availableWidth": 1000,
+          "clearance": 100
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-45",
+    "title": "DPGF et variantes",
+    "module_id": "M16",
+    "domain": "Économie",
+    "objective": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution.",
+    "method": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+    "source_ids": [
+      "user-data",
+      "internal-method"
+    ],
+    "validity": "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+    "limitations": [
+      "Ne constitue pas une estimation de marché sans base de prix validée."
+    ],
+    "mode": "user_data",
+    "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+    "fields": [
+      {
+        "key": "quantity",
+        "label": "Quantité",
+        "unit": "unité",
+        "default": 10,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "unitPrice",
+        "label": "Prix unitaire fourni",
+        "unit": "€/unité",
+        "default": 125,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "laborHours",
+        "label": "Main-d’œuvre",
+        "unit": "h",
+        "default": 8,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "laborRate",
+        "label": "Coût horaire fourni",
+        "unit": "€/h",
+        "default": 45,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "material",
+        "label": "Matériel complémentaire",
+        "unit": "€",
+        "default": 200,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "variant",
+        "label": "Total de la variante",
+        "unit": "€",
+        "default": 2200,
+        "origin": "user_data",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Total quantité × prix unitaire",
+        "unit": "€",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Total main-d’œuvre",
+        "unit": "€",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Total de base",
+        "unit": "€",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Écart variante moins base",
+        "unit": "€",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M16-Q01",
+      "M16-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-45",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "quantity": 10,
+          "unitPrice": 125,
+          "laborHours": 8,
+          "laborRate": 45,
+          "material": 200,
+          "variant": 2200
+        },
+        "expected": {
+          "r1": 1250,
+          "r2": 360,
+          "r3": 1810,
+          "r4": 390
+        }
+      },
+      "limit": {
+        "inputs": {
+          "quantity": 0,
+          "unitPrice": 125,
+          "laborHours": 0,
+          "laborRate": 45,
+          "material": 0,
+          "variant": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "quantity": 10,
+          "unitPrice": -1,
+          "laborHours": 8,
+          "laborRate": 45,
+          "material": 200,
+          "variant": 2200
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-46",
+    "title": "Incertitude et essais",
+    "module_id": "M18",
+    "domain": "Essais",
+    "objective": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution.",
+    "method": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+    "source_ids": [
+      "fed-consolide",
+      "internal-method"
+    ],
+    "validity": "Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+    "limitations": [
+      "Ne conclut pas à la conformité réglementaire.",
+      "Documenter la méthode métrologique et les incertitudes corrélées le cas échéant."
+    ],
+    "mode": "standard",
+    "formula": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+    "fields": [
+      {
+        "key": "measured",
+        "label": "Capacité ou grandeur mesurée",
+        "unit": "unité",
+        "default": 98,
+        "origin": "educational_default",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "target",
+        "label": "Valeur cible contractuelle",
+        "unit": "unité",
+        "default": 100,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "instrument",
+        "label": "Incertitude instrument",
+        "unit": "± unité",
+        "default": 1.5,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "repeatability",
+        "label": "Incertitude de répétabilité",
+        "unit": "± unité",
+        "default": 1,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "other",
+        "label": "Autre incertitude indépendante",
+        "unit": "± unité",
+        "default": 0.5,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Incertitude composée quadratique",
+        "unit": "± unité",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Écart mesure moins cible",
+        "unit": "unité",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Écart relatif à la cible",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Indice de conclusion",
+        "unit": "0 compatible, 1 à analyser",
+        "rounding": 0
+      }
+    ],
+    "exercise_ids": [
+      "M18-Q01",
+      "M18-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-46",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "measured": 98,
+          "target": 100,
+          "instrument": 1.5,
+          "repeatability": 1,
+          "other": 0.5
+        },
+        "expected": {
+          "r1": 1.870829,
+          "r2": -2,
+          "r4": 1
+        }
+      },
+      "limit": {
+        "inputs": {
+          "measured": 100,
+          "target": 100,
+          "instrument": 0,
+          "repeatability": 0,
+          "other": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "measured": 98,
+          "target": 0,
+          "instrument": 1.5,
+          "repeatability": 1,
+          "other": 0.5
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-47",
+    "title": "Équilibrage air et eau",
+    "module_id": "M18",
+    "domain": "Essais",
+    "objective": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution.",
+    "method": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+    "source_ids": [
+      "internal-method"
+    ],
+    "validity": "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+    "limitations": [
+      "Ne remplace pas le rapport d’équilibrage complet."
+    ],
+    "mode": "standard",
+    "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+    "fields": [
+      {
+        "key": "design",
+        "label": "Débit de conception",
+        "unit": "m³/h",
+        "default": 100,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "before",
+        "label": "Débit mesuré avant",
+        "unit": "m³/h",
+        "default": 82,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "after",
+        "label": "Débit mesuré après",
+        "unit": "m³/h",
+        "default": 98,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "tolerance",
+        "label": "Tolérance du projet",
+        "unit": "%",
+        "default": 10,
+        "origin": "assumption",
+        "min": 5e-324,
+        "max": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Ratio avant",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Ratio après",
+        "unit": "%",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Écart après à la conception",
+        "unit": "points de %",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Indice dans la tolérance",
+        "unit": "0 oui, 1 non",
+        "rounding": 0
+      }
+    ],
+    "exercise_ids": [
+      "M18-Q01",
+      "M18-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-47",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "design": 100,
+          "before": 82,
+          "after": 98,
+          "tolerance": 10
+        },
+        "expected": {
+          "r1": 82,
+          "r2": 98,
+          "r3": -2,
+          "r4": 0
+        }
+      },
+      "limit": {
+        "inputs": {
+          "design": 100,
+          "before": 0,
+          "after": 0,
+          "tolerance": 10
+        }
+      },
+      "error": {
+        "inputs": {
+          "design": 0,
+          "before": 82,
+          "after": 98,
+          "tolerance": 10
+        }
+      }
+    }
+  },
+  {
+    "id": "CALC-48",
+    "title": "Planning et suivi d’affaire",
+    "module_id": "M20",
+    "domain": "Pilotage",
+    "objective": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution.",
+    "method": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+    "source_ids": [
+      "internal-method"
+    ],
+    "validity": "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+    "limitations": [
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
+    ],
+    "mode": "standard",
+    "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+    "fields": [
+      {
+        "key": "plannedHours",
+        "label": "Charge planifiée",
+        "unit": "h",
+        "default": 120,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "actualHours",
+        "label": "Charge consommée",
+        "unit": "h",
+        "default": 135,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      },
+      {
+        "key": "plannedProgress",
+        "label": "Avancement planifié",
+        "unit": "%",
+        "default": 75,
+        "origin": "educational_default",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "actualProgress",
+        "label": "Avancement réel",
+        "unit": "%",
+        "default": 65,
+        "origin": "educational_default",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "key": "plannedCost",
+        "label": "Coût prévisionnel",
+        "unit": "€",
+        "default": 10000,
+        "origin": "educational_default",
+        "min": 5e-324,
+        "max": null
+      },
+      {
+        "key": "actualCost",
+        "label": "Coût engagé ou réel",
+        "unit": "€",
+        "default": 11500,
+        "origin": "educational_default",
+        "min": 0,
+        "max": null
+      }
+    ],
+    "outputs": [
+      {
+        "key": "r1",
+        "label": "Écart de charge",
+        "unit": "h",
+        "rounding": 3
+      },
+      {
+        "key": "r2",
+        "label": "Écart d’avancement",
+        "unit": "points de %",
+        "rounding": 3
+      },
+      {
+        "key": "r3",
+        "label": "Écart de coût",
+        "unit": "€",
+        "rounding": 3
+      },
+      {
+        "key": "r4",
+        "label": "Ratio avancement réel sur planifié",
+        "unit": "sans unité",
+        "rounding": 3
+      },
+      {
+        "key": "r5",
+        "label": "Ratio coût réel sur prévisionnel",
+        "unit": "sans unité",
+        "rounding": 3
+      }
+    ],
+    "exercise_ids": [
+      "M20-Q01",
+      "M20-Q02"
+    ],
+    "case_ids": [
+      "CASE-01"
+    ],
+    "validation_anchor": "validation-calc-48",
+    "tests": {
+      "nominal": {
+        "inputs": {
+          "plannedHours": 120,
+          "actualHours": 135,
+          "plannedProgress": 75,
+          "actualProgress": 65,
+          "plannedCost": 10000,
+          "actualCost": 11500
+        },
+        "expected": {
+          "r1": 15,
+          "r2": -10,
+          "r3": 1500
+        }
+      },
+      "limit": {
+        "inputs": {
+          "plannedHours": 120,
+          "actualHours": 0,
+          "plannedProgress": 75,
+          "actualProgress": 0,
+          "plannedCost": 10000,
+          "actualCost": 0
+        }
+      },
+      "error": {
+        "inputs": {
+          "plannedHours": 120,
+          "actualHours": 135,
+          "plannedProgress": 0,
+          "actualProgress": 65,
+          "plannedCost": 10000,
+          "actualCost": 11500
+        }
+      }
+    }
+  }
+]

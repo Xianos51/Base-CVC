@@ -1,0 +1,13 @@
+{
+  "content_version": "1.0.0",
+  "app_version": "1.0.0",
+  "generated_at": "2026-12-21T14:26:13.002Z",
+  "reviewed_at": "2026-12-21",
+  "next_review_at": "2027-06-21",
+  "official_inventory_version": "1.0.0",
+  "calculator_registry_version": "1.0.0",
+  "coverage_report": "docs/COVERAGE.md",
+  "calculation_validation": "docs/CALCULATION_VALIDATION.md",
+  "no_telemetry": true,
+  "storage_version": 1
+}

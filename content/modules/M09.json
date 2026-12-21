@@ -1,0 +1,207 @@
+{
+  "id": "M09",
+  "module_id": "M09",
+  "title_fr": "Plomberie sanitaire",
+  "status": "approfondi",
+  "domain": "Plomberie",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à eau froide sanitaire.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.B-B3",
+    "S8.B-B3-1",
+    "S8.B-B3-2",
+    "S8.B-B3-3",
+    "S8.B-B3-4"
+  ],
+  "prerequisite_ids": [
+    "M03"
+  ],
+  "calculator_ids": [
+    "CALC-30",
+    "CALC-31",
+    "CALC-32",
+    "CALC-33"
+  ],
+  "case_ids": [
+    "CASE-01",
+    "CASE-03"
+  ],
+  "sections": [
+    {
+      "id": "M09-S1",
+      "title": "Eau froide sanitaire",
+      "summary": "Cette séquence replace « Eau froide sanitaire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-30 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Eau froide sanitaire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S2",
+      "title": "Besoins et production ECS",
+      "summary": "Cette séquence replace « Besoins et production ECS » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-31 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Besoins et production ECS », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S3",
+      "title": "Bouclage ECS",
+      "summary": "Cette séquence replace « Bouclage ECS » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-32 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Bouclage ECS », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S4",
+      "title": "Évacuations EU et EV",
+      "summary": "Cette séquence replace « Évacuations EU et EV » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-33 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Évacuations EU et EV », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S5",
+      "title": "Eaux pluviales",
+      "summary": "Cette séquence replace « Eaux pluviales » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-30 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Eaux pluviales », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S6",
+      "title": "Relevage et protection sanitaire",
+      "summary": "Cette séquence replace « Relevage et protection sanitaire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-31 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Relevage et protection sanitaire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M09-S7",
+      "title": "Traitement de l’eau et légionelles",
+      "summary": "Cette séquence replace « Traitement de l’eau et légionelles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-32 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Traitement de l’eau et légionelles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M09-EX1",
+      "title": "Exemple synthétique : Eau froide sanitaire",
+      "statement": "Un dossier pédagogique demande de vérifier eau froide sanitaire avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M09-EX2",
+      "title": "Exemple synthétique : Besoins et production ECS",
+      "statement": "Un dossier pédagogique demande de vérifier besoins et production ecs avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M09-Q01",
+    "M09-Q02",
+    "M09-Q03",
+    "M09-Q04",
+    "M09-Q05",
+    "M09-Q06",
+    "M09-Q07",
+    "M09-Q08",
+    "M09-Q09",
+    "M09-Q10",
+    "M09-Q11",
+    "M09-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}

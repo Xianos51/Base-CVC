@@ -1,0 +1,218 @@
+{
+  "id": "M08",
+  "module_id": "M08",
+  "title_fr": "Froid et eau glacée",
+  "status": "approfondi",
+  "domain": "Froid",
+  "duration_minutes": 60,
+  "objectives": [
+    "Analyser une situation EXE liée à cycle frigorifique et composants.",
+    "Choisir et justifier une méthode de calcul ou de vérification.",
+    "Tracer les hypothèses, les écarts et les validations nécessaires."
+  ],
+  "official_ids": [
+    "S8.A-A5",
+    "S8.B-B5",
+    "S8.B-B5-1",
+    "S8.B-B5-2",
+    "S8.B-B5-3",
+    "S8.B-B5-4",
+    "S8.B-B5-5",
+    "S8.B-B5-6",
+    "S8.B-B5-7",
+    "S8.B-B5-8",
+    "S8.B-B5-9",
+    "S8.B-B5-10",
+    "S8.B-B5-11",
+    "S8.B-B5-12",
+    "S8.B-B5-13"
+  ],
+  "prerequisite_ids": [
+    "M04",
+    "M06"
+  ],
+  "calculator_ids": [
+    "CALC-34",
+    "CALC-35",
+    "CALC-36",
+    "CALC-37"
+  ],
+  "case_ids": [
+    "CASE-02",
+    "CASE-06"
+  ],
+  "sections": [
+    {
+      "id": "M08-S1",
+      "title": "Cycle frigorifique et composants",
+      "summary": "Cette séquence replace « Cycle frigorifique et composants » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-34 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Cycle frigorifique et composants », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S2",
+      "title": "Diagramme pression enthalpie",
+      "summary": "Cette séquence replace « Diagramme pression enthalpie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-35 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Diagramme pression enthalpie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S3",
+      "title": "COP, EER et bilans",
+      "summary": "Cette séquence replace « COP, EER et bilans » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-36 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « COP, EER et bilans », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S4",
+      "title": "Surchauffe et sous-refroidissement",
+      "summary": "Cette séquence replace « Surchauffe et sous-refroidissement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Surchauffe et sous-refroidissement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S5",
+      "title": "Fluides frigorigènes et F-Gas",
+      "summary": "Cette séquence replace « Fluides frigorigènes et F-Gas » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-34 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Fluides frigorigènes et F-Gas », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S6",
+      "title": "Sécurité et rejet de chaleur",
+      "summary": "Cette séquence replace « Sécurité et rejet de chaleur » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-35 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Sécurité et rejet de chaleur », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    },
+    {
+      "id": "M08-S7",
+      "title": "Free cooling et réseaux d’eau glacée",
+      "summary": "Cette séquence replace « Free cooling et réseaux d’eau glacée » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "key_points": [
+        "Identifier les documents et les données d’entrée nécessaires.",
+        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
+        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+      ],
+      "formula": "Utiliser CALC-36 avec les unités et le domaine de validité affichés.",
+      "decision": "Pour « Free cooling et réseaux d’eau glacée », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "limits": [
+        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
+        "Une validation par un professionnel compétent reste nécessaire."
+      ],
+      "source_ids": [
+        "fed-consolide",
+        "internal-method"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "M08-EX1",
+      "title": "Exemple synthétique : Cycle frigorifique et composants",
+      "statement": "Un dossier pédagogique demande de vérifier cycle frigorifique et composants avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    },
+    {
+      "id": "M08-EX2",
+      "title": "Exemple synthétique : Diagramme pression enthalpie",
+      "statement": "Un dossier pédagogique demande de vérifier diagramme pression enthalpie avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
+      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
+      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+    }
+  ],
+  "exercise_ids": [
+    "M08-Q01",
+    "M08-Q02",
+    "M08-Q03",
+    "M08-Q04",
+    "M08-Q05",
+    "M08-Q06",
+    "M08-Q07",
+    "M08-Q08",
+    "M08-Q09",
+    "M08-Q10",
+    "M08-Q11",
+    "M08-Q12"
+  ],
+  "reviewed_at": "2026-12-21",
+  "version": "1.0.0"
+}
