@@ -81,8 +81,7 @@ test('le mode examen ne révèle ni correction ni progression avant le résultat
   expect(before).toEqual({})
   await page.getByRole('button', { name: 'Voir le résultat' }).click()
   await expect(page.getByRole('heading', { name: /Résultat : [01] \/ 1/ })).toBeVisible()
-  const after = await page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-state')!).progress)
-  expect(after['M00-Q01'].attempts).toBe(1)
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-state')!).progress['M00-Q01']?.attempts ?? 0)).toBe(1)
 })
 
 test('le noyau et un lien profond restent utilisables hors ligne après la première visite', async ({ page, context }) => {
