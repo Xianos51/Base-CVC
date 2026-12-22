@@ -1,6 +1,6 @@
 # Validation numérique des calculateurs
 
-Registre revu le 2026-12-21. Les contrôles statiques sont exécutés par `npm run validate:calculators`. Les cas nominal, limite et erreur sont exécutés par `npm test`.
+Registre revu le 2026-12-22. Les contrôles statiques sont exécutés par `npm run validate:calculators`. Les cas nominal, limite et erreur sont exécutés par `npm test`.
 
 Tolérances : pour les vecteurs génériques, écart maximal accepté = max(1e-6, 1e-5 × valeur attendue). Les vecteurs PSU, PsychroLib et les invariants ont des tolérances propres consignées dans tests/. Les tolérances ne démontrent pas la validité hors domaine.
 

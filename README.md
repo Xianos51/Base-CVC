@@ -1,6 +1,6 @@
 # CVC Exécution Academy
 
-Application web française de révision et de calcul pédagogique pour les études d’exécution CVC et plomberie. Version 1.0.1, revue le 21 décembre 2026.
+Application web française de révision et de calcul pédagogique pour les études d’exécution CVC et plomberie. Version 1.1.0, revue le 22 décembre 2026.
 
 L’application fonctionne sans compte, sans backend et sans télémétrie. Elle ne valide ni une installation, ni un dossier réglementaire, ni une conformité contractuelle. Ne pas y saisir de données confidentielles de projet.
 
@@ -9,11 +9,21 @@ L’application fonctionne sans compte, sans backend et sans télémétrie. Elle
 - 23 modules M00 à M22 et 48 calculateurs CALC-01 à CALC-48.
 - 333 questions corrigées, 6 études de cas synthétiques de 20 situations et 150 cartes de révision.
 - 296 entrées d’inventaire reliées à un manifeste : 197 `approfondi`, 68 `essentiel`, 26 `repere` et 5 `hors_perimetre`.
-- Diagnostic de prérequis adaptatif avec option « pas encore étudié », variantes à graine reproductible, XP, badges et révision espacée locale.
+- Parcours guidé en trois étapes : comprendre la leçon, pratiquer avec un calculateur ou diagramme intégré, puis vérifier avec le quiz.
+- Diagnostic avec niveau global, niveaux par domaine, corrections détaillées et parcours personnalisé.
+- M00 entièrement réécrit avec six leçons et exemples résolus ; autres modules structurés à partir des méthodes des calculateurs.
+- Quiz avec niveau, correction de chaque réponse et reprise des erreurs ; variantes à graine reproductible, XP, badges et révision espacée locale.
 - Exports JSON, CSV, SVG et PNG, impression avec pied de version, thème clair ou sombre.
 - PWA installable selon le navigateur et noyau précaché après une première visite réussie.
 
 Les valeurs par défaut sont pédagogiques, pas normatives. Les données fabricant, les courbes propriétaires et les valeurs non relues restent en mode `user_data` ou sont explicitement marquées comme non confirmées.
+
+## Comprendre l’utilisation
+
+1. Faire le diagnostic pour obtenir un niveau et un point de départ, ou ouvrir directement M00.
+2. Dans un module, utiliser les boutons **1. Comprendre**, **2. Pratiquer**, **3. Vérifier mon niveau**.
+3. Modifier les valeurs du calculateur intégré et comparer avec l’exemple avant d’ouvrir sa correction.
+4. Terminer le quiz, ouvrir le détail des erreurs et utiliser le bouton de reprise ciblé.
 
 ## Démarrage local
 
@@ -55,11 +65,11 @@ La progression et les scénarios sont stockés dans `localStorage`, jamais dans 
 
 ## Déploiement
 
-Le workflow GitHub Actions produit un site avec la base `/Base-CVC/` et des routes par hash. Après fusion sur `main`, il faut activer GitHub Pages avec la source `GitHub Actions` dans les paramètres du dépôt. L’URL prévue est alors :
+Le workflow GitHub Actions produit un site avec la base `/Base-CVC/` et des routes par hash. GitHub Pages est configuré avec la source `GitHub Actions` : chaque fusion sur `main` reconstruit et publie le site à l’adresse suivante :
 
 [https://xianos51.github.io/Base-CVC/](https://xianos51.github.io/Base-CVC/)
 
-Le déploiement n’est pas déclaré actif tant que cette activation et le workflow n’ont pas été vérifiés. Voir [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+Après une publication, actualiser la page pour charger le nouveau cache de version. Voir [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Documentation
 

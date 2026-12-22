@@ -2,1651 +2,1651 @@
   {
     "id": "CARD-M00-1",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Unités et conversions » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Unités et conversions : quelle méthode et quel contrôle retenir ?",
+    "back": "Une conversion multiplie ou divise par un facteur : elle change un nombre et son unité, pas la grandeur physique. On convertit dans une unité commune, puis on contrôle par l’opération inverse. Méthode : Valeur cible = valeur initiale × facteur vers SI / facteur depuis SI. Exemple : 36 m³/h ÷ 3 600 = 0,01 m³/s. Exemple : 36 ÷ 3 600 = 0,01 m³/s. Contrôle inverse : 0,01 × 3 600 = 36 m³/h.",
     "tags": [
       "Socle",
       "Unités et conversions"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M00-2",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Algèbre et résolution d’équations » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Algèbre et résolution d’équations : quelle méthode et quel contrôle retenir ?",
+    "back": "Résoudre une équation consiste à isoler la grandeur cherchée en effectuant la même opération des deux côtés. On peut réarranger une formule avant de remplacer les lettres par des nombres. Méthode : P = qm × cp × ΔT, donc qm = P / (cp × ΔT), avec cp × ΔT différent de zéro. Exemple : qm = 10 000 / (4 180 × 10) = 0,239 kg/s environ. Le contrôle donne 0,239 × 4 180 × 10 ≈ 10 000 W.",
     "tags": [
       "Socle",
       "Algèbre et résolution d’équations"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M00-3",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Géométrie et trigonométrie » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Géométrie et trigonométrie : quelle méthode et quel contrôle retenir ?",
+    "back": "Les surfaces, volumes, pentes et triangles rectangles permettent de passer des plans aux grandeurs utilisées dans les calculs de réseaux et d’encombrement. Méthode : A = πD²/4 ; pente = dénivelé / longueur ; tan(θ) = côté opposé / côté adjacent. Exemple : Section = π × 0,10² / 4 = 0,007854 m². Pente = 2 / 50 = 0,04, soit 4 %. Angle = arctan(0,04) ≈ 2,29°.",
     "tags": [
       "Socle",
       "Géométrie et trigonométrie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M00-4",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Dérivées et intégrales utiles » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Dérivées et intégrales utiles : quelle méthode et quel contrôle retenir ?",
+    "back": "La dérivée mesure une variation instantanée. L’intégrale accumule une grandeur dans le temps ou sur un intervalle. En CVC, elles relient notamment puissance, énergie et évolution d’une mesure. Méthode : Si E(t) = 5t² kWh, dE/dt = 10t. À t = 2 h, la variation vaut 20 kWh/h. Si P est constante : E = P × Δt. Exemple : E = 2 kW × 3 h = 6 kWh. Une puissance en kW multipliée par une durée en h donne bien une énergie en kWh.",
     "tags": [
       "Socle",
       "Dérivées et intégrales utiles"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M00-5",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Statistiques et incertitudes » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Statistiques et incertitudes : quelle méthode et quel contrôle retenir ?",
+    "back": "La moyenne résume un ensemble de mesures, tandis que les écarts et incertitudes indiquent sa dispersion et la confiance que l’on peut accorder à une conclusion. Méthode : moyenne = Σx / n ; écart = mesure − cible ; u = √(u₁² + u₂² + …). Exemple : Moyenne = (12 + 15 + 18) / 3 = 15. Incertitude composée = √(1,5² + 1² + 0,5²) ≈ 1,87 dans la même unité.",
     "tags": [
       "Socle",
       "Statistiques et incertitudes"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M00-6",
     "module_id": "M00",
-    "front": "Que faut-il vérifier pour « Physique et thermodynamique » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Physique et thermodynamique : quelle méthode et quel contrôle retenir ?",
+    "back": "La physique relie puissance, énergie, température et chaleur. En thermique, la puissance sensible dépend du débit massique, de la chaleur massique et de l’écart de température. Méthode : E = P × t ; Q = qm × cp × ΔT, avec Q en J si qm est en kg/s, cp en J/(kg·K) et ΔT en K. Exemple : Q = 2 × 4 180 × 10 = 83 600 J, soit 83,6 kJ, hors pertes.",
     "tags": [
       "Socle",
       "Physique et thermodynamique"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-1",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « Analyse du DCE et du CCTP » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Analyse du DCE et du CCTP : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Pilotage EXE",
       "Analyse du DCE et du CCTP"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-2",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « CCAP et limites de prestation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "CCAP et limites de prestation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Pilotage EXE",
       "CCAP et limites de prestation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-3",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « Plans, fiches techniques et interfaces » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Plans, fiches techniques et interfaces : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Pilotage EXE",
       "Plans, fiches techniques et interfaces"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-4",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « Base de calcul et hypothèses » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Base de calcul et hypothèses : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Pilotage EXE",
       "Base de calcul et hypothèses"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-5",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « Matrice des livrables et révisions » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Matrice des livrables et révisions : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Pilotage EXE",
       "Matrice des livrables et révisions"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M01-6",
     "module_id": "M01",
-    "front": "Que faut-il vérifier pour « Visa et gestion des demandes d’information » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Visa et gestion des demandes d’information : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Pilotage EXE",
       "Visa et gestion des demandes d’information"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-1",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « Résistances et coefficient U » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Résistances et coefficient U : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-02 et interpréter le résultat. Méthode : R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT Exemple : R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT Résultats du vecteur nominal : Résistance totale = 3,47 m².K/W ; Coefficient U = 0,288184 W/(m².K).",
     "tags": [
       "Thermique",
       "Résistances et coefficient U"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-2",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « Ponts thermiques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Ponts thermiques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat. Méthode : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Exemple : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W.",
     "tags": [
       "Thermique",
       "Ponts thermiques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-3",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « Déperditions par transmission » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Déperditions par transmission : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat. Méthode : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Exemple : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W.",
     "tags": [
       "Thermique",
       "Déperditions par transmission"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-4",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « Apports internes et solaires » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Apports internes et solaires : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat. Méthode : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Exemple : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "tags": [
       "Thermique",
       "Apports internes et solaires"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-5",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « Infiltration et ventilation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Infiltration et ventilation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat. Méthode : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Exemple : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "tags": [
       "Thermique",
       "Infiltration et ventilation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M02-6",
     "module_id": "M02",
-    "front": "Que faut-il vérifier pour « DJU et besoins annuels » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "DJU et besoins annuels : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat. Méthode : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Exemple : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "tags": [
       "Thermique",
       "DJU et besoins annuels"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-1",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Débit, diamètre et vitesse » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Débit, diamètre et vitesse : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-08 et interpréter le résultat. Méthode : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible)) Exemple : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible)) Saisissez ces valeurs dans CALC-08, puis vérifiez le résultat avec : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
     "tags": [
       "Hydraulique",
       "Débit, diamètre et vitesse"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-2",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Reynolds et régime d’écoulement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Reynolds et régime d’écoulement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier reynolds et régime d’écoulement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-09 et interpréter le résultat. Méthode : Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000. Exemple : Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000. Saisissez ces valeurs dans CALC-09, puis vérifiez le résultat avec : Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
     "tags": [
       "Hydraulique",
       "Reynolds et régime d’écoulement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-3",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Darcy et Colebrook » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Darcy et Colebrook : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-10 et interpréter le résultat. Méthode : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Exemple : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Résultats du vecteur nominal : Facteur de Darcy = 0,021593 sans unité.",
     "tags": [
       "Hydraulique",
       "Darcy et Colebrook"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-4",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Pertes singulières » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Pertes singulières : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pertes singulières dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-11 et interpréter le résultat. Méthode : Δp = ΣK × ρv²/2 Exemple : Δp = ΣK × ρv²/2 Saisissez ces valeurs dans CALC-11, puis vérifiez le résultat avec : Δp = ΣK × ρv²/2",
     "tags": [
       "Hydraulique",
       "Pertes singulières"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-5",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Réseaux série et parallèle » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Réseaux série et parallèle : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réseaux série et parallèle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-12 et interpréter le résultat. Méthode : Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune. Exemple : Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune. Saisissez ces valeurs dans CALC-12, puis vérifiez le résultat avec : Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune.",
     "tags": [
       "Hydraulique",
       "Réseaux série et parallèle"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M03-6",
     "module_id": "M03",
-    "front": "Que faut-il vérifier pour « Pompe, HMT et point de fonctionnement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Pompe, HMT et point de fonctionnement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Hydraulique",
       "Pompe, HMT et point de fonctionnement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-1",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Production de chaleur » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Production de chaleur : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-07 et interpréter le résultat. Méthode : qm = P/(cp×ΔT) ; Qv = qm/ρ Exemple : qm = P/(cp×ΔT) ; Qv = qm/ρ Résultats du vecteur nominal : Débit massique = 0,239234 kg/s ; Débit volumique = 0,87882 m³/h.",
     "tags": [
       "Chauffage",
       "Production de chaleur"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-2",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Radiateurs et ventilo-convecteurs » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Radiateurs et ventilo-convecteurs : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Chauffage",
       "Radiateurs et ventilo-convecteurs"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-3",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Plancher chauffant » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Plancher chauffant : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier émetteurs et correction de puissance dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-17 et interpréter le résultat. Méthode : P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice Exemple : P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice Résultats du vecteur nominal : Puissance corrigée = 720 W.",
     "tags": [
       "Chauffage",
       "Plancher chauffant"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-4",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Sous-stations et découplage » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Sous-stations et découplage : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-35 et interpréter le résultat. Méthode : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Exemple : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Saisissez ces valeurs dans CALC-35, puis vérifiez le résultat avec : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
     "tags": [
       "Chauffage",
       "Sous-stations et découplage"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-5",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Pompe à chaleur et appoint » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Pompe à chaleur et appoint : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Chauffage",
       "Pompe à chaleur et appoint"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M04-6",
     "module_id": "M04",
-    "front": "Que faut-il vérifier pour « Courbes fabricant et régulation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Courbes fabricant et régulation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Chauffage",
       "Courbes fabricant et régulation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-1",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « Gaines circulaires et rectangulaires » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Gaines circulaires et rectangulaires : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat. Méthode : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Exemple : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
     "tags": [
       "Aéraulique",
       "Gaines circulaires et rectangulaires"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-2",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « Raccords et pertes de charge » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Raccords et pertes de charge : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier gaine circulaire et rectangulaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-19 et interpréter le résultat. Méthode : v = (Q/3600)/A ; Dh = 2ab/(a+b). Le diamètre équivalent est une donnée utilisateur sourcée. Exemple : v = (Q/3600)/A ; Dh = 2ab/(a+b). Le diamètre équivalent est une donnée utilisateur sourcée. Saisissez ces valeurs dans CALC-19, puis vérifiez le résultat avec : v = (Q/3600)/A ; Dh = 2ab/(a+b). Le diamètre équivalent est une donnée utilisateur sourcée.",
     "tags": [
       "Aéraulique",
       "Raccords et pertes de charge"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-3",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « Ventilateurs et lois de similitude » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Ventilateurs et lois de similitude : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier ventilateur, sfp et similitude dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-21 et interpréter le résultat. Méthode : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr Exemple : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr Saisissez ces valeurs dans CALC-21, puis vérifiez le résultat avec : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
     "tags": [
       "Aéraulique",
       "Ventilateurs et lois de similitude"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-4",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « SFP et point de fonctionnement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "SFP et point de fonctionnement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat. Méthode : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Exemple : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "tags": [
       "Aéraulique",
       "SFP et point de fonctionnement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-5",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « Diffuseurs et diffusion » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Diffuseurs et diffusion : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat. Méthode : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Exemple : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
     "tags": [
       "Aéraulique",
       "Diffuseurs et diffusion"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M05-6",
     "module_id": "M05",
-    "front": "Que faut-il vérifier pour « Étanchéité et mesure au Pitot » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Étanchéité et mesure au Pitot : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat. Méthode : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Exemple : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "tags": [
       "Aéraulique",
       "Étanchéité et mesure au Pitot"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-1",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Propriétés de l’air humide » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Propriétés de l’air humide : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat. Méthode : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Exemple : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C.",
     "tags": [
       "Psychrométrie",
       "Propriétés de l’air humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-2",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Point de rosée et température humide » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Point de rosée et température humide : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat. Méthode : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Exemple : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C.",
     "tags": [
       "Psychrométrie",
       "Point de rosée et température humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-3",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Mélange de deux flux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Mélange de deux flux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat. Méthode : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Exemple : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Mélange de deux flux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-4",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Chauffage et refroidissement sensible » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Chauffage et refroidissement sensible : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat. Méthode : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Exemple : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Chauffage et refroidissement sensible"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-5",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Refroidissement avec condensation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Refroidissement avec condensation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-26 et interpréter le résultat. Méthode : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Exemple : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Refroidissement avec condensation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-6",
     "module_id": "M06",
-    "front": "Que faut-il vérifier pour « Batterie froide et facteur de contournement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Batterie froide et facteur de contournement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-26 et interpréter le résultat. Méthode : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Exemple : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Batterie froide et facteur de contournement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-1",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « VMC simple flux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "VMC simple flux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat. Méthode : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Exemple : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
     "tags": [
       "Ventilation",
       "VMC simple flux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-2",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « VMC double flux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "VMC double flux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat. Méthode : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Exemple : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "tags": [
       "Ventilation",
       "VMC double flux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-3",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « Ventilation des logements » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Ventilation des logements : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat. Méthode : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Exemple : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
     "tags": [
       "Ventilation",
       "Ventilation des logements"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-4",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « Ventilation tertiaire et ERP » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Ventilation tertiaire et ERP : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-28 et interpréter le résultat. Méthode : Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib. Exemple : Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib. Saisissez ces valeurs dans CALC-28, puis vérifiez le résultat avec : Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
     "tags": [
       "Ventilation",
       "Ventilation tertiaire et ERP"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-5",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « Cuisines et interfaces incendie » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Cuisines et interfaces incendie : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat. Méthode : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Exemple : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
     "tags": [
       "Ventilation",
       "Cuisines et interfaces incendie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M07-6",
     "module_id": "M07",
-    "front": "Que faut-il vérifier pour « CO2, filtres et qualité d’air » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "CO2, filtres et qualité d’air : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier ventilateur, sfp et similitude dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-21 et interpréter le résultat. Méthode : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr Exemple : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr Saisissez ces valeurs dans CALC-21, puis vérifiez le résultat avec : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
     "tags": [
       "Ventilation",
       "CO2, filtres et qualité d’air"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-1",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « Cycle frigorifique et composants » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Cycle frigorifique et composants : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier cycle frigorifique en enthalpies utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-34 et interpréter le résultat. Méthode : Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W Exemple : Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W Résultats du vecteur nominal : Puissance frigorifique = 7,5 kW ; Puissance de compression par bilan = 1,5 kW.",
     "tags": [
       "Froid",
       "Cycle frigorifique et composants"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-2",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « Diagramme pression enthalpie » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Diagramme pression enthalpie : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier diagramme pression-enthalpie interactif dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-36 et interpréter le résultat. Méthode : Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV. Exemple : Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV. Résultats du vecteur nominal : Ratio de compression = 4 sans unité ; Effet frigorifique = 150 kJ/kg.",
     "tags": [
       "Froid",
       "Diagramme pression enthalpie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-3",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « COP, EER et bilans » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "COP, EER et bilans : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier diagramme pression-enthalpie interactif dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-36 et interpréter le résultat. Méthode : Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV. Exemple : Cycle à quatre points saisis. r = pcond/pevap ; qf = h2-h1 ; w = h3-h2 ; qc = h3-h4. Export SVG, PNG et CSV. Résultats du vecteur nominal : Ratio de compression = 4 sans unité ; Effet frigorifique = 150 kJ/kg.",
     "tags": [
       "Froid",
       "COP, EER et bilans"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-4",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « Surchauffe et sous-refroidissement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Surchauffe et sous-refroidissement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-35 et interpréter le résultat. Méthode : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Exemple : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Saisissez ces valeurs dans CALC-35, puis vérifiez le résultat avec : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
     "tags": [
       "Froid",
       "Surchauffe et sous-refroidissement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-5",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « Fluides frigorigènes et F-Gas » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Fluides frigorigènes et F-Gas : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier cycle frigorifique en enthalpies utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-34 et interpréter le résultat. Méthode : Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W Exemple : Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W Résultats du vecteur nominal : Puissance frigorifique = 7,5 kW ; Puissance de compression par bilan = 1,5 kW.",
     "tags": [
       "Froid",
       "Fluides frigorigènes et F-Gas"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M08-6",
     "module_id": "M08",
-    "front": "Que faut-il vérifier pour « Sécurité et rejet de chaleur » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Sécurité et rejet de chaleur : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-35 et interpréter le résultat. Méthode : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Exemple : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Saisissez ces valeurs dans CALC-35, puis vérifiez le résultat avec : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
     "tags": [
       "Froid",
       "Sécurité et rejet de chaleur"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-1",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Eau froide sanitaire » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Eau froide sanitaire : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier besoins et production ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-30 et interpréter le résultat. Méthode : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Exemple : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
     "tags": [
       "Plomberie",
       "Eau froide sanitaire"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-2",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Besoins et production ECS » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Besoins et production ECS : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier besoins et production ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-30 et interpréter le résultat. Méthode : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Exemple : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
     "tags": [
       "Plomberie",
       "Besoins et production ECS"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-3",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Bouclage ECS » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Bouclage ECS : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier bouclage ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-31 et interpréter le résultat. Méthode : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Exemple : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Saisissez ces valeurs dans CALC-31, puis vérifiez le résultat avec : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
     "tags": [
       "Plomberie",
       "Bouclage ECS"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-4",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Évacuations EU et EV » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Évacuations EU et EV : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier eaux pluviales par méthode rationnelle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-33 et interpréter le résultat. Méthode : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Exemple : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Saisissez ces valeurs dans CALC-33, puis vérifiez le résultat avec : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
     "tags": [
       "Plomberie",
       "Évacuations EU et EV"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-5",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Eaux pluviales » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Eaux pluviales : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier eaux pluviales par méthode rationnelle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-33 et interpréter le résultat. Méthode : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Exemple : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Saisissez ces valeurs dans CALC-33, puis vérifiez le résultat avec : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
     "tags": [
       "Plomberie",
       "Eaux pluviales"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M09-6",
     "module_id": "M09",
-    "front": "Que faut-il vérifier pour « Relevage et protection sanitaire » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Relevage et protection sanitaire : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier bouclage ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-31 et interpréter le résultat. Méthode : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Exemple : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Saisissez ces valeurs dans CALC-31, puis vérifiez le résultat avec : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
     "tags": [
       "Plomberie",
       "Relevage et protection sanitaire"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-1",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Solaire thermique » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Solaire thermique : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat. Méthode : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Exemple : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
     "tags": [
       "Énergie",
       "Solaire thermique"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-2",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Photovoltaïque en interface » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Photovoltaïque en interface : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat. Méthode : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Exemple : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
     "tags": [
       "Énergie",
       "Photovoltaïque en interface"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-3",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Géothermie » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Géothermie : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat. Méthode : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Exemple : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
     "tags": [
       "Énergie",
       "Géothermie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-4",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Biomasse et cogénération » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Biomasse et cogénération : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat. Méthode : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Exemple : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
     "tags": [
       "Énergie",
       "Biomasse et cogénération"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-5",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Réseaux de chaleur » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Réseaux de chaleur : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat. Méthode : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Exemple : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
     "tags": [
       "Énergie",
       "Réseaux de chaleur"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M10-6",
     "module_id": "M10",
-    "front": "Que faut-il vérifier pour « Stockage thermique et comptage » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Stockage thermique et comptage : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat. Méthode : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Exemple : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
     "tags": [
       "Énergie",
       "Stockage thermique et comptage"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-1",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Capteurs et actionneurs » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Capteurs et actionneurs : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat. Méthode : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Exemple : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %.",
     "tags": [
       "Régulation",
       "Capteurs et actionneurs"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-2",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Boucles et régulation PID » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Boucles et régulation PID : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat. Méthode : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Exemple : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
     "tags": [
       "Régulation",
       "Boucles et régulation PID"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-3",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Listes de points et analyse fonctionnelle » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Listes de points et analyse fonctionnelle : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat. Méthode : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Exemple : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %.",
     "tags": [
       "Régulation",
       "Listes de points et analyse fonctionnelle"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-4",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Supervision, alarmes et tendances » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Supervision, alarmes et tendances : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat. Méthode : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Exemple : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
     "tags": [
       "Régulation",
       "Supervision, alarmes et tendances"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-5",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Protocoles et interopérabilité » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Protocoles et interopérabilité : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat. Méthode : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Exemple : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %.",
     "tags": [
       "Régulation",
       "Protocoles et interopérabilité"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M11-6",
     "module_id": "M11",
-    "front": "Que faut-il vérifier pour « Cybersécurité de base et BACS » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Cybersécurité de base et BACS : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat. Méthode : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Exemple : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
     "tags": [
       "Régulation",
       "Cybersécurité de base et BACS"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-1",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Monophasé et triphasé » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Monophasé et triphasé : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-40 et interpréter le résultat. Méthode : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Exemple : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
     "tags": [
       "Électricité",
       "Monophasé et triphasé"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-2",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Puissance, courant et cos phi » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Puissance, courant et cos phi : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-40 et interpréter le résultat. Méthode : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Exemple : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
     "tags": [
       "Électricité",
       "Puissance, courant et cos phi"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-3",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Chute de tension et câbles » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Chute de tension et câbles : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat. Méthode : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Exemple : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
     "tags": [
       "Électricité",
       "Chute de tension et câbles"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-4",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Protections et moteurs » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Protections et moteurs : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat. Méthode : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Exemple : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
     "tags": [
       "Électricité",
       "Protections et moteurs"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-5",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Variateurs de vitesse » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Variateurs de vitesse : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat. Méthode : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Exemple : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
     "tags": [
       "Électricité",
       "Variateurs de vitesse"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M12-6",
     "module_id": "M12",
-    "front": "Que faut-il vérifier pour « Signaux 4-20 mA et 0-10 V » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Signaux 4-20 mA et 0-10 V : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat. Méthode : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Exemple : Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %.",
     "tags": [
       "Électricité",
       "Signaux 4-20 mA et 0-10 V"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-1",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Niveaux en décibels » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Niveaux en décibels : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-38 et interpréter le résultat. Méthode : Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Exemple : Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Résultats du vecteur nominal : Addition énergétique des trois niveaux = 83,647813 dB ; Atténuation sphérique estimée = 6,0206 dB.",
     "tags": [
       "Acoustique",
       "Niveaux en décibels"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-2",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Puissance et pression acoustiques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Puissance et pression acoustiques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat. Méthode : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Exemple : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
     "tags": [
       "Acoustique",
       "Puissance et pression acoustiques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-3",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Propagation et distance » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Propagation et distance : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-38 et interpréter le résultat. Méthode : Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Exemple : Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Résultats du vecteur nominal : Addition énergétique des trois niveaux = 83,647813 dB ; Atténuation sphérique estimée = 6,0206 dB.",
     "tags": [
       "Acoustique",
       "Propagation et distance"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-4",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Transmission dans les gaines » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Transmission dans les gaines : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat. Méthode : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Exemple : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
     "tags": [
       "Acoustique",
       "Transmission dans les gaines"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-5",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Silencieux et sélection fabricant » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Silencieux et sélection fabricant : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat. Méthode : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Exemple : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
     "tags": [
       "Acoustique",
       "Silencieux et sélection fabricant"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M13-6",
     "module_id": "M13",
-    "front": "Que faut-il vérifier pour « Supports et découplage vibratoire » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Supports et découplage vibratoire : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat. Méthode : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Exemple : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
     "tags": [
       "Acoustique",
       "Supports et découplage vibratoire"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-1",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Compartimentage et reports » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Compartimentage et reports : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat. Méthode : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Exemple : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
     "tags": [
       "Sécurité incendie",
       "Compartimentage et reports"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-2",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Clapets coupe-feu » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Clapets coupe-feu : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Sécurité incendie",
       "Clapets coupe-feu"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-3",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Désenfumage naturel et mécanique » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Désenfumage naturel et mécanique : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat. Méthode : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Exemple : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
     "tags": [
       "Sécurité incendie",
       "Désenfumage naturel et mécanique"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-4",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Interfaces ERP et habitation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Interfaces ERP et habitation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Sécurité incendie",
       "Interfaces ERP et habitation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-5",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Asservissements et contrôles » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Asservissements et contrôles : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat. Méthode : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Exemple : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
     "tags": [
       "Sécurité incendie",
       "Asservissements et contrôles"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M14-6",
     "module_id": "M14",
-    "front": "Que faut-il vérifier pour « Limites de compétence et validation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Limites de compétence et validation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Sécurité incendie",
       "Limites de compétence et validation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-1",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Plans, sections et détails EXE » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Plans, sections et détails EXE : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Plans, sections et détails EXE"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-2",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Schémas de principe et synoptiques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Schémas de principe et synoptiques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Schémas de principe et synoptiques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-3",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Réservations, trémies et fourreaux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Réservations, trémies et fourreaux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Réservations, trémies et fourreaux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-4",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Supports, pentes et encombrements » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Supports, pentes et encombrements : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Supports, pentes et encombrements"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-5",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Accès de maintenance » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Accès de maintenance : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Accès de maintenance"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M15-6",
     "module_id": "M15",
-    "front": "Que faut-il vérifier pour « Synthèse technique et révisions » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Synthèse technique et révisions : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "CAO BIM",
       "Synthèse technique et révisions"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-1",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « DPGF et bordereaux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "DPGF et bordereaux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Économie",
       "DPGF et bordereaux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-2",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « Unités et ratios de quantité » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Unités et ratios de quantité : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Économie",
       "Unités et ratios de quantité"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-3",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « Main-d’œuvre et matériel » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Main-d’œuvre et matériel : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Économie",
       "Main-d’œuvre et matériel"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-4",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « Comparaison des offres » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Comparaison des offres : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Économie",
       "Comparaison des offres"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-5",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « Délais, commandes et avenants » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Délais, commandes et avenants : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Économie",
       "Délais, commandes et avenants"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M16-6",
     "module_id": "M16",
-    "front": "Que faut-il vérifier pour « Coût réel et prévisionnel » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Coût réel et prévisionnel : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Économie",
       "Coût réel et prévisionnel"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-1",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « Revue et visa des documents » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Revue et visa des documents : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Qualité",
       "Revue et visa des documents"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-2",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « Fiches techniques et non-conformités » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Fiches techniques et non-conformités : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat. Méthode : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Exemple : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité.",
     "tags": [
       "Qualité",
       "Fiches techniques et non-conformités"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-3",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « Demandes d’information » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Demandes d’information : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Qualité",
       "Demandes d’information"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-4",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « Contrôles et plans de prévention » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Contrôles et plans de prévention : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Exemple : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "tags": [
       "Qualité",
       "Contrôles et plans de prévention"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-5",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « Essais et réception » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Essais et réception : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat. Méthode : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Exemple : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité.",
     "tags": [
       "Qualité",
       "Essais et réception"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M17-6",
     "module_id": "M17",
-    "front": "Que faut-il vérifier pour « OPR, réserves et DOE » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "OPR, réserves et DOE : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Qualité",
       "OPR, réserves et DOE"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-1",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Métrologie et incertitudes » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Métrologie et incertitudes : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Mise en service",
       "Métrologie et incertitudes"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-2",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Mesures de débit air et eau » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Mesures de débit air et eau : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat. Méthode : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Exemple : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
     "tags": [
       "Mise en service",
       "Mesures de débit air et eau"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-3",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Températures et pressions » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Températures et pressions : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat. Méthode : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Exemple : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "tags": [
       "Mise en service",
       "Températures et pressions"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-4",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Courbes et points de fonctionnement » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Courbes et points de fonctionnement : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Exemple : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "tags": [
       "Mise en service",
       "Courbes et points de fonctionnement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-5",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Tests fonctionnels » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Tests fonctionnels : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat. Méthode : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Exemple : Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
     "tags": [
       "Mise en service",
       "Tests fonctionnels"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M18-6",
     "module_id": "M18",
-    "front": "Que faut-il vérifier pour « Rapports, optimisation et DOE » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Rapports, optimisation et DOE : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Mise en service",
       "Rapports, optimisation et DOE"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-1",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « Registre réglementaire daté et applicabilité » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Registre réglementaire daté et applicabilité : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat. Méthode : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Exemple : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
     "tags": [
       "Réglementation",
       "Registre réglementaire daté et applicabilité"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-2",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « RE2020 et règlementation de l’existant » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "RE2020 et règlementation de l’existant : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat. Méthode : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Exemple : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
     "tags": [
       "Réglementation",
       "RE2020 et règlementation de l’existant"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-3",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « Ventilation et qualité d’air » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Ventilation et qualité d’air : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat. Méthode : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Exemple : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité.",
     "tags": [
       "Réglementation",
       "Ventilation et qualité d’air"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-4",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « Incendie et accessibilité » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Incendie et accessibilité : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat. Méthode : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Exemple : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
     "tags": [
       "Réglementation",
       "Incendie et accessibilité"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-5",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « Acoustique et électricité » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Acoustique et électricité : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat. Méthode : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Exemple : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
     "tags": [
       "Réglementation",
       "Acoustique et électricité"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M19-6",
     "module_id": "M19",
-    "front": "Que faut-il vérifier pour « Sanitaire, F-Gas et équipements sous pression » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Sanitaire, F-Gas et équipements sous pression : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat. Méthode : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Exemple : u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité.",
     "tags": [
       "Réglementation",
       "Sanitaire, F-Gas et équipements sous pression"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-1",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Planning et plan de charge » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Planning et plan de charge : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Planning et plan de charge"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-2",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Réunions et comptes rendus » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Réunions et comptes rendus : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Réunions et comptes rendus"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-3",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Relation client et hiérarchie » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Relation client et hiérarchie : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Relation client et hiérarchie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-4",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Coordination des interfaces » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Coordination des interfaces : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Coordination des interfaces"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-5",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Gestion des actions et des risques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Gestion des actions et des risques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Gestion des actions et des risques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M20-6",
     "module_id": "M20",
-    "front": "Que faut-il vérifier pour « Animation d’équipe » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Animation d’équipe : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Pilotage",
       "Animation d’équipe"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-1",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Lecture de notices fabricant » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Lecture de notices fabricant : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Lecture de notices fabricant"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-2",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Vocabulaire des réseaux » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Vocabulaire des réseaux : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Vocabulaire des réseaux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-3",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Vocabulaire CTA et régulation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Vocabulaire CTA et régulation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Vocabulaire CTA et régulation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-4",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Fiches techniques et courbes » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Fiches techniques et courbes : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Fiches techniques et courbes"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-5",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Courriels professionnels » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Courriels professionnels : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Courriels professionnels"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M21-6",
     "module_id": "M21",
-    "front": "Que faut-il vérifier pour « Comptes rendus techniques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Comptes rendus techniques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-01 et interpréter le résultat. Méthode : cible = valeur × facteur_vers_SI / facteur_depuis_SI Exemple : cible = valeur × facteur_vers_SI / facteur_depuis_SI Résultats du vecteur nominal : Valeur convertie = 1 unité cible ; Contrôle inverse = 1000 unité initiale.",
     "tags": [
       "Anglais",
       "Comptes rendus techniques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-1",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « Analyse du dossier et bases de calcul » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Analyse du dossier et bases de calcul : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat. Méthode : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Exemple : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W.",
     "tags": [
       "Synthèse EXE",
       "Analyse du dossier et bases de calcul"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-2",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « Dimensionnement et choix techniques » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Dimensionnement et choix techniques : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-10 et interpréter le résultat. Méthode : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Exemple : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Résultats du vecteur nominal : Facteur de Darcy = 0,021593 sans unité.",
     "tags": [
       "Synthèse EXE",
       "Dimensionnement et choix techniques"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-3",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « Plans et réservations » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Plans et réservations : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat. Méthode : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Exemple : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C.",
     "tags": [
       "Synthèse EXE",
       "Plans et réservations"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-4",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « DPGF et consultation » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "DPGF et consultation : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Exemple : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
     "tags": [
       "Synthèse EXE",
       "DPGF et consultation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-5",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « Visa et suivi de chantier » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Visa et suivi de chantier : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Synthèse EXE",
       "Visa et suivi de chantier"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M22-6",
     "module_id": "M22",
-    "front": "Que faut-il vérifier pour « Essais, réception et DOE » en EXE ?",
-    "back": "Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.",
+    "front": "Essais, réception et DOE : quelle méthode et quel contrôle retenir ?",
+    "back": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Exemple : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
     "tags": [
       "Synthèse EXE",
       "Essais, réception et DOE"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-1",
     "module_id": "M06",
-    "front": "Définition essentielle pour « Propriétés de l’air humide » ?",
-    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "front": "Définition · Propriétés de l’air humide : quel point retenir ?",
+    "back": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat.",
     "tags": [
       "Psychrométrie",
       "Propriétés de l’air humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-2",
     "module_id": "M06",
-    "front": "Unité essentielle pour « Point de rosée et température humide » ?",
-    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "front": "Méthode · Point de rosée et température humide : quel point retenir ?",
+    "back": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
     "tags": [
       "Psychrométrie",
       "Point de rosée et température humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-3",
     "module_id": "M06",
-    "front": "Limite essentielle pour « Mélange de deux flux » ?",
-    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "front": "Exemple · Mélange de deux flux : quel point retenir ?",
+    "back": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Mélange de deux flux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-4",
     "module_id": "M06",
-    "front": "Définition essentielle pour « Chauffage et refroidissement sensible » ?",
-    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "front": "Définition · Chauffage et refroidissement sensible : quel point retenir ?",
+    "back": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat.",
     "tags": [
       "Psychrométrie",
       "Chauffage et refroidissement sensible"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-5",
     "module_id": "M06",
-    "front": "Unité essentielle pour « Refroidissement avec condensation » ?",
-    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "front": "Méthode · Refroidissement avec condensation : quel point retenir ?",
+    "back": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Refroidissement avec condensation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-6",
     "module_id": "M06",
-    "front": "Limite essentielle pour « Batterie froide et facteur de contournement » ?",
-    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "front": "Exemple · Batterie froide et facteur de contournement : quel point retenir ?",
+    "back": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Batterie froide et facteur de contournement"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-7",
     "module_id": "M06",
-    "front": "Définition essentielle pour « Humidification et bilan de masse » ?",
-    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "front": "Définition · Humidification et bilan de masse : quel point retenir ?",
+    "back": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat.",
     "tags": [
       "Psychrométrie",
       "Humidification et bilan de masse"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-8",
     "module_id": "M06",
-    "front": "Unité essentielle pour « Récupération d’énergie » ?",
-    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "front": "Méthode · Récupération d’énergie : quel point retenir ?",
+    "back": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Récupération d’énergie"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-9",
     "module_id": "M06",
-    "front": "Limite essentielle pour « Filtration, givre et régulation » ?",
-    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "front": "Exemple · Filtration, givre et régulation : quel point retenir ?",
+    "back": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Filtration, givre et régulation"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-10",
     "module_id": "M06",
-    "front": "Définition essentielle pour « Propriétés de l’air humide » ?",
-    "back": "Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.",
+    "front": "Définition · Propriétés de l’air humide : quel point retenir ?",
+    "back": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat.",
     "tags": [
       "Psychrométrie",
       "Propriétés de l’air humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-11",
     "module_id": "M06",
-    "front": "Unité essentielle pour « Point de rosée et température humide » ?",
-    "back": "Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.",
+    "front": "Méthode · Point de rosée et température humide : quel point retenir ?",
+    "back": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
     "tags": [
       "Psychrométrie",
       "Point de rosée et température humide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CARD-M06-EXTRA-12",
     "module_id": "M06",
-    "front": "Limite essentielle pour « Mélange de deux flux » ?",
-    "back": "Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.",
+    "front": "Exemple · Mélange de deux flux : quel point retenir ?",
+    "back": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "tags": [
       "Psychrométrie",
       "Mélange de deux flux"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

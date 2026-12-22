@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Mise en service",
   "duration_minutes": 60,
+  "introduction": "Réaliser et interpréter des mesures, des incertitudes, un équilibrage et un rapport d’essais.",
   "objectives": [
-    "Analyser une situation EXE liée à métrologie et incertitudes.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Composer une incertitude et comparer un écart à une cible.",
+    "Calculer les ratios de débit avant et après réglage.",
+    "Rédiger une conclusion d’essai traçable et prudente."
   ],
   "official_ids": [
     "T15",
@@ -43,18 +44,23 @@
     {
       "id": "M18-S1",
       "title": "Métrologie et incertitudes",
-      "summary": "Cette séquence replace « Métrologie et incertitudes » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-13 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Métrologie et incertitudes », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -63,38 +69,45 @@
     {
       "id": "M18-S2",
       "title": "Mesures de débit air et eau",
-      "summary": "Cette séquence replace « Mesures de débit air et eau » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+        "Domaine de validité : Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
-      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Mesures de débit air et eau », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M18-S3",
       "title": "Températures et pressions",
-      "summary": "Cette séquence replace « Températures et pressions » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+        "Domaine de validité : Vitesse uniforme équivalente. Une traverse et un profil de vitesse réels sont nécessaires pour une mesure représentative.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Températures et pressions », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-22 : Pression vitesse moyenne = 25 Pa ; Masse volumique de l’air = 1,2 kg/m³ ; Section de mesure = 0,2 m². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -103,18 +116,23 @@
     {
       "id": "M18-S4",
       "title": "Courbes et points de fonctionnement",
-      "summary": "Cette séquence replace « Courbes et points de fonctionnement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Courbes et points de fonctionnement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -123,40 +141,44 @@
     {
       "id": "M18-S5",
       "title": "Tests fonctionnels",
-      "summary": "Cette séquence replace « Tests fonctionnels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+        "Domaine de validité : Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
-      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Tests fonctionnels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M18-S6",
       "title": "Rapports, optimisation et DOE",
-      "summary": "Cette séquence replace « Rapports, optimisation et DOE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Rapports, optimisation et DOE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -164,17 +186,17 @@
   "examples": [
     {
       "id": "M18-EX1",
-      "title": "Exemple synthétique : Métrologie et incertitudes",
-      "statement": "Un dossier pédagogique demande de vérifier métrologie et incertitudes avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Métrologie et incertitudes",
+      "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M18-EX2",
-      "title": "Exemple synthétique : Mesures de débit air et eau",
-      "statement": "Un dossier pédagogique demande de vérifier mesures de débit air et eau avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Mesures de débit air et eau",
+      "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet."
     }
   ],
   "exercise_ids": [
@@ -191,6 +213,6 @@
     "M18-Q11",
     "M18-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

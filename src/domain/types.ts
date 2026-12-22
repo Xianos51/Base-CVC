@@ -68,6 +68,10 @@ export interface LessonSection {
   formula: string
   decision: string
   limits: string[]
+  example: {
+    statement: string
+    solution: string
+  }
   source_ids: string[]
 }
 
@@ -78,6 +82,7 @@ export interface ModuleLesson {
   status: CoverageStatus
   domain: string
   duration_minutes: number
+  introduction: string
   objectives: string[]
   official_ids: string[]
   prerequisite_ids: string[]
@@ -206,6 +211,7 @@ export interface DiagnosticDraft {
   step: number
   questionIds: string[]
   answers: Record<string, DiagnosticAnswer>
+  selections?: Record<string, number>
   adapted: boolean
 }
 

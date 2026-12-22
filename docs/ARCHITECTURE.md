@@ -8,7 +8,7 @@ Application statique React 19 et TypeScript en mode strict, construite avec Vite
 
 ### Contenus et génération
 
-`scripts/content-data.mjs` définit les modules et cas. `scripts/calculator-data.mjs` définit les champs, unités, origines, formules, limites et vecteurs des 48 outils. `scripts/generate-content.mjs` produit les JSON de `content/`. `scripts/generate-sources.mjs` produit le registre des sources.
+`scripts/content-data.mjs` définit les modules et cas. `scripts/calculator-data.mjs` définit les champs, unités, origines, formules, limites et vecteurs des 48 outils. `scripts/learning-data.mjs` contient les introductions, objectifs et les six leçons rédigées de M00. `scripts/generate-content.mjs` produit les JSON de `content/` en reliant chaque thème à un calculateur par mots-clés. `scripts/generate-sources.mjs` produit le registre des sources.
 
 Les JSON générés ne sont pas édités manuellement. Les validateurs contrôlent identifiants uniques, liens, volumes, statuts, sources, versions, pied de page et absence de tiret cadratin dans les contenus visibles.
 
@@ -18,7 +18,7 @@ Les JSON générés ne sont pas édités manuellement. Les validateurs contrôle
 - `src/domain/common/math.ts` : assertions, nombres finis, Colebrook, graine et formatage.
 - `src/domain/psychrometrics/moistAir.ts` : états d’air humide et processus, avec PsychroLib en SI.
 - `src/domain/controls/pid.ts` : simulation déterministe bornée.
-- `src/domain/diagnostic.ts` : adaptation et recommandations du diagnostic de prérequis.
+- `src/domain/diagnostic.ts` : adaptation, niveaux, corrections et parcours du diagnostic de prérequis.
 - `src/domain/types.ts` : contrats partagés.
 
 Les fonctions de calcul ne modifient pas le stockage et ne dépendent pas du DOM. Elles rejettent les entrées hors bornes, les divisions impossibles et les résultats non finis. Certains résultats indéfinis sont des textes explicites plutôt que `NaN` ou `Infinity`.
@@ -31,7 +31,7 @@ Les fonctions de calcul ne modifient pas le stockage et ne dépendent pas du DOM
 
 ### Interface
 
-Les pages sont dans `src/features/`, les composants communs dans `src/components/`. Le CSS responsive inclut navigation clavier, focus visible, thèmes, réduction de mouvement, cibles de 24 px minimum pour les liens de listes et impression. Le pied de page est présent sur toutes les routes et à l’impression.
+Les pages sont dans `src/features/`, les composants communs dans `src/components/`. `Modules.tsx` organise chaque module en trois onglets : leçon repliable, exemple avec `CalculatorPanel`, puis quiz. Les calculateurs et diagrammes associés sont réutilisés dans la page au lieu de seulement être liés. Le CSS responsive inclut navigation clavier, focus visible, thèmes, réduction de mouvement, cibles de 24 px minimum pour les liens de listes et impression. Le pied de page est présent sur toutes les routes et à l’impression.
 
 ## Build et fragments
 
@@ -54,4 +54,4 @@ Les données utilisateur ne sont jamais écrites dans ce cache.
 
 ## Stockage versionné
 
-La version 1 de sauvegarde contient XP, thème, diagnostic, recommandations, scénarios, progression, cas terminés, badges et dernière route. La sauvegarde complète ajoute le brouillon de diagnostic, validé avec son étape, ses questions, ses réponses booléennes ou « not_studied » et son indicateur d’adaptation. L’import est limité à 2 Mo et 50 scénarios. Il vérifie les nombres finis, résultats, compteurs, facilités, intervalles, niveaux de maîtrise, dates ISO UTC et routes locales. Les propriétés inconnues sont retirées lors de la reconstruction de l’état. L’effacement tente de retirer les deux clés et signale tout échec dans l’interface.
+La version 1 de sauvegarde contient XP, thème, diagnostic, recommandations, scénarios, progression, cas terminés, badges et dernière route. La sauvegarde complète ajoute le brouillon de diagnostic, validé avec son étape, ses questions, ses réponses booléennes ou « not_studied », les positions choisies et son indicateur d’adaptation. Le brouillon terminé est conservé pour afficher les corrections après rechargement ; seuls le redémarrage et l’effacement explicite le suppriment. L’import est limité à 2 Mo et 50 scénarios. Il vérifie les nombres finis, résultats, compteurs, facilités, intervalles, niveaux de maîtrise, dates ISO UTC et routes locales. Les propriétés inconnues sont retirées lors de la reconstruction de l’état. L’effacement tente de retirer les deux clés et signale tout échec dans l’interface.

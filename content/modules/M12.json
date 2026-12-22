@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Électricité",
   "duration_minutes": 35,
+  "introduction": "Calculer les grandeurs électriques associées aux équipements CVC et vérifier les hypothèses de câble.",
   "objectives": [
-    "Analyser une situation EXE liée à monophasé et triphasé.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Calculer courant, puissance active et puissance apparente.",
+    "Estimer une chute de tension avec ses limites.",
+    "Vérifier tension simple ou composée et nombre de phases."
   ],
   "official_ids": [
     "S5.4",
@@ -36,18 +37,23 @@
     {
       "id": "M12-S1",
       "title": "Monophasé et triphasé",
-      "summary": "Cette séquence replace « Monophasé et triphasé » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-40 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+        "Domaine de validité : Régime sinusoïdal équilibré. Vérifier si la tension saisie est simple ou composée.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-40 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Monophasé et triphasé », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-40 : Tension simple ou composée selon le schéma = 400 V ; Courant de ligne = 20 A ; Facteur de puissance = 0,9 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -56,18 +62,23 @@
     {
       "id": "M12-S2",
       "title": "Puissance, courant et cos phi",
-      "summary": "Cette séquence replace « Puissance, courant et cos phi » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-40 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+        "Domaine de validité : Régime sinusoïdal équilibré. Vérifier si la tension saisie est simple ou composée.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-41 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Puissance, courant et cos phi », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-40 : Tension simple ou composée selon le schéma = 400 V ; Courant de ligne = 20 A ; Facteur de puissance = 0,9 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -76,80 +87,93 @@
     {
       "id": "M12-S3",
       "title": "Chute de tension et câbles",
-      "summary": "Cette séquence replace « Chute de tension et câbles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+        "Domaine de validité : Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
-      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Chute de tension et câbles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier méthode normative, cosφ, température, pose, protections et norme applicable.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-41 : Courant de calcul = 20 A ; Longueur aller du câble = 40 m ; Section du conducteur = 6 mm². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M12-S4",
       "title": "Protections et moteurs",
-      "summary": "Cette séquence replace « Protections et moteurs » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+        "Domaine de validité : Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
-      "formula": "Utiliser CALC-40 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Protections et moteurs », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier méthode normative, cosφ, température, pose, protections et norme applicable.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-41 : Courant de calcul = 20 A ; Longueur aller du câble = 40 m ; Section du conducteur = 6 mm². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M12-S5",
       "title": "Variateurs de vitesse",
-      "summary": "Cette séquence replace « Variateurs de vitesse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-41 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+        "Domaine de validité : Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
-      "formula": "Utiliser CALC-41 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Variateurs de vitesse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier méthode normative, cosφ, température, pose, protections et norme applicable.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-41 : Courant de calcul = 20 A ; Longueur aller du câble = 40 m ; Section du conducteur = 6 mm². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S. Saisissez ces valeurs dans CALC-41, puis vérifiez le résultat avec : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M12-S6",
       "title": "Signaux 4-20 mA et 0-10 V",
-      "summary": "Cette séquence replace « Signaux 4-20 mA et 0-10 V » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+        "Domaine de validité : Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
-      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Signaux 4-20 mA et 0-10 V », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-42 : Valeur brute mesurée = 12 mA ou V ; Minimum de l’échelle brute = 4 mA ou V ; Maximum de l’échelle brute = 20 mA ou V. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -157,17 +181,17 @@
   "examples": [
     {
       "id": "M12-EX1",
-      "title": "Exemple synthétique : Monophasé et triphasé",
-      "statement": "Un dossier pédagogique demande de vérifier monophasé et triphasé avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Monophasé et triphasé",
+      "statement": "Exemple avec CALC-40 : Tension simple ou composée selon le schéma = 400 V ; Courant de ligne = 20 A ; Facteur de puissance = 0,9 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M12-EX2",
-      "title": "Exemple synthétique : Puissance, courant et cos phi",
-      "statement": "Un dossier pédagogique demande de vérifier puissance, courant et cos phi avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Puissance, courant et cos phi",
+      "statement": "Exemple avec CALC-40 : Tension simple ou composée selon le schéma = 400 V ; Courant de ligne = 20 A ; Facteur de puissance = 0,9 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée. Saisissez ces valeurs dans CALC-40, puis vérifiez le résultat avec : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     }
   ],
   "exercise_ids": [
@@ -177,6 +201,6 @@
     "M12-Q04",
     "M12-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

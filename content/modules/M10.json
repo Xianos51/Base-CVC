@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Énergie",
   "duration_minutes": 35,
+  "introduction": "Situer les renouvelables et le stockage dans un bilan énergétique sans inventer de rendement ou de ressource.",
   "objectives": [
-    "Analyser une situation EXE liée à solaire thermique.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Identifier les données nécessaires à chaque filière.",
+    "Relier production, besoin et stockage.",
+    "Distinguer estimation pédagogique et étude de faisabilité."
   ],
   "official_ids": [
     "S8.B-B6",
@@ -34,18 +35,23 @@
     {
       "id": "M10-S1",
       "title": "Solaire thermique",
-      "summary": "Cette séquence replace « Solaire thermique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+        "Domaine de validité : Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Solaire thermique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-06 : Coefficient UA = 250 W/K ; Degrés-jours unifiés fournis = 2200 K.jour ; Heures par jour = 24 h/jour. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -54,38 +60,48 @@
     {
       "id": "M10-S2",
       "title": "Photovoltaïque en interface",
-      "summary": "Cette séquence replace « Photovoltaïque en interface » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+        "Domaine de validité : TEWI simplifié hors fin de vie et autres postes. Les facteurs PRP et réseau sont volontairement à saisir depuis des sources datées.",
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
-      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Photovoltaïque en interface », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne présente pas le résultat comme une valeur réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-37 : Charge de fluide = 5 kg ; Facteur PRP daté et sourcé = 0 kgCO2e/kg ; Taux de fuite annuel hypothétique = 5 %/an. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data",
+        "fgas"
       ]
     },
     {
       "id": "M10-S3",
       "title": "Géothermie",
-      "summary": "Cette séquence replace « Géothermie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+        "Domaine de validité : Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Géothermie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-06 : Coefficient UA = 250 W/K ; Degrés-jours unifiés fournis = 2200 K.jour ; Heures par jour = 24 h/jour. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -94,38 +110,48 @@
     {
       "id": "M10-S4",
       "title": "Biomasse et cogénération",
-      "summary": "Cette séquence replace « Biomasse et cogénération » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+        "Domaine de validité : TEWI simplifié hors fin de vie et autres postes. Les facteurs PRP et réseau sont volontairement à saisir depuis des sources datées.",
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
-      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Biomasse et cogénération », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne présente pas le résultat comme une valeur réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-37 : Charge de fluide = 5 kg ; Facteur PRP daté et sourcé = 0 kgCO2e/kg ; Taux de fuite annuel hypothétique = 5 %/an. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data",
+        "fgas"
       ]
     },
     {
       "id": "M10-S5",
       "title": "Réseaux de chaleur",
-      "summary": "Cette séquence replace « Réseaux de chaleur » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-06 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+        "Domaine de validité : Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Réseaux de chaleur », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-06 : Coefficient UA = 250 W/K ; Degrés-jours unifiés fournis = 2200 K.jour ; Heures par jour = 24 h/jour. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -134,38 +160,43 @@
     {
       "id": "M10-S6",
       "title": "Stockage thermique et comptage",
-      "summary": "Cette séquence replace « Stockage thermique et comptage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-37 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+        "Domaine de validité : TEWI simplifié hors fin de vie et autres postes. Les facteurs PRP et réseau sont volontairement à saisir depuis des sources datées.",
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
-      "formula": "Utiliser CALC-37 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Stockage thermique et comptage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne présente pas le résultat comme une valeur réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne présente pas le résultat comme une valeur réglementaire.",
+        "Documenter les sources, le périmètre et les incertitudes."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-37 : Charge de fluide = 5 kg ; Facteur PRP daté et sourcé = 0 kgCO2e/kg ; Taux de fuite annuel hypothétique = 5 %/an. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data",
+        "fgas"
       ]
     }
   ],
   "examples": [
     {
       "id": "M10-EX1",
-      "title": "Exemple synthétique : Solaire thermique",
-      "statement": "Un dossier pédagogique demande de vérifier solaire thermique avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Solaire thermique",
+      "statement": "Exemple avec CALC-06 : Coefficient UA = 250 W/K ; Degrés-jours unifiés fournis = 2200 K.jour ; Heures par jour = 24 h/jour. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000 Saisissez ces valeurs dans CALC-06, puis vérifiez le résultat avec : Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M10-EX2",
-      "title": "Exemple synthétique : Photovoltaïque en interface",
-      "statement": "Un dossier pédagogique demande de vérifier photovoltaïque en interface avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Photovoltaïque en interface",
+      "statement": "Exemple avec CALC-37 : Charge de fluide = 5 kg ; Facteur PRP daté et sourcé = 0 kgCO2e/kg ; Taux de fuite annuel hypothétique = 5 %/an. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée Saisissez ces valeurs dans CALC-37, puis vérifiez le résultat avec : Direct = charge×PRP×fuite×durée ; indirect = énergie annuelle×facteur_réseau×durée",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne présente pas le résultat comme une valeur réglementaire."
     }
   ],
   "exercise_ids": [
@@ -175,6 +206,6 @@
     "M10-Q04",
     "M10-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

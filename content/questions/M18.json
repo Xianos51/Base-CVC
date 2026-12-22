@@ -28,29 +28,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Métrologie et incertitudes » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Métrologie et incertitudes », que cherchez-vous à déterminer avec CALC-13 ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Métrologie et incertitudes », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q02",
@@ -81,29 +80,26 @@
     ],
     "domain": "Mise en service",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Mesures de débit air et eau » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-47 pour « Mesures de débit air et eau », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Les facteurs sont fournis et documentés par l’utilisateur. Le contrôle dimensionnel reste à valider.",
+      "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-47.",
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Mesures de débit air et eau », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet. Limites : Ne remplace pas le rapport d’équilibrage complet.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q03",
@@ -134,29 +130,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Températures et pressions » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-22 pour « Températures et pressions » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+      "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+      "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-22.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Températures et pressions », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²). v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q04",
@@ -187,29 +182,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Courbes et points de fonctionnement » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Courbes et points de fonctionnement », que cherchez-vous à déterminer avec CALC-13 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution.",
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Courbes et points de fonctionnement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q05",
@@ -240,29 +234,26 @@
     ],
     "domain": "Mise en service",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Tests fonctionnels » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-47 pour « Tests fonctionnels », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+      "Les facteurs sont fournis et documentés par l’utilisateur. Le contrôle dimensionnel reste à valider.",
+      "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-47.",
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Tests fonctionnels », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet. Limites : Ne remplace pas le rapport d’équilibrage complet.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q06",
@@ -293,29 +284,26 @@
     ],
     "domain": "Mise en service",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « Rapports, optimisation et DOE » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-48 (Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 % ; autres valeurs par défaut), quelle est la valeur de « Écart de coût » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "750 €",
+      "1500 €",
+      "3000 €",
+      "1501 €"
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Rapports, optimisation et DOE », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1500 €. Relation utilisée : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q07",
@@ -346,29 +334,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Métrologie et incertitudes » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Métrologie et incertitudes », que cherchez-vous à déterminer avec CALC-13 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Métrologie et incertitudes », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q08",
@@ -408,20 +395,18 @@
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "La somme vaut 45 et le nombre de relevés vaut 3, donc la moyenne est 45 / 3 = 15.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q09",
@@ -452,29 +437,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Températures et pressions » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-22 pour « Températures et pressions » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+      "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+      "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-22.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Températures et pressions », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²). v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q10",
@@ -505,29 +489,28 @@
     ],
     "domain": "Mise en service",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Courbes et points de fonctionnement » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Courbes et points de fonctionnement », que cherchez-vous à déterminer avec CALC-13 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Courbes et points de fonctionnement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q11",
@@ -558,29 +541,26 @@
     ],
     "domain": "Mise en service",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Tests fonctionnels » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-47 pour « Tests fonctionnels », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+      "Les facteurs sont fournis et documentés par l’utilisateur. Le contrôle dimensionnel reste à valider.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-47.",
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Tests fonctionnels », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet. Limites : Ne remplace pas le rapport d’équilibrage complet.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas le rapport d’équilibrage complet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M18-Q12",
@@ -611,28 +591,25 @@
     ],
     "domain": "Mise en service",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Rapports, optimisation et DOE » du module M18, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-48 (Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 % ; autres valeurs par défaut), quelle est la valeur de « Écart de coût » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "750 €",
+      "3000 €",
+      "1501 €",
+      "1500 €"
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Rapports, optimisation et DOE », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1500 €. Relation utilisée : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

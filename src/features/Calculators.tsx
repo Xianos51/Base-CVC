@@ -35,9 +35,15 @@ export const CalculatorDetail = ({ id }: { id: string }) => {
   return <CalculatorForm key={spec.id} spec={spec} />
 }
 
+export const CalculatorPanel = ({ id }: { id: string }) => {
+  const spec = calculators.find(calculator => calculator.id === id)
+  if (!spec) return <WarningList items={[`Calculateur ${id} introuvable`]} />
+  return <CalculatorForm key={spec.id} spec={spec} compact />
+}
+
 const initialResult = (spec: CalculatorSpec, inputs: Record<string, number>): CalculationResult => calculateFromSpec(spec, inputs)
 
-const CalculatorForm = ({ spec }: { spec: CalculatorSpec }) => {
+const CalculatorForm = ({ spec, compact = false }: { spec: CalculatorSpec; compact?: boolean }) => {
   const { state, setState, storageAvailable } = useAppState()
   const [inputs, setInputs] = useState<Record<string, number>>(() => defaultInputs(spec))
   const [appliedInputs, setAppliedInputs] = useState<Record<string, number>>(() => defaultInputs(spec))
@@ -94,18 +100,19 @@ const CalculatorForm = ({ spec }: { spec: CalculatorSpec }) => {
 
   return (
     <>
-      <nav className="breadcrumbs" aria-label="Fil d’Ariane"><Link to="/calculateurs">Calculateurs</Link><span>{spec.id}</span></nav>
-      <PageHeader eyebrow={`${spec.id} · ${spec.domain} · ${module?.title_fr ?? spec.module_id}`} title={spec.title} description={spec.objective} actions={<span className="badge">{spec.mode === 'user_data' ? 'Mode données utilisateur' : 'Mode documenté'}</span>} />
-      <div className="detail-layout calculator-layout">
+      {!compact && <><nav className="breadcrumbs" aria-label="Fil d’Ariane"><Link to="/calculateurs">Calculateurs</Link><span>{spec.id}</span></nav>
+      <PageHeader eyebrow={`${spec.id} · ${spec.domain} · ${module?.title_fr ?? spec.module_id}`} title={spec.title} description={spec.objective} actions={<span className="badge">{spec.mode === 'user_data' ? 'Mode données utilisateur' : 'Mode documenté'}</span>} /></>}
+      <div className={compact ? 'embedded-calculator' : 'detail-layout calculator-layout'}>
         <div>
-          <Card title="Entrées et hypothèses">
+          <Card title={compact ? `${spec.id} · À vous de calculer` : 'Entrées et hypothèses'}>
+            {compact && <p>{spec.objective} Modifiez les valeurs, calculez, puis comparez avec l’exemple de la leçon.</p>}
             <form onSubmit={calculate} className="calculator-form">
               <div className="form-grid">{spec.fields.map(field => <label key={field.key} className="field-label"><span>{field.label} <small>({field.unit})</small></span><input type="number" step="any" required value={inputs[field.key]} min={field.min ?? undefined} max={field.max ?? undefined} onChange={event => setInputs(previous => ({ ...previous, [field.key]: event.target.valueAsNumber }))} /><OriginBadge origin={field.origin} /></label>)}</div>
               {error && <WarningList items={[error]} title="Entrée ou calcul invalide" />}
               <div className="button-row print-hidden"><button className="button primary" type="submit">Calculer et vérifier</button><button className="button secondary" type="button" onClick={reset}>Réinitialiser</button><button className="button secondary" type="button" onClick={() => window.print()}>Imprimer</button></div>
             </form>
           </Card>
-          <Card title="Résultats de la dernière validation" className="results-card">
+          <Card title={compact ? 'Résultat à comparer avec votre raisonnement' : 'Résultats de la dernière validation'} className="results-card">
             <div className="table-scroll"><table><thead><tr><th scope="col">Grandeur</th><th scope="col">Valeur</th><th scope="col">Unité</th></tr></thead><tbody>{spec.outputs.map(output => <tr key={output.key}><th scope="row">{output.label}</th><td className="result-value">{formatNumber(result.values[output.key], output.rounding)}</td><td>{output.unit}</td></tr>)}</tbody></table></div>
             <WarningList items={result.warnings} />
           </Card>
@@ -115,18 +122,18 @@ const CalculatorForm = ({ spec }: { spec: CalculatorSpec }) => {
           {spec.id === 'CALC-13' && <NetworkChart key={JSON.stringify(appliedInputs)} inputs={appliedInputs} />}
           {spec.id === 'CALC-21' && <NetworkChart key={JSON.stringify(appliedInputs)} inputs={appliedInputs} fan />}
           {spec.id === 'CALC-48' && <PlanningChart key={JSON.stringify(appliedInputs)} inputs={appliedInputs} />}
-          <Card title="Sauvegarde locale et exports">
+          {!compact && <Card title="Sauvegarde locale et exports">
             <div className="save-row print-hidden"><label>Nom du scénario<input value={scenarioName} onChange={event => setScenarioName(event.target.value)} maxLength={100} /></label><button className="button primary" onClick={saveScenario} disabled={!storageAvailable}>Sauvegarder</button></div>
             <div className="button-row print-hidden"><button className="button secondary" onClick={exportJson}>Exporter JSON</button><button className="button secondary" onClick={exportCsv}>Exporter CSV</button></div>
             {scenarios.length > 0 && <ul className="scenario-list">{scenarios.map(scenario => <li key={scenario.id}><button className="link-button" onClick={() => loadScenario(scenario)}>{scenario.name}</button><span>{new Date(scenario.updatedAt).toLocaleString('fr-FR')}</span><button className="button danger compact" onClick={() => setState(previous => ({ ...previous, scenarios: previous.scenarios.filter(item => item.id !== scenario.id) }))}>Supprimer</button></li>)}</ul>}
             {!storageAvailable && <WarningList items={['Le stockage local est indisponible. Vous pouvez toujours calculer et exporter les fichiers.']} />}
-          </Card>
+          </Card>}
         </div>
-        <aside className="detail-sidebar">
+        {!compact && <aside className="detail-sidebar">
           <Card title="Méthode et références"><p>{spec.method}</p><div className="formula"><strong>Formule et variables</strong><p>{spec.formula}</p></div><SourceReferences ids={spec.source_ids} /></Card>
           <Card title="Domaine de validité et limites"><p>{spec.validity}</p><WarningList items={spec.limitations} title="Vérifications complémentaires" /></Card>
           <Card title="Pour aller plus loin"><InternalLinks title="Exercices" ids={spec.exercise_ids} base="/exercices" /><InternalLinks title="Études de cas" ids={spec.case_ids} base="/cas" /><p><Link to={`/validation/${spec.id}`}>Dossier de validation numérique {spec.id}</Link></p>{getCase(spec.case_ids[0]) && <p>Cas associé : {getCase(spec.case_ids[0])?.title}</p>}</Card>
-        </aside>
+        </aside>}
       </div>
     </>
   )

@@ -234,7 +234,7 @@ describe('brouillon de diagnostic dans la sauvegarde', () => {
   })
 
   it('conserve une notion marquée comme pas encore étudiée', () => {
-    const draftWithUnstudied = { ...draft, answers: { 'M00-Q01': 'not_studied' as const } }
+    const draftWithUnstudied = { ...draft, answers: { 'M00-Q01': 'not_studied' as const }, selections: { 'M00-Q01': 4 } }
     expect(writeDiagnosticDraft(draftWithUnstudied)).toBe(true)
     expect(readDiagnosticDraft()).toEqual(draftWithUnstudied)
     expect(parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: draftWithUnstudied })).diagnosticDraft).toEqual(draftWithUnstudied)
@@ -252,6 +252,8 @@ describe('brouillon de diagnostic dans la sauvegarde', () => {
   it('refuse un brouillon incohérent sans remplacer la progression', () => {
     expect(() => parseImport(JSON.stringify({ ...initialState(), diagnosticDraft: { ...draft, step: 3 } }))).toThrow(/Brouillon/)
     localStorage.setItem(DIAGNOSTIC_DRAFT_KEY, JSON.stringify({ ...draft, answers: { 'M00-Q01': 'oui' } }))
+    expect(readDiagnosticDraft()).toBeNull()
+    localStorage.setItem(DIAGNOSTIC_DRAFT_KEY, JSON.stringify({ ...draft, selections: { 'M00-Q01': 9 } }))
     expect(readDiagnosticDraft()).toBeNull()
   })
 })

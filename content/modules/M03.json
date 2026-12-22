@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Hydraulique",
   "duration_minutes": 60,
+  "introduction": "Relier débit, vitesse, pertes de charge et puissance de pompe dans un réseau hydraulique.",
   "objectives": [
-    "Analyser une situation EXE liée à débit, diamètre et vitesse.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Calculer sections, vitesses et régimes d’écoulement.",
+    "Estimer les pertes linéiques et singulières.",
+    "Vérifier HMT, NPSH, équilibrage et données de pompe."
   ],
   "official_ids": [
     "S8.A-A3",
@@ -39,18 +40,23 @@
     {
       "id": "M03-S1",
       "title": "Débit, diamètre et vitesse",
-      "summary": "Cette séquence replace « Débit, diamètre et vitesse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-08 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+        "Domaine de validité : Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Débit, diamètre et vitesse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-08 : Débit volumique = 2 m³/h ; Diamètre intérieur = 0,032 m ; Vitesse cible fournie = 1,5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible)) Saisissez ces valeurs dans CALC-08, puis vérifiez le résultat avec : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -59,18 +65,23 @@
     {
       "id": "M03-S2",
       "title": "Reynolds et régime d’écoulement",
-      "summary": "Cette séquence replace « Reynolds et régime d’écoulement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier reynolds et régime d’écoulement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-09 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
+        "Domaine de validité : Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-08 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Reynolds et régime d’écoulement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-09 : Masse volumique = 980 kg/m³ ; Vitesse moyenne = 1,2 m/s ; Diamètre hydraulique = 0,032 m. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000. Saisissez ces valeurs dans CALC-09, puis vérifiez le résultat avec : Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -79,38 +90,47 @@
     {
       "id": "M03-S3",
       "title": "Darcy et Colebrook",
-      "summary": "Cette séquence replace « Darcy et Colebrook » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-10 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+        "Domaine de validité : Colebrook pour écoulement turbulent en conduite pleine. Solveurs à 100 itérations maximum et tolérance 1e-12.",
+        "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+        "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
       ],
-      "formula": "Utiliser CALC-09 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Darcy et Colebrook », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le régime transitionnel n’est pas couvert par une corrélation unique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+        "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-10 : Nombre de Reynolds = 50000 sans unité ; Rugosité relative ε/D = 0,0002 sans unité ; Diamètre intérieur = 0,05 m. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Résultats du vecteur nominal : Facteur de Darcy = 0,021593 sans unité."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psu-colebrook"
       ]
     },
     {
       "id": "M03-S4",
       "title": "Pertes singulières",
-      "summary": "Cette séquence replace « Pertes singulières » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pertes singulières dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-11 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Δp = ΣK × ρv²/2",
+        "Domaine de validité : Les coefficients K doivent provenir d’une source identifiée et correspondre à la même vitesse de référence.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-10 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Pertes singulières », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Δp = ΣK × ρv²/2",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-11 : Masse volumique = 980 kg/m³ ; Vitesse de référence = 1,5 m/s ; Coefficient K 1 = 0,5 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Δp = ΣK × ρv²/2 Saisissez ces valeurs dans CALC-11, puis vérifiez le résultat avec : Δp = ΣK × ρv²/2"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -119,18 +139,23 @@
     {
       "id": "M03-S5",
       "title": "Réseaux série et parallèle",
-      "summary": "Cette séquence replace « Réseaux série et parallèle » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réseaux série et parallèle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-12 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune.",
+        "Domaine de validité : Modèle pédagogique à deux branches et lois quadratiques supposées. Un réseau réel nécessite ses tronçons et courbes.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-11 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Réseaux série et parallèle », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-12 : Pression disponible aux branches = 12000 Pa ; Résistance branche 1 = 20 Pa/(m³/h)² ; Résistance branche 2 = 45 Pa/(m³/h)². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune. Saisissez ces valeurs dans CALC-12, puis vérifiez le résultat avec : Modèle quadratique : Q1 = √(Δp/R1), Q2 = √(Δp/R2). Chemin critique = max(R1Q1²,R2Q2²) + perte commune."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -139,18 +164,23 @@
     {
       "id": "M03-S6",
       "title": "Pompe, HMT et point de fonctionnement",
-      "summary": "Cette séquence replace « Pompe, HMT et point de fonctionnement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-12 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Pompe, HMT et point de fonctionnement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -159,18 +189,23 @@
     {
       "id": "M03-S7",
       "title": "NPSH et cavitation",
-      "summary": "Cette séquence replace « NPSH et cavitation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier npsh disponible dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-14 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+        "Domaine de validité : Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-13 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « NPSH et cavitation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-14 : Pression absolue sur la surface = 101325 Pa ; Hauteur statique positive en charge = 2 m ; Pertes sur la conduite d’aspiration = 4000 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg) Saisissez ces valeurs dans CALC-14, puis vérifiez le résultat avec : NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -179,18 +214,23 @@
     {
       "id": "M03-S8",
       "title": "Vase d’expansion et sécurité",
-      "summary": "Cette séquence replace « Vase d’expansion et sécurité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-15 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+        "Domaine de validité : Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+        "Ne dimensionne pas un équipement de sécurité.",
+        "Ne vaut pas vérification réglementaire des équipements sous pression."
       ],
-      "formula": "Utiliser CALC-14 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Vase d’expansion et sécurité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne dimensionne pas un équipement de sécurité.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne dimensionne pas un équipement de sécurité.",
+        "Ne vaut pas vérification réglementaire des équipements sous pression."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-15 : Volume d’eau de l’installation = 1000 L ; Coefficient de dilatation fourni = 3 % ; Pression absolue de gonflage = 2 bar abs. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation Saisissez ces valeurs dans CALC-15, puis vérifiez le résultat avec : Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -199,18 +239,23 @@
     {
       "id": "M03-S9",
       "title": "Vannes Kv et équilibrage",
-      "summary": "Cette séquence replace « Vannes Kv et équilibrage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-15 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+        "Domaine de validité : Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+        "Ne dimensionne pas un équipement de sécurité.",
+        "Ne vaut pas vérification réglementaire des équipements sous pression."
       ],
-      "formula": "Utiliser CALC-15 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Vannes Kv et équilibrage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne dimensionne pas un équipement de sécurité.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne dimensionne pas un équipement de sécurité.",
+        "Ne vaut pas vérification réglementaire des équipements sous pression."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-15 : Volume d’eau de l’installation = 1000 L ; Coefficient de dilatation fourni = 3 % ; Pression absolue de gonflage = 2 bar abs. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation Saisissez ces valeurs dans CALC-15, puis vérifiez le résultat avec : Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -220,17 +265,17 @@
   "examples": [
     {
       "id": "M03-EX1",
-      "title": "Exemple synthétique : Débit, diamètre et vitesse",
-      "statement": "Un dossier pédagogique demande de vérifier débit, diamètre et vitesse avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Débit, diamètre et vitesse",
+      "statement": "Exemple avec CALC-08 : Débit volumique = 2 m³/h ; Diamètre intérieur = 0,032 m ; Vitesse cible fournie = 1,5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible)) Saisissez ces valeurs dans CALC-08, puis vérifiez le résultat avec : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M03-EX2",
-      "title": "Exemple synthétique : Reynolds et régime d’écoulement",
-      "statement": "Un dossier pédagogique demande de vérifier reynolds et régime d’écoulement avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Reynolds et régime d’écoulement",
+      "statement": "Exemple avec CALC-09 : Masse volumique = 980 kg/m³ ; Vitesse moyenne = 1,2 m/s ; Diamètre hydraulique = 0,032 m. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000. Saisissez ces valeurs dans CALC-09, puis vérifiez le résultat avec : Re = ρ×v×D/μ. Repères pédagogiques : laminaire < 2300, transition de 2300 à 4000, turbulent > 4000.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     }
   ],
   "exercise_ids": [
@@ -247,6 +292,6 @@
     "M03-Q11",
     "M03-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Pilotage EXE",
   "duration_minutes": 60,
+  "introduction": "Apprendre à lire un dossier EXE et à transformer les documents en hypothèses, limites de prestation et livrables vérifiables.",
   "objectives": [
-    "Analyser une situation EXE liée à analyse du dce et du cctp.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Analyser DCE, CCTP et CCAP sans confondre leurs rôles.",
+    "Construire une matrice des interfaces et des livrables.",
+    "Tracer les demandes de clarification et les hypothèses validées."
   ],
   "official_ids": [
     "T1",
@@ -31,120 +32,138 @@
     {
       "id": "M01-S1",
       "title": "Analyse du DCE et du CCTP",
-      "summary": "Cette séquence replace « Analyse du DCE et du CCTP » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Analyse du DCE et du CCTP », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M01-S2",
       "title": "CCAP et limites de prestation",
-      "summary": "Cette séquence replace « CCAP et limites de prestation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « CCAP et limites de prestation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M01-S3",
       "title": "Plans, fiches techniques et interfaces",
-      "summary": "Cette séquence replace « Plans, fiches techniques et interfaces » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Plans, fiches techniques et interfaces », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M01-S4",
       "title": "Base de calcul et hypothèses",
-      "summary": "Cette séquence replace « Base de calcul et hypothèses » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Base de calcul et hypothèses », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M01-S5",
       "title": "Matrice des livrables et révisions",
-      "summary": "Cette séquence replace « Matrice des livrables et révisions » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Matrice des livrables et révisions », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M01-S6",
       "title": "Visa et gestion des demandes d’information",
-      "summary": "Cette séquence replace « Visa et gestion des demandes d’information » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Visa et gestion des demandes d’information », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     }
@@ -152,17 +171,17 @@
   "examples": [
     {
       "id": "M01-EX1",
-      "title": "Exemple synthétique : Analyse du DCE et du CCTP",
-      "statement": "Un dossier pédagogique demande de vérifier analyse du dce et du cctp avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Analyse du DCE et du CCTP",
+      "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     },
     {
       "id": "M01-EX2",
-      "title": "Exemple synthétique : CCAP et limites de prestation",
-      "statement": "Un dossier pédagogique demande de vérifier ccap et limites de prestation avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : CCAP et limites de prestation",
+      "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée."
     }
   ],
   "exercise_ids": [
@@ -179,6 +198,6 @@
     "M01-Q11",
     "M01-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

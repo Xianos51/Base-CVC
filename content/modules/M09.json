@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Plomberie",
   "duration_minutes": 60,
+  "introduction": "Calculer les besoins d’eau chaude, le bouclage, les évacuations et les eaux pluviales avec des hypothèses explicites.",
   "objectives": [
-    "Analyser une situation EXE liée à eau froide sanitaire.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Estimer volume, puissance et stockage ECS.",
+    "Calculer pertes de bouclage et débits d’évacuation.",
+    "Appliquer une méthode rationnelle avec des données de pluie sourcées."
   ],
   "official_ids": [
     "S8.B-B3",
@@ -34,140 +35,171 @@
     {
       "id": "M09-S1",
       "title": "Eau froide sanitaire",
-      "summary": "Cette séquence replace « Eau froide sanitaire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier besoins et production ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-30 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+        "Domaine de validité : La chaleur massique de l’eau est approximée à 4,186 kJ/(kg.K). Profil et simultanéité doivent être sourcés.",
+        "Ne valide pas le risque sanitaire ni la réglementation applicable."
       ],
-      "formula": "Utiliser CALC-30 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Eau froide sanitaire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne valide pas le risque sanitaire ni la réglementation applicable.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne valide pas le risque sanitaire ni la réglementation applicable."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-30 : Nombre d’occupants = 12 personnes ; Volume de puisage unitaire fourni = 60 L/(personne.jour) ; Facteur de simultanéité fourni = 2 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S2",
       "title": "Besoins et production ECS",
-      "summary": "Cette séquence replace « Besoins et production ECS » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier besoins et production ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-30 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+        "Domaine de validité : La chaleur massique de l’eau est approximée à 4,186 kJ/(kg.K). Profil et simultanéité doivent être sourcés.",
+        "Ne valide pas le risque sanitaire ni la réglementation applicable."
       ],
-      "formula": "Utiliser CALC-31 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Besoins et production ECS », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne valide pas le risque sanitaire ni la réglementation applicable.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne valide pas le risque sanitaire ni la réglementation applicable."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-30 : Nombre d’occupants = 12 personnes ; Volume de puisage unitaire fourni = 60 L/(personne.jour) ; Facteur de simultanéité fourni = 2 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S3",
       "title": "Bouclage ECS",
-      "summary": "Cette séquence replace « Bouclage ECS » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier bouclage ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-31 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+        "Domaine de validité : Bilan thermique permanent. Les pertes linéiques doivent intégrer tube, isolation et conditions réelles.",
+        "Aucune consigne sanitaire n’est validée par cet outil.",
+        "Vérifier légionelles, équilibrage et notices des équipements."
       ],
-      "formula": "Utiliser CALC-32 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Bouclage ECS », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Aucune consigne sanitaire n’est validée par cet outil.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Aucune consigne sanitaire n’est validée par cet outil.",
+        "Vérifier légionelles, équilibrage et notices des équipements."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-31 : Longueur de bouclage = 80 m ; Perte thermique linéique fournie = 8 W/m ; Écart de température admissible = 5 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Saisissez ces valeurs dans CALC-31, puis vérifiez le résultat avec : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S4",
       "title": "Évacuations EU et EV",
-      "summary": "Cette séquence replace « Évacuations EU et EV » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier eaux pluviales par méthode rationnelle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-33 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+        "Domaine de validité : Méthode rationnelle simplifiée. Intensité, durée, période de retour et coefficient doivent être justifiés pour le projet.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-33 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Évacuations EU et EV », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-33 : Surface contributrice = 500 m² ; Coefficient de ruissellement fourni = 0,8 sans unité ; Intensité pluviométrique fournie = 100 mm/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Saisissez ces valeurs dans CALC-33, puis vérifiez le résultat avec : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S5",
       "title": "Eaux pluviales",
-      "summary": "Cette séquence replace « Eaux pluviales » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier eaux pluviales par méthode rationnelle dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-33 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+        "Domaine de validité : Méthode rationnelle simplifiée. Intensité, durée, période de retour et coefficient doivent être justifiés pour le projet.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-30 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Eaux pluviales », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-33 : Surface contributrice = 500 m² ; Coefficient de ruissellement fourni = 0,8 sans unité ; Intensité pluviométrique fournie = 100 mm/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge Saisissez ces valeurs dans CALC-33, puis vérifiez le résultat avec : Q(L/s) = C×i(mm/h)×A(m²)/3600, puis application de la marge"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S6",
       "title": "Relevage et protection sanitaire",
-      "summary": "Cette séquence replace « Relevage et protection sanitaire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier bouclage ecs dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-31 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+        "Domaine de validité : Bilan thermique permanent. Les pertes linéiques doivent intégrer tube, isolation et conditions réelles.",
+        "Aucune consigne sanitaire n’est validée par cet outil.",
+        "Vérifier légionelles, équilibrage et notices des équipements."
       ],
-      "formula": "Utiliser CALC-31 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Relevage et protection sanitaire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Aucune consigne sanitaire n’est validée par cet outil.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Aucune consigne sanitaire n’est validée par cet outil.",
+        "Vérifier légionelles, équilibrage et notices des équipements."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-31 : Longueur de bouclage = 80 m ; Perte thermique linéique fournie = 8 W/m ; Écart de température admissible = 5 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600 Saisissez ces valeurs dans CALC-31, puis vérifiez le résultat avec : Pertes = L×q_linéaire ; qm = Pertes/(cp×ΔT) ; Qv = qm/ρ×3600"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M09-S7",
       "title": "Traitement de l’eau et légionelles",
-      "summary": "Cette séquence replace « Traitement de l’eau et légionelles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier évacuation gravitaire avec rayon hydraulique fourni dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-32 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600",
+        "Domaine de validité : Modèle de Manning avec rayon hydraulique fourni. L’approximation de section ne constitue pas un calcul de profil de remplissage.",
+        "Aucune validation DTU automatique.",
+        "Vérifier pente, remplissage, vitesse, capacité et prescriptions du projet avec une méthode complète."
       ],
-      "formula": "Utiliser CALC-32 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Traitement de l’eau et légionelles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Aucune validation DTU automatique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Aucune validation DTU automatique.",
+        "Vérifier pente, remplissage, vitesse, capacité et prescriptions du projet avec une méthode complète."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-32 : Diamètre intérieur = 0,1 m ; Pente = 0,02 m/m ; Coefficient de Manning fourni = 0,013 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600 Saisissez ces valeurs dans CALC-32, puis vérifiez le résultat avec : A = πD²/4×remplissage ; v = (1/n)×R^(2/3)×√pente ; Q = v×A×3600"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     }
@@ -175,17 +207,17 @@
   "examples": [
     {
       "id": "M09-EX1",
-      "title": "Exemple synthétique : Eau froide sanitaire",
-      "statement": "Un dossier pédagogique demande de vérifier eau froide sanitaire avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Eau froide sanitaire",
+      "statement": "Exemple avec CALC-30 : Nombre d’occupants = 12 personnes ; Volume de puisage unitaire fourni = 60 L/(personne.jour) ; Facteur de simultanéité fourni = 2 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne valide pas le risque sanitaire ni la réglementation applicable."
     },
     {
       "id": "M09-EX2",
-      "title": "Exemple synthétique : Besoins et production ECS",
-      "statement": "Un dossier pédagogique demande de vérifier besoins et production ecs avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Besoins et production ECS",
+      "statement": "Exemple avec CALC-30 : Nombre d’occupants = 12 personnes ; Volume de puisage unitaire fourni = 60 L/(personne.jour) ; Facteur de simultanéité fourni = 2 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24 Saisissez ces valeurs dans CALC-30, puis vérifiez le résultat avec : V = N×profil ; Pmoy = V×4,186×ΔT/86400 ; Ppointe = Pmoy×facteur ; Vstock = V×heures/24",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne valide pas le risque sanitaire ni la réglementation applicable."
     }
   ],
   "exercise_ids": [
@@ -202,6 +234,6 @@
     "M09-Q11",
     "M09-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

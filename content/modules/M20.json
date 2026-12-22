@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Pilotage",
   "duration_minutes": 35,
+  "introduction": "Suivre la charge, l’avancement, les coûts et la communication d’une affaire.",
   "objectives": [
-    "Analyser une situation EXE liée à planning et plan de charge.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Calculer les écarts de charge, d’avancement et de coût.",
+    "Interpréter les ratios avec le reste à faire et les risques.",
+    "Préparer réunions, comptes rendus et actions suivies."
   ],
   "official_ids": [
     "T18",
@@ -47,120 +48,132 @@
     {
       "id": "M20-S1",
       "title": "Planning et plan de charge",
-      "summary": "Cette séquence replace « Planning et plan de charge » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Planning et plan de charge », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M20-S2",
       "title": "Réunions et comptes rendus",
-      "summary": "Cette séquence replace « Réunions et comptes rendus » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Réunions et comptes rendus », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M20-S3",
       "title": "Relation client et hiérarchie",
-      "summary": "Cette séquence replace « Relation client et hiérarchie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Relation client et hiérarchie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M20-S4",
       "title": "Coordination des interfaces",
-      "summary": "Cette séquence replace « Coordination des interfaces » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Coordination des interfaces », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M20-S5",
       "title": "Gestion des actions et des risques",
-      "summary": "Cette séquence replace « Gestion des actions et des risques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Gestion des actions et des risques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M20-S6",
       "title": "Animation d’équipe",
-      "summary": "Cette séquence replace « Animation d’équipe » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Animation d’équipe », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -168,17 +181,17 @@
   "examples": [
     {
       "id": "M20-EX1",
-      "title": "Exemple synthétique : Planning et plan de charge",
-      "statement": "Un dossier pédagogique demande de vérifier planning et plan de charge avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Planning et plan de charge",
+      "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques."
     },
     {
       "id": "M20-EX2",
-      "title": "Exemple synthétique : Réunions et comptes rendus",
-      "statement": "Un dossier pédagogique demande de vérifier réunions et comptes rendus avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Réunions et comptes rendus",
+      "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques."
     }
   ],
   "exercise_ids": [
@@ -188,6 +201,6 @@
     "M20-Q04",
     "M20-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

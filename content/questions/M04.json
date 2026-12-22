@@ -21,29 +21,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Production de chaleur » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Production de chaleur », que cherchez-vous à déterminer avec CALC-07 ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution.",
+      "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution.",
+      "Calculer et vérifier reynolds et régime d’écoulement dans une situation d’études d’exécution.",
+      "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-07.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Production de chaleur », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution. Méthode : qm = P/(cp×ΔT) ; Qv = qm/ρ",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q02",
@@ -67,29 +66,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Radiateurs et ventilo-convecteurs » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-13 pour « Radiateurs et ventilo-convecteurs », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+      "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+      "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+      "Formule Kv pour eau, avec unités précisées. Sélection et réglage sur données fabricant."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Radiateurs et ventilo-convecteurs », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q03",
@@ -113,29 +111,26 @@
     ],
     "domain": "Chauffage",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Plancher chauffant » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-17 (Puissance du catalogue = 1200 W ; ΔT de référence du catalogue = 50 K ; ΔT réel du projet = 30 K ; autres valeurs par défaut), quelle est la valeur de « Puissance corrigée » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "360 W",
+      "1440 W",
+      "720 W",
+      "721 W"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-17.",
+      "Le résultat n’est pas validé sans notice fabricant identifiée."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Plancher chauffant », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 720 W. Relation utilisée : P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le résultat n’est pas validé sans notice fabricant identifiée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q04",
@@ -159,29 +154,27 @@
     ],
     "domain": "Chauffage",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Sous-stations et découplage » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Sous-stations et découplage », que cherchez-vous à déterminer avec CALC-35 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier diagramme pression-enthalpie interactif dans une situation d’études d’exécution.",
+      "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution.",
+      "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution.",
+      "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-35.",
+      "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Sous-stations et découplage », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Méthode : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
     ],
     "source_ids": [
-      "internal-method",
+      "user-data",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q05",
@@ -205,29 +198,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Pompe à chaleur et appoint » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-13 pour « Pompe à chaleur et appoint », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+      "Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+      "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+      "Formule Kv pour eau, avec unités précisées. Sélection et réglage sur données fabricant."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Pompe à chaleur et appoint », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q06",
@@ -251,29 +243,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « Courbes fabricant et régulation » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-13 pour « Courbes fabricant et régulation » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+      "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)"
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Courbes fabricant et régulation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur). Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q07",
@@ -297,29 +288,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Production de chaleur » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Production de chaleur », que cherchez-vous à déterminer avec CALC-13 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Production de chaleur », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Méthode : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q08",
@@ -343,29 +333,26 @@
     ],
     "domain": "Chauffage",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Radiateurs et ventilo-convecteurs » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-17 pour « Radiateurs et ventilo-convecteurs », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+      "Propriétés du mélange obligatoirement fournies pour la concentration et la température considérées.",
+      "Sections pleines et débit permanent. Aucune équivalence de perte de charge n’est déduite sans méthode sourcée.",
+      "Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+      "Aucune loi universelle implémentée. Les quatre données doivent venir de la documentation de l’émetteur."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-17.",
+      "Le résultat n’est pas validé sans notice fabricant identifiée."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Radiateurs et ventilo-convecteurs », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Aucune loi universelle implémentée. Les quatre données doivent venir de la documentation de l’émetteur. Limites : Le résultat n’est pas validé sans notice fabricant identifiée.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le résultat n’est pas validé sans notice fabricant identifiée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q09",
@@ -389,29 +376,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Plancher chauffant » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-34 (Enthalpie entrée évaporateur h1 = 250 kJ/kg ; Enthalpie sortie évaporateur h2 = 400 kJ/kg ; Enthalpie sortie compresseur h3 = 430 kJ/kg ; autres valeurs par défaut), quelle est la valeur de « Puissance frigorifique » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "7,5 kW",
+      "3,75 kW",
+      "15 kW",
+      "8,5 kW"
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-34.",
+      "Aucune table de fluide frigorigène n’est simulée."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Plancher chauffant », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 7,5 kW. Relation utilisée : Qf = qm(h2-h1) ; W = qm(h3-h2) ; Qc = qm(h3-h4) ; COP = Qf/W",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Aucune table de fluide frigorigène n’est simulée.",
+      "Le COP électrique et le COP enthalpique peuvent différer, l’écart doit être analysé."
     ],
     "source_ids": [
-      "internal-method",
+      "user-data",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q10",
@@ -435,29 +421,27 @@
     ],
     "domain": "Chauffage",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Sous-stations et découplage » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Sous-stations et découplage », que cherchez-vous à déterminer avec CALC-35 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier diagramme pression-enthalpie interactif dans une situation d’études d’exécution.",
+      "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution.",
+      "Calculer et vérifier équivalent co2 et tewi en données utilisateur dans une situation d’études d’exécution.",
+      "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-35.",
+      "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Sous-stations et découplage », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Méthode : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
     ],
     "source_ids": [
-      "internal-method",
+      "user-data",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q11",
@@ -481,29 +465,28 @@
     ],
     "domain": "Chauffage",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Pompe à chaleur et appoint » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-13 pour « Pompe à chaleur et appoint », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+      "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées.",
+      "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+      "Formule Kv pour eau, avec unités précisées. Sélection et réglage sur données fabricant."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Pompe à chaleur et appoint », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M04-Q12",
@@ -527,28 +510,27 @@
     ],
     "domain": "Chauffage",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Courbes fabricant et régulation » du module M04, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-13 pour « Courbes fabricant et régulation » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+      "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)",
+      "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Courbes fabricant et régulation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur). Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

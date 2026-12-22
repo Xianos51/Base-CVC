@@ -8,7 +8,7 @@ Le projet utilise une présentation Semantic Versioning :
 - mineur : contenus ou fonctionnalités compatibles ;
 - correctif : correction sans changement d’interface attendue.
 
-La version 1.0.0 correspond au premier noyau complet validé le 21 décembre 2026. La version 1.0.1 corrige le diagnostic avec des prérequis dédiés et une option « pas encore étudié ». Elles ne certifient pas les référentiels réglementaires.
+La version 1.0.0 correspond au premier noyau complet validé le 21 décembre 2026. La version 1.0.1 corrige le diagnostic avec des prérequis dédiés et une option « pas encore étudié ». La version 1.1.0 ajoute les résultats détaillés, les parcours guidés, les calculateurs intégrés et les leçons alimentées par les méthodes des calculateurs. Elles ne certifient pas les référentiels réglementaires.
 
 Trois versions sont suivies :
 
@@ -28,7 +28,7 @@ npm run validate:content
 npm run validate:calculators
 ```
 
-`generated_at` est l’horodatage réel de génération. `reviewed_at` est la date de revue humaine et ne change pas automatiquement. `next_review_at` est fixé au 21 juin 2027 pour cette version.
+`generated_at` est l’horodatage réel de génération. `reviewed_at` est la date de revue humaine et ne change pas automatiquement. `next_review_at` est fixé au 22 juin 2027 pour cette version.
 
 ## Sauvegardes
 
@@ -50,10 +50,17 @@ Le pied de page affiche version package, date de revue, date de build et commit 
 1. Revue réglementaire et manuelle des contenus modifiés.
 2. Mettre à jour package, métadonnées, journal et cache.
 3. Régénérer et vérifier qu’aucun changement involontaire n’apparaît.
-4. Exécuter typage, lint, validateurs, couverture, audit, build et les 27 tests E2E.
+4. Exécuter typage, lint, validateurs, couverture, audit, build et les 30 tests E2E.
 5. Vérifier les licences, l’absence de secrets et le diff.
 6. Régénérer les icônes avec `npm run generate:icons` si le SVG change, puis tester la mise à jour PWA depuis la version précédente.
 7. Fusionner sur `main`, vérifier le workflow Pages et faire une revue sur le site déployé.
+
+## Journal 1.1.0
+
+- Diagnostic avec niveau global, niveaux par domaine, corrections et parcours personnalisé conservés localement.
+- Modules en trois étapes avec leçons repliables, exemples résolus, calculateurs et diagrammes intégrés.
+- M00 entièrement rédigé ; autres modules structurés à partir des méthodes et vecteurs des calculateurs, avec revue humaine continue requise.
+- 333 questions sans anciens distracteurs génériques, quiz avec niveau et reprise des erreurs ; 243 tests unitaires et 30 tests E2E.
 
 ## Journal 1.0.1
 

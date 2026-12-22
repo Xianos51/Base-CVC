@@ -29,29 +29,27 @@
     ],
     "domain": "Économie",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « DPGF et bordereaux » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « DPGF et bordereaux », que cherchez-vous à déterminer avec CALC-45 ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution.",
+      "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution.",
+      "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution.",
+      "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « DPGF et bordereaux », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q02",
@@ -83,29 +81,27 @@
     ],
     "domain": "Économie",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Unités et ratios de quantité » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-45 pour « Unités et ratios de quantité », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+      "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Unités et ratios de quantité », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter. Limites : Ne constitue pas une estimation de marché sans base de prix validée.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q03",
@@ -137,29 +133,27 @@
     ],
     "domain": "Économie",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Main-d’œuvre et matériel » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-45 (Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h ; autres valeurs par défaut), quelle est la valeur de « Total de base » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "905 €",
+      "3620 €",
+      "1810 €",
+      "1811 €"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Main-d’œuvre et matériel », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1810 €. Relation utilisée : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q04",
@@ -191,29 +185,26 @@
     ],
     "domain": "Économie",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Comparaison des offres » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Comparaison des offres », que cherchez-vous à déterminer avec CALC-48 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution.",
+      "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution.",
+      "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution.",
+      "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Comparaison des offres », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q05",
@@ -245,29 +236,27 @@
     ],
     "domain": "Économie",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Délais, commandes et avenants » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-45 pour « Délais, commandes et avenants », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+      "Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Délais, commandes et avenants », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter. Limites : Ne constitue pas une estimation de marché sans base de prix validée.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q06",
@@ -299,29 +288,26 @@
     ],
     "domain": "Économie",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « Coût réel et prévisionnel » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-48 (Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 % ; autres valeurs par défaut), quelle est la valeur de « Écart de coût » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "750 €",
+      "1500 €",
+      "3000 €",
+      "1501 €"
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Coût réel et prévisionnel », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1500 €. Relation utilisée : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q07",
@@ -353,29 +339,27 @@
     ],
     "domain": "Économie",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « DPGF et bordereaux » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « DPGF et bordereaux », que cherchez-vous à déterminer avec CALC-45 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution.",
+      "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution.",
+      "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution.",
+      "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « DPGF et bordereaux », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Méthode : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q08",
@@ -416,20 +400,18 @@
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "L’augmentation vaut 8 000 × 0,05 = 400 €, donc le nouveau budget est 8 400 €.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q09",
@@ -461,29 +443,27 @@
     ],
     "domain": "Économie",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Main-d’œuvre et matériel » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-45 (Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h ; autres valeurs par défaut), quelle est la valeur de « Total quantité × prix unitaire » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "1250 €",
+      "625 €",
+      "2500 €",
+      "1251 €"
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Main-d’œuvre et matériel », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1250 €. Relation utilisée : Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q10",
@@ -515,29 +495,26 @@
     ],
     "domain": "Économie",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Comparaison des offres » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Comparaison des offres », que cherchez-vous à déterminer avec CALC-48 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier conversions et cohérence d’unités dans une situation d’études d’exécution.",
+      "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution.",
+      "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution.",
+      "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Comparaison des offres », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Méthode : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q11",
@@ -569,29 +546,27 @@
     ],
     "domain": "Économie",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Délais, commandes et avenants » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-45 pour « Délais, commandes et avenants », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+      "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+      "Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-45.",
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Délais, commandes et avenants », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter. Limites : Ne constitue pas une estimation de marché sans base de prix validée.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une estimation de marché sans base de prix validée."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M16-Q12",
@@ -623,28 +598,25 @@
     ],
     "domain": "Économie",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Coût réel et prévisionnel » du module M16, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-48 (Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 % ; autres valeurs par défaut), quelle est la valeur de « Écart de coût » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "750 €",
+      "3000 €",
+      "1501 €",
+      "1500 €"
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-48.",
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Coût réel et prévisionnel », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 1500 €. Relation utilisée : Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Interpréter les ratios avec les jalons, le reste à faire et les risques."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

@@ -207,6 +207,19 @@ progress { width: 100%; height: 0.75rem; accent-color: var(--primary); }
 .flashcard-back { padding: 0.85rem; background: var(--card-alt); border-radius: 8px; font-weight: 650; }
 details { padding: 0.65rem 0; border-bottom: 1px solid var(--border); }
 summary { cursor: pointer; font-weight: 650; }
+.learning-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding-left: 1.25rem; }
+.learning-steps li { padding: 0.75rem; border-radius: 8px; background: var(--card-alt); }
+.learning-steps span { display: block; margin-top: 0.35rem; color: var(--muted); }
+.module-tabs .button-row { margin-top: 0; }
+.lesson-section > summary { padding: 0.35rem 0; font-size: 1.05rem; }
+.lesson-content { padding-top: 0.75rem; }
+.worked-example { padding: 1rem; margin: 1rem 0; border: 1px solid var(--border); border-radius: 8px; background: var(--card-alt); }
+.worked-example h3 { margin-top: 0; }
+.embedded-calculator { display: grid; gap: 1rem; min-width: 0; }
+.diagnostic-level { padding: 1rem; margin-bottom: 1rem; border-left: 4px solid var(--primary); border-radius: 8px; background: var(--card-alt); }
+.diagnostic-level h3 { margin-top: 0; }
+.correction-item > h4 { line-height: 1.5; }
+.quiz-review { display: grid; gap: 0.75rem; margin-top: 1rem; }
 
 .footer { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem 1.5rem; align-items: center; padding: 1.25rem clamp(1rem, 3vw, 2.5rem); border-top: 1px solid var(--border); background: var(--card); color: var(--muted); font-size: 0.78rem; }
 .footer > div > strong, .footer > div > span { display: block; }
@@ -236,10 +249,12 @@ summary { cursor: pointer; font-weight: 650; }
   .header { padding: 0.75rem 1rem; }
   .header-main { flex-direction: column; }
   .header-actions { justify-content: flex-start; }
+  .main-nav { flex-wrap: wrap; gap: 0.35rem; overflow-x: visible; }
+  .main-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 0.55rem; font-size: 0.82rem; }
   .brand-mark { width: 42px; height: 42px; }
   .page-header { flex-direction: column; }
   .page-actions { width: 100%; }
-  .card-grid, .form-grid, .detail-sidebar { grid-template-columns: 1fr; }
+  .card-grid, .form-grid, .detail-sidebar, .learning-steps { grid-template-columns: 1fr; }
   .library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats-grid { gap: 0.65rem; }
   .stat-value { font-size: 1.45rem; }

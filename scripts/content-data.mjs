@@ -1,4 +1,4 @@
-export const reviewedAt = '2026-12-21'
+export const reviewedAt = '2026-12-22'
 
 export const modules = [
   { id: 'M00', title: 'Diagnostic et rappels ciblés', status: 'essentiel', domain: 'Socle', topics: ['Unités et conversions', 'Algèbre et résolution d’équations', 'Géométrie et trigonométrie', 'Dérivées et intégrales utiles', 'Statistiques et incertitudes', 'Physique et thermodynamique'], official: ['S3', 'S4'], calculators: ['CALC-01', 'CALC-46'], cases: ['CASE-01'], prerequisites: [] },

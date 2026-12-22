@@ -95,16 +95,34 @@ for (const module of modules) {
   const expected = module.status === 'approfondi' ? 12 : module.status === 'essentiel' ? 5 : 3
   const count = questions.filter(question => question.module_id === module.id).length
   check(count >= expected, `${module.id} : ${count} questions, minimum ${expected}`)
-  check(module.sections.length > 0 && module.objectives.length > 0, `${module.id} : leçon incomplète`)
+  check(module.sections.length > 0 && module.objectives.length >= 3, `${module.id} : leçon incomplète`)
+  check(Boolean(module.introduction), `${module.id} : introduction pédagogique absente`)
+  for (const section of module.sections) {
+    check(Boolean(section.summary && section.formula && section.decision), `${section.id} : explication ou méthode absente`)
+    check(Array.isArray(section.key_points) && section.key_points.length >= 2, `${section.id} : points clés insuffisants`)
+    check(Boolean(section.example?.statement && section.example?.solution), `${section.id} : exemple résolu absent`)
+    check(!section.summary.startsWith('Cette séquence replace'), `${section.id} : texte générique de séquence détecté`)
+  }
   for (const id of module.official_ids) check(entryIds.has(id), `${module.id} : identifiant officiel inconnu ${id}`)
   for (const id of module.calculator_ids) check(calculatorIds.has(id), `${module.id} : calculateur inconnu ${id}`)
   for (const id of module.case_ids) check(caseIds.has(id), `${module.id} : cas inconnu ${id}`)
+}
+const legacyDistractors = ['Appliquer une valeur par défaut sans vérifier le dossier ni les unités.', 'Choisir un équipement avant d’avoir défini le besoin et les contraintes.', 'Conclure à la conformité à partir du seul ordre de grandeur obtenu.', 'Une conclusion sans hypothèses ni source.', 'Une valeur normative inventée pour accélérer le dossier.', 'Un choix équipement sans vérification.']
+for (const question of questions) {
+  check(Boolean(question.prompt && question.explanation), `${question.id} : énoncé ou explication absent`)
+  check(Array.isArray(question.options) && question.options.length === 4 && new Set(question.options).size === 4, `${question.id} : quatre propositions distinctes requises`)
+  check(Number.isInteger(question.correct_index) && question.correct_index >= 0 && question.correct_index < 4, `${question.id} : index de bonne réponse invalide`)
+  check(!question.options.some(option => legacyDistractors.includes(option)), `${question.id} : ancien distracteur générique détecté`)
 }
 for (const item of cases) {
   const count = questions.filter(question => question.case_id === item.id).length
   check(count >= 20, `${item.id} : ${count} questions, minimum 20`)
   check(item.cctp.length >= 5 && item.rooms.length >= 4 && item.equipment.length >= 3, `${item.id} : dossier incomplet`)
   check(item.correction.length >= 20 && item.self_assessment.length >= 6, `${item.id} : correction ou autoévaluation incomplète`)
+  for (const correction of item.correction) {
+    const question = questions.find(itemQuestion => itemQuestion.id === correction.question_id)
+    check(Boolean(question && correction.expected === question.options[question.correct_index]), `${item.id} : correction incohérente pour ${correction.question_id}`)
+  }
   check(item.data_status === 'educational_default', `${item.id} : origine pédagogique non explicitement déclarée`)
   check(Boolean(item.exports.calculation_note && item.exports.reservations && item.exports.dpgf && item.exports.test_report), `${item.id} : exports incomplets`)
 }

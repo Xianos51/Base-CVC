@@ -29,20 +29,18 @@
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "Le dénominateur kg indique la masse de référence. Dans un calcul d’air humide, il faut ensuite préciser s’il s’agit d’air sec ou d’air humide.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q02",
@@ -74,20 +72,18 @@
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "La masse totale est 2 + 3 = 5 kg. L’énergie massique du mélange est son énergie totale divisée par cette masse de référence.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q03",
@@ -110,29 +106,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Mélange de deux flux » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-25 pour « Mélange de deux flux » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+      "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+      "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-25.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Mélange de deux flux », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.. Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q04",
@@ -155,29 +151,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Chauffage et refroidissement sensible » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Chauffage et refroidissement sensible », que cherchez-vous à déterminer avec CALC-25 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution.",
+      "Calculer et vérifier batterie chaude et débit d’eau dans une situation d’études d’exécution.",
+      "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution.",
+      "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-25.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Chauffage et refroidissement sensible », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Méthode : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q05",
@@ -200,29 +196,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Refroidissement avec condensation » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-26 pour « Refroidissement avec condensation », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+      "Bilan permanent sans pertes. Les rapports d’humidité sont supposés constants dans cette version.",
+      "Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée.",
+      "Domaine PsychroLib. Le graphique est une aide à l’analyse, pas une validation de processus."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-26.",
+      "Détecte la sursaturation et les états incohérents."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Refroidissement avec condensation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant. Limites : Détecte la sursaturation et les états incohérents. Ne remplace pas le profil réel de la batterie.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Détecte la sursaturation et les états incohérents.",
+      "Ne remplace pas le profil réel de la batterie."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q06",
@@ -245,29 +241,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « Batterie froide et facteur de contournement » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-26 pour « Batterie froide et facteur de contournement » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+      "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+      "Courbes calculées avec PsychroLib. Le composant SVG permet zoom, déplacement, points et trajectoires, avec exports SVG, PNG et CSV."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-26.",
+      "Détecte la sursaturation et les états incohérents."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Batterie froide et facteur de contournement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.. Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Détecte la sursaturation et les états incohérents.",
+      "Ne remplace pas le profil réel de la batterie."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q07",
@@ -290,29 +286,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Humidification et bilan de masse » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Humidification et bilan de masse », que cherchez-vous à déterminer avec CALC-25 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution.",
+      "Calculer et vérifier batterie chaude et débit d’eau dans une situation d’études d’exécution.",
+      "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution.",
+      "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-25.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Humidification et bilan de masse », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Méthode : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q08",
@@ -335,29 +331,28 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Récupération d’énergie » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-28 pour « Récupération d’énergie », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+      "Domaine PsychroLib. Le graphique est une aide à l’analyse, pas une validation de processus.",
+      "La chaleur massique de l’eau est approximée à 4,186 kJ/(kg.K). Profil et simultanéité doivent être sourcés.",
+      "Bilan thermique permanent. Les pertes linéiques doivent intégrer tube, isolation et conditions réelles.",
+      "Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-28.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Récupération d’énergie », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "user-data"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q09",
@@ -380,29 +375,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Filtration, givre et régulation » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-26 pour « Filtration, givre et régulation » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+      "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+      "Courbes calculées avec PsychroLib. Le composant SVG permet zoom, déplacement, points et trajectoires, avec exports SVG, PNG et CSV."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-26.",
+      "Détecte la sursaturation et les états incohérents."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Filtration, givre et régulation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.. Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Détecte la sursaturation et les états incohérents.",
+      "Ne remplace pas le profil réel de la batterie."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q10",
@@ -425,29 +420,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Propriétés de l’air humide » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Propriétés de l’air humide », que cherchez-vous à déterminer avec CALC-24 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution.",
+      "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution.",
+      "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution.",
+      "Calculer et vérifier batterie chaude et débit d’eau dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-24.",
+      "Vérifier la pression et le domaine avant usage."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Propriétés de l’air humide », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Méthode : PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier la pression et le domaine avant usage.",
+      "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q11",
@@ -470,29 +465,29 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Point de rosée et température humide » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-24 pour « Point de rosée et température humide », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Mélange adiabatique sans apport ni retrait d’eau. Chauffage ultérieur à rapport d’humidité constant.",
+      "Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+      "Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé.",
+      "Bilan permanent sans pertes. Les rapports d’humidité sont supposés constants dans cette version."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-24.",
+      "Vérifier la pression et le domaine avant usage."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Point de rosée et température humide », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé. Limites : Vérifier la pression et le domaine avant usage. Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier la pression et le domaine avant usage.",
+      "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M06-Q12",
@@ -515,28 +510,28 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Mélange de deux flux » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-25 pour « Mélange de deux flux » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "Pair = qm_air×(h_sortant-h_entrant) ; qm_eau = Pair/(cp×(Teau_entrant-Teau_sortant))",
+      "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+      "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-25.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Mélange de deux flux », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.. Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psychrolib",
+      "psychrolib-tests",
+      "mit-psychrometrics"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

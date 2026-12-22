@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { modules, cases, reviewedAt } from './content-data.mjs'
 import { calculators } from './calculator-data.mjs'
+import { moduleGuides } from './learning-data.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const generatedAt = new Date().toISOString()
@@ -204,12 +205,6 @@ const manifest = entries.map(entry => {
   }
 })
 
-const phases = [
-  ['En analyse EXE', 'Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.'],
-  ['Dans une note de calcul', 'Expliciter la formule, les unités, le domaine de validité et les hypothèses.'],
-  ['En visa ou pendant les essais', 'Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.']
-]
-const distractors = ['Appliquer une valeur par défaut sans vérifier le dossier ni les unités.', 'Choisir un équipement avant d’avoir défini le besoin et les contraintes.', 'Conclure à la conformité à partir du seul ordre de grandeur obtenu.']
 const diagnosticOverrides = {
   'M00-Q01': {
     prompt: 'Un besoin de 2,5 kW doit être saisi en watts. Quelle conversion est exacte ?',
@@ -240,6 +235,24 @@ const diagnosticOverrides = {
     options: ['x = 2', 'x = 4', 'x = 6', 'x = 8'],
     correctIndex: 1,
     explanation: '4x = 24 − 8 = 16, donc x = 16 / 4 = 4.'
+  },
+  'M00-Q03': {
+    prompt: 'Un disque a un diamètre de 0,10 m. Quelle est son aire ?',
+    options: ['0,005 m²', '0,007854 m²', '0,031416 m²', '0,100 m²'],
+    correctIndex: 1,
+    explanation: 'A = πD²/4 = π × 0,10² / 4 ≈ 0,007854 m². La formule utilise le diamètre, pas le rayon.'
+  },
+  'M00-Q04': {
+    prompt: 'Une énergie vaut E(t) = 5t² kWh. Que vaut sa dérivée dE/dt à t = 2 h ?',
+    options: ['5 kWh/h', '10 kWh/h', '20 kWh/h', '40 kWh/h'],
+    correctIndex: 2,
+    explanation: 'La dérivée de 5t² est 10t. À t = 2 h, dE/dt = 10 × 2 = 20 kWh/h.'
+  },
+  'M00-Q05': {
+    prompt: 'Trois relevés valent 12, 15 et 18. Quelles sont leur moyenne et l’incertitude composée u = √(1,5² + 1² + 0,5²) ?',
+    options: ['Moyenne 15 ; u ≈ 1,87', 'Moyenne 45 ; u ≈ 3', 'Moyenne 15 ; u ≈ 3', 'Moyenne 12 ; u ≈ 1,87'],
+    correctIndex: 0,
+    explanation: 'La moyenne vaut 45 / 3 = 15. L’incertitude composée vaut √(2,25 + 1 + 0,25) = √3,5 ≈ 1,87.'
   },
   'M02-Q02': {
     prompt: 'Une résistance thermique passe de 2 à 3 m²·K/W. Par quel facteur est-elle multipliée ?',
@@ -284,16 +297,65 @@ const diagnosticOverrides = {
     explanation: 'Il faut convertir dans une unité commune, conserver une précision adaptée et vérifier que les deux valeurs décrivent le même domaine et la même grandeur.'
   }
 }
+const normalizeText = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ')
+const calculatorForTopic = (module, topic, index) => {
+  const available = module.calculators.map(id => calculators.find(item => item.id === id)).filter(Boolean)
+  const words = normalizeText(topic).split(' ').filter(word => word.length > 3 && !['avec', 'dans', 'pour', 'utile', 'utiles', 'calcul', 'technique'].includes(word))
+  const ranked = available.map((calculator, position) => {
+    const haystack = normalizeText(`${calculator.title} ${calculator.objective} ${calculator.method} ${calculator.formula} ${calculator.validity}`)
+    const score = words.filter(word => haystack.includes(word)).length
+    return { calculator, score, position }
+  }).sort((a, b) => b.score - a.score || a.position - b.position)
+  return ranked[0]?.score > 0 ? ranked[0].calculator : available[index % available.length] ?? calculators[0]
+}
+const formatLocalNumber = value => `${Number(value.toFixed(6))}`.replace('.', ',')
+const formatInputs = calculator => calculator.fields.slice(0, 3).map(field => `${field.label} = ${formatLocalNumber(field.default)} ${field.unit}`).join(' ; ')
+const optionSet = (correct, distractors, rotation) => {
+  const options = [...new Set(distractors.filter(value => value && value !== correct))].slice(0, 3)
+  if (options.length !== 3) throw new Error(`Alternatives insuffisantes pour : ${correct}`)
+  options.splice(rotation, 0, correct)
+  return options
+}
 const makeQuestion = (module, topic, index) => {
   const id = `${module.id}-Q${String(index + 1).padStart(2, '0')}`
   const custom = diagnosticOverrides[id]
-  const phase = phases[index % phases.length]
-  const correct = phase[1]
+  const calculator = calculatorForTopic(module, topic, index)
+  const calculatorIndex = calculators.indexOf(calculator)
+  const others = Array.from({ length: 8 }, (_, offset) => calculators[(calculatorIndex + offset + 1) % calculators.length])
   const rotation = index % 4
-  const options = custom ? [...custom.options] : [...distractors]
+  let prompt = custom?.prompt ?? ''
+  let options = custom ? [...custom.options] : []
+  let correctIndex = custom?.correctIndex ?? rotation
+  let explanation = custom?.explanation ?? ''
   if (!custom) {
-    options.splice(rotation, 0, correct)
-    options.length = 4
+    const kind = index % 3
+    if (kind === 0) {
+      const correct = calculator.objective
+      prompt = `Dans le thème « ${topic} », que cherchez-vous à déterminer avec ${calculator.id} ?`
+      options = optionSet(correct, others.map(item => item.objective), rotation)
+      explanation = `${calculator.objective} Méthode : ${calculator.method}`
+    } else if (kind === 1) {
+      const correct = calculator.validity
+      prompt = `Avant d’utiliser ${calculator.id} pour « ${topic} », quel domaine de validité faut-il vérifier ?`
+      options = optionSet(correct, others.map(item => item.validity), rotation)
+      explanation = `${calculator.validity} Limites : ${calculator.limitations.join(' ')}`
+    } else {
+      const expected = Object.entries(calculator.tests.nominal.expected ?? {})
+      if (expected.length > 0) {
+        const [key, value] = expected[index % expected.length]
+        const output = calculator.outputs.find(item => item.key === key) ?? calculator.outputs[0]
+        const correct = `${formatLocalNumber(value)} ${output.unit}`.trim()
+        const alternatives = [...new Set([value * 0.5, value * 2, value + 1, value - 1, value + 2, value - 2, value + 10, value - 10].filter(item => Number.isFinite(item) && item !== value))].map(item => `${formatLocalNumber(item)} ${output.unit}`.trim())
+        prompt = `Avec les valeurs nominales de ${calculator.id} (${formatInputs(calculator)} ; autres valeurs par défaut), quelle est la valeur de « ${output.label} » ?`
+        options = optionSet(correct, alternatives, rotation)
+        explanation = `Le vecteur nominal donne ${correct}. Relation utilisée : ${calculator.formula}`
+      } else {
+        const correct = calculator.formula
+        prompt = `Quelle relation utilise ${calculator.id} pour « ${topic} » ?`
+        options = optionSet(correct, others.map(item => item.formula), rotation)
+        explanation = `${calculator.formula}. ${calculator.method}`
+      }
+    }
   }
   return {
     id,
@@ -303,23 +365,47 @@ const makeQuestion = (module, topic, index) => {
     case_ids: module.cases,
     domain: module.domain,
     difficulty: index < 3 ? 'découverte' : index < 8 ? 'application' : 'synthèse',
-    prompt: custom?.prompt ?? `${phase[0]}, pour le thème « ${topic} » du module ${module.id}, quelle démarche est la plus défendable ?`,
+    prompt,
     options,
-    correct_index: custom?.correctIndex ?? rotation,
-    hints: ['Revenir aux documents du projet et aux grandeurs physiques.', 'Chercher quelle vérification permet de passer du calcul à une décision traçable.'],
-    explanation: custom?.explanation ?? `${correct} Pour « ${topic} », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.`,
-    common_errors: ['Mélanger les unités ou les référentiels de pression.', 'Utiliser une donnée pédagogique comme une exigence normative.', 'Oublier de consigner les écarts et les validations.'],
-    source_ids: ['internal-method', 'fed-consolide'],
+    correct_index: correctIndex,
+    hints: custom ? ['Reprendre la définition et les unités.', 'Refaire le calcul étape par étape avant de choisir.'] : [`Relire l’objectif et la méthode de ${calculator.id}.`, calculator.limitations[0] ?? 'Vérifier les unités et les hypothèses.'],
+    explanation,
+    common_errors: custom ? ['Vérifier les unités et refaire le calcul avant de conclure.'] : calculator.limitations,
+    source_ids: custom ? ['internal-method', 'fed-consolide'] : calculator.source_ids,
     reviewed_at: reviewedAt
   }
 }
 const allQuestions = []
+const lessons = []
 for (const module of modules) {
   const count = module.status === 'approfondi' ? 12 : 5
   const questions = Array.from({ length: count }, (_, index) => makeQuestion(module, module.topics[index % module.topics.length], index))
   allQuestions.push(...questions)
   await writeJson(`content/questions/${module.id}.json`, questions)
-  const objectives = [`Analyser une situation EXE liée à ${module.topics[0].toLowerCase()}.`, 'Choisir et justifier une méthode de calcul ou de vérification.', 'Tracer les hypothèses, les écarts et les validations nécessaires.']
+  const guide = moduleGuides[module.id]
+  const sections = module.topics.map((topic, index) => {
+    const custom = guide?.sections?.[index]
+    const calculator = calculatorForTopic(module, topic, index)
+    const expected = Object.entries(calculator.tests.nominal.expected ?? {}).slice(0, 2).map(([key, value]) => {
+      const output = calculator.outputs.find(item => item.key === key) ?? calculator.outputs[0]
+      return `${output.label} = ${formatLocalNumber(value)} ${output.unit}`.trim()
+    }).join(' ; ')
+    const example = custom?.example ?? {
+      statement: `Exemple avec ${calculator.id} : ${formatInputs(calculator)}. Les autres valeurs sont celles par défaut de l’outil.`,
+      solution: expected ? `${calculator.method} Résultats du vecteur nominal : ${expected}.` : `${calculator.method} Saisissez ces valeurs dans ${calculator.id}, puis vérifiez le résultat avec : ${calculator.formula}`
+    }
+    return {
+      id: `${module.id}-S${index + 1}`,
+      title: topic,
+      summary: custom?.summary ?? `${calculator.objective} Dans cette séquence, vous apprenez à préparer les données, appliquer ${calculator.id} et interpréter le résultat.`,
+      key_points: custom?.keyPoints ?? [calculator.method, `Domaine de validité : ${calculator.validity}`, ...calculator.limitations.slice(0, 2)],
+      formula: custom?.formula ?? calculator.formula,
+      decision: custom?.decision ?? `Comparez le résultat aux exigences du dossier et vérifiez : ${calculator.limitations[0] ?? 'les unités et les hypothèses.'}`,
+      limits: custom?.limits ?? calculator.limitations,
+      example,
+      source_ids: custom ? ['fed-consolide', 'internal-method'] : calculator.source_ids
+    }
+  })
   const lesson = {
     id: module.id,
     module_id: module.id,
@@ -327,49 +413,54 @@ for (const module of modules) {
     status: module.status,
     domain: module.domain,
     duration_minutes: module.status === 'approfondi' ? 60 : 35,
-    objectives,
+    introduction: guide.introduction,
+    objectives: guide.objectives,
     official_ids: module.official,
     prerequisite_ids: module.prerequisites,
     calculator_ids: module.calculators,
     case_ids: module.cases,
-    sections: module.topics.map((topic, index) => ({
-      id: `${module.id}-S${index + 1}`,
-      title: topic,
-      summary: `Cette séquence replace « ${topic} » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.`,
-      key_points: ['Identifier les documents et les données d’entrée nécessaires.', 'Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.', 'Relier le résultat à une vérification sur plans, sur site ou lors des essais.'],
-      formula: module.calculators.length ? `Utiliser ${module.calculators[index % module.calculators.length]} avec les unités et le domaine de validité affichés.` : 'Aucune formule universelle : définir la grandeur, son unité et la méthode adaptée au dossier.',
-      decision: `Pour « ${topic} », consigner la méthode, le résultat, les écarts et la validation attendue.`,
-      limits: ['Les exemples sont synthétiques et ne remplacent pas les documents du projet.', 'Une validation par un professionnel compétent reste nécessaire.'],
-      source_ids: ['fed-consolide', 'internal-method']
+    sections,
+    examples: sections.slice(0, 2).map((section, index) => ({
+      id: `${module.id}-EX${index + 1}`,
+      title: `Exemple guidé : ${section.title}`,
+      statement: section.example.statement,
+      solution: section.example.solution,
+      expected_deliverable: section.decision
     })),
-    examples: module.topics.slice(0, 2).map((topic, index) => ({ id: `${module.id}-EX${index + 1}`, title: `Exemple synthétique : ${topic}`, statement: `Un dossier pédagogique demande de vérifier ${topic.toLowerCase()} avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.`, solution: 'Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.', expected_deliverable: 'Note de calcul avec hypothèses, résultat, limite et validation.' })),
     exercise_ids: questionIds(module.id),
     reviewed_at: reviewedAt,
-    version: '1.0.0'
+    version: packageInfo.version
   }
+  lessons.push(lesson)
   await writeJson(`content/modules/${module.id}.json`, lesson)
 }
 
 const deliverables = ['Analyser le CCTP et lister les pièces manquantes.', 'Établir la matrice des limites de prestation.', 'Déclarer les hypothèses et leurs origines.', 'Calculer les besoins thermiques pièce par pièce.', 'Vérifier les débits et les vitesses.', 'Calculer les pertes de charge du chemin critique.', 'Comparer deux solutions techniques.', 'Sélectionner les équipements sur données fabricant fictives.', 'Produire le schéma de principe.', 'Coordonner les réservations.', 'Vérifier les accès de maintenance.', 'Établir le quantitatif.', 'Chiffrer la DPGF pédagogique.', 'Comparer une variante chiffrée.', 'Rédiger la note de calcul.', 'Préparer la fiche de visa.', 'Définir les essais et les critères de mesure.', 'Analyser les incertitudes.', 'Rédiger le rapport d’essais.', 'Constituer le DOE et les réserves à lever.']
 for (const item of cases) {
-  const questions = deliverables.map((deliverable, index) => ({
-    id: `${item.id}-Q${String(index + 1).padStart(2, '0')}`,
-    module_id: 'M22',
-    case_id: item.id,
-    official_ids: ['T1', 'T4', 'T7', 'T15', 'T16', 'C3', 'C7', 'C8'],
-    calculator_ids: item.calculators,
-    case_ids: [item.id],
-    domain: item.domain,
-    difficulty: index < 6 ? 'découverte' : index < 14 ? 'application' : 'synthèse',
-    prompt: `${item.title}, étape ${index + 1} : ${deliverable} Quel livrable attendez-vous ?`,
-    options: [deliverable, 'Une conclusion sans hypothèses ni source.', 'Une valeur normative inventée pour accélérer le dossier.', 'Un choix équipement sans vérification.'],
-    correct_index: 0,
-    hints: ['Relire le contexte et les contraintes du dossier.', 'Identifier la preuve attendue à ce stade.'],
-    explanation: `${deliverable} La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.`,
-    common_errors: ['Oublier une interface.', 'Présenter une hypothèse comme une exigence.', 'Ne pas tracer les écarts.'],
-    source_ids: ['internal-method'],
-    reviewed_at: reviewedAt
-  }))
+  const questions = deliverables.map((deliverable, index) => {
+    const rotation = index % 4
+    const alternatives = [1, 2, 3].map(offset => deliverables[(index + offset) % deliverables.length])
+    const options = [...new Set(alternatives.filter(value => value !== deliverable))].slice(0, 3)
+    options.splice(rotation, 0, deliverable)
+    return {
+      id: `${item.id}-Q${String(index + 1).padStart(2, '0')}`,
+      module_id: 'M22',
+      case_id: item.id,
+      official_ids: ['T1', 'T4', 'T7', 'T15', 'T16', 'C3', 'C7', 'C8'],
+      calculator_ids: item.calculators,
+      case_ids: [item.id],
+      domain: item.domain,
+      difficulty: index < 6 ? 'découverte' : index < 14 ? 'application' : 'synthèse',
+      prompt: `${item.title}, étape ${index + 1} : ${deliverable} Quel livrable attendez-vous ?`,
+      options,
+      correct_index: rotation,
+      hints: ['Relire le contexte et les contraintes du dossier.', 'Identifier la preuve attendue à ce stade.'],
+      explanation: `${deliverable} La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.`,
+      common_errors: ['Confondre ce livrable avec une étape voisine.', 'Présenter une hypothèse comme une exigence.', 'Ne pas tracer les écarts et les validations.'],
+      source_ids: ['internal-method'],
+      reviewed_at: reviewedAt
+    }
+  })
   allQuestions.push(...questions)
   await writeJson(`content/questions/${item.id}.json`, questions)
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc"><title id="title">${item.title}</title><desc id="desc">Schéma pédagogique original, données fictives</desc><rect width="800" height="420" fill="#f8fafc"/><style>text{font-family:Arial,sans-serif;fill:#0f172a}.box{fill:#dbeafe;stroke:#1d4ed8;stroke-width:2}.line{stroke:#0f766e;stroke-width:5;fill:none}</style><text x="30" y="40" font-size="22" font-weight="bold">${item.title}</text><text x="30" y="65" font-size="14">Schéma de principe pédagogique, données fictives</text><rect class="box" x="50" y="120" width="180" height="90" rx="8"/><text x="75" y="158" font-size="16">Production</text><text x="75" y="182" font-size="13">équipement fictif</text><rect class="box" x="310" y="120" width="180" height="90" rx="8"/><text x="335" y="158" font-size="16">Distribution</text><text x="335" y="182" font-size="13">réseaux équilibrables</text><rect class="box" x="570" y="120" width="180" height="90" rx="8"/><text x="595" y="158" font-size="16">Locaux</text><text x="595" y="182" font-size="13">besoins à vérifier</text><path class="line" d="M230 165 H310 M490 165 H570"/><path class="line" d="M400 210 V300 H150 V210 M400 300 H650 V210"/><text x="30" y="380" font-size="14">À coordonner : réservations, accès, mesures, régulation et essais.</text></svg>`
@@ -386,7 +477,7 @@ for (const item of cases) {
     equipment: item.equipment.map(([name, characteristic, origin]) => ({ name, characteristic, origin })),
     question_ids: questions.map(question => question.id),
     deliverables,
-    correction: questions.map(question => ({ question_id: question.id, expected: question.options[0], explanation: question.explanation, acceptable_variants: ['Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées.'] })),
+    correction: questions.map(question => ({ question_id: question.id, expected: question.options[question.correct_index], explanation: question.explanation, acceptable_variants: ['Une méthode équivalente est acceptable si les hypothèses, les unités, les sources et les limites sont explicitées.'] })),
     self_assessment: ['Documents et interfaces analysés', 'Hypothèses et origines tracées', 'Calculs et unités vérifiés', 'Choix techniques justifiés', 'Essais et incertitudes documentés', 'DOE et réserves finalisés'],
     exports: {
       calculation_note: { title: `Note de calcul ${item.id}`, rooms: item.rooms, hypotheses: ['Valeurs pédagogiques synthétiques', 'Validation professionnelle requise'] },
@@ -395,22 +486,36 @@ for (const item of cases) {
       test_report: [{ id: 'ESSAI-01', parameter: 'Débit', target: 'selon note de calcul', measured: 'à renseigner', uncertainty: 'à renseigner' }]
     },
     reviewed_at: reviewedAt,
-    version: '1.0.0'
+    version: packageInfo.version
   }
   await writeJson(`content/cases/${item.id}.json`, caseContent)
 }
 
 const flashcards = []
-for (const module of modules) {
-  for (let index = 0; index < 6; index += 1) {
-    const topic = module.topics[index % module.topics.length]
-    flashcards.push({ id: `CARD-${module.id}-${index + 1}`, module_id: module.id, front: `Que faut-il vérifier pour « ${topic} » en EXE ?`, back: 'Les documents, les hypothèses, les unités, la méthode, le domaine de validité, les écarts et la validation attendue.', tags: [module.domain, topic], reviewed_at: reviewedAt })
+for (const lesson of lessons) {
+  for (const section of lesson.sections.slice(0, 6)) {
+    flashcards.push({
+      id: `CARD-${lesson.id}-${section.id.split('-S')[1]}`,
+      module_id: lesson.id,
+      front: `${section.title} : quelle méthode et quel contrôle retenir ?`,
+      back: `${section.summary} Méthode : ${section.formula} Exemple : ${section.example.solution}`,
+      tags: [lesson.domain, section.title],
+      reviewed_at: reviewedAt
+    })
   }
 }
+const psychrometry = lessons.find(lesson => lesson.id === 'M06')
 for (let index = 0; index < 12; index += 1) {
-  const topic = modules.find(module => module.id === 'M06').topics[index % 9]
-  const kind = ['Définition', 'Unité', 'Limite'][index % 3]
-  flashcards.push({ id: `CARD-M06-EXTRA-${index + 1}`, module_id: 'M06', front: `${kind} essentielle pour « ${topic} » ?`, back: kind === 'Unité' ? 'Utiliser les unités SI affichées dans PsychroLib et distinguer kg d’air sec, kg d’air humide et kg de vapeur.' : kind === 'Limite' ? 'Vérifier la pression, la saturation, le modèle de batterie et la différence entre les températures humides.' : 'Relier le phénomène à un bilan de masse ou d’énergie et à une décision de régulation.', tags: ['Psychrométrie', topic], reviewed_at: reviewedAt })
+  const section = psychrometry.sections[index % psychrometry.sections.length]
+  const kind = ['Définition', 'Méthode', 'Exemple'][index % 3]
+  flashcards.push({
+    id: `CARD-M06-EXTRA-${index + 1}`,
+    module_id: 'M06',
+    front: `${kind} · ${section.title} : quel point retenir ?`,
+    back: kind === 'Définition' ? section.summary : kind === 'Méthode' ? section.formula : section.example.solution,
+    tags: ['Psychrométrie', section.title],
+    reviewed_at: reviewedAt
+  })
 }
 
 const inventory = {
@@ -426,7 +531,7 @@ await writeJson('content/manifest.json', manifest)
 await writeJson('content/calculators.json', calculators)
 await writeJson('content/questions/index.json', allQuestions.map(question => ({ id: question.id, module_id: question.module_id, case_id: question.case_id ?? null, file: `${question.case_id ?? question.module_id}.json` })))
 await writeJson('content/flashcards.json', flashcards)
-await writeJson('content/meta.json', { content_version: packageInfo.version, app_version: packageInfo.version, generated_at: generatedAt, reviewed_at: reviewedAt, next_review_at: '2027-06-21', official_inventory_version: '1.0.0', calculator_registry_version: '1.0.0', coverage_report: 'docs/COVERAGE.md', calculation_validation: 'docs/CALCULATION_VALIDATION.md', no_telemetry: true, storage_version: 1 })
+await writeJson('content/meta.json', { content_version: packageInfo.version, app_version: packageInfo.version, generated_at: generatedAt, reviewed_at: reviewedAt, next_review_at: '2027-06-22', official_inventory_version: '1.0.0', calculator_registry_version: '1.0.0', coverage_report: 'docs/COVERAGE.md', calculation_validation: 'docs/CALCULATION_VALIDATION.md', no_telemetry: true, storage_version: 1 })
 await writeJson('content/regulatory-values.json', [
   { id: 'RV-RE2020-001', value: 'Extension de la RE2020 à plusieurs bâtiments tertiaires et industriels à compter du 1er mai 2026', origin: 'normative', source_id: 're2020', locator: 'Page RE2020, rubrique entrée en vigueur, mise à jour du 18 septembre 2026', effective_date: '2026-05-01', scope: 'Construction neuve, périmètres listés sur la page officielle', reviewed_at: reviewedAt },
   { id: 'RV-EET-001', value: 'Objectifs affichés de réduction de consommation d’énergie finale : -40 % en 2030, -50 % en 2040, -60 % en 2050 par rapport à 2010', origin: 'normative', source_id: 'eet', locator: 'Page Éco Énergie Tertiaire, rubrique Objectifs, mise à jour du 9 septembre 2025', effective_date: '2030-01-01', scope: 'Bâtiments tertiaires concernés par le dispositif', reviewed_at: reviewedAt },
