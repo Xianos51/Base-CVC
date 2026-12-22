@@ -35,20 +35,18 @@
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "L’écart passe de 20 − 0 = 20 K à 20 − (−5) = 25 K. Une différence de température en degrés Celsius a la même valeur numérique en kelvins.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q02",
@@ -86,20 +84,18 @@
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "Le facteur vaut 3 / 2 = 1,5. La résistance a augmenté de 50 %.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q03",
@@ -128,29 +124,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Déperditions par transmission » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-03 (Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K ; autres valeurs par défaut), quelle est la valeur de « Déperdition totale » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "400,6 W",
+      "1602,4 W",
+      "801,2 W",
+      "802,2 W"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-03.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Déperditions par transmission », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 801,2 W. Relation utilisée : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q04",
@@ -179,29 +174,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Apports internes et solaires » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Apports internes et solaires », que cherchez-vous à déterminer avec CALC-05 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution.",
+      "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution.",
+      "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution.",
+      "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-05.",
+      "Ne remplace pas une simulation dynamique thermique."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Apports internes et solaires », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Méthode : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q05",
@@ -230,29 +224,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Infiltration et ventilation » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-05 pour « Infiltration et ventilation », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+      "Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+      "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+      "Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-05.",
+      "Ne remplace pas une simulation dynamique thermique."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Infiltration et ventilation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire. Limites : Ne remplace pas une simulation dynamique thermique. Les apports solaires doivent être calculés avec une méthode adaptée au projet.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q06",
@@ -281,29 +274,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « DJU et besoins annuels » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-05 pour « DJU et besoins annuels » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+      "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+      "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))"
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-05.",
+      "Ne remplace pas une simulation dynamique thermique."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « DJU et besoins annuels », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge). Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q07",
@@ -332,29 +324,27 @@
     ],
     "domain": "Thermique",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Confort d’été » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Confort d’été », que cherchez-vous à déterminer avec CALC-02 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution.",
+      "Calculer et vérifier déperditions et gains par air dans une situation d’études d’exécution.",
+      "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution.",
+      "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-02.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Confort d’été », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution. Méthode : R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q08",
@@ -383,29 +373,27 @@
     ],
     "domain": "Thermique",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Résistances et coefficient U » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-02 pour « Résistances et coefficient U », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+      "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+      "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+      "Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+      "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-02.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Résistances et coefficient U », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q09",
@@ -434,29 +422,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Ponts thermiques » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-04 pour « Ponts thermiques » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Qs = Qv/3600×ρ×cp×ΔT ; Ql = Qv/3600×ρ×Δw×L",
+      "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+      "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "qm = P/(cp×ΔT) ; Qv = qm/ρ"
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-04.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Ponts thermiques », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Qs = Qv/3600×ρ×cp×ΔT ; Ql = Qv/3600×ρ×Δw×L. Qs = Qv/3600×ρ×cp×ΔT ; Ql = Qv/3600×ρ×Δw×L",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "mit-psychrometrics",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q10",
@@ -485,29 +472,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Déperditions par transmission » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Déperditions par transmission », que cherchez-vous à déterminer avec CALC-03 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier déperditions et gains par air dans une situation d’études d’exécution.",
+      "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution.",
+      "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution.",
+      "Calculer et vérifier dju et énergie utile dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-03.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Déperditions par transmission », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Méthode : Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q11",
@@ -536,29 +522,28 @@
     ],
     "domain": "Thermique",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Apports internes et solaires » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-05 pour « Apports internes et solaires », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Estimation simplifiée. Les DJU et les profils d’occupation sont des données utilisateur datées.",
+      "Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+      "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+      "Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-05.",
+      "Ne remplace pas une simulation dynamique thermique."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Apports internes et solaires », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire. Limites : Ne remplace pas une simulation dynamique thermique. Les apports solaires doivent être calculés avec une méthode adaptée au projet.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M02-Q12",
@@ -587,28 +572,27 @@
     ],
     "domain": "Thermique",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Infiltration et ventilation » du module M02, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-05 pour « Infiltration et ventilation » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "Chauffage = UA×DJU×24/1000 ; refroidissement = heures×puissance/1000",
+      "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+      "v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
+      "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)"
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-05.",
+      "Ne remplace pas une simulation dynamique thermique."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Infiltration et ventilation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge). Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne remplace pas une simulation dynamique thermique.",
+      "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

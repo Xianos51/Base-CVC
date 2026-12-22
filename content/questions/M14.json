@@ -15,29 +15,28 @@
     ],
     "domain": "Sécurité incendie",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Compartimentage et reports » du module M14, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Compartimentage et reports », que cherchez-vous à déterminer avec CALC-20 ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution.",
+      "Calculer et vérifier ventilateur, sfp et similitude dans une situation d’études d’exécution.",
+      "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution.",
+      "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-20.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Compartimentage et reports », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Méthode : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M14-Q02",
@@ -55,29 +54,27 @@
     ],
     "domain": "Sécurité incendie",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Clapets coupe-feu » du module M14, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-44 pour « Clapets coupe-feu », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+      "Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+      "Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+      "Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-44.",
+      "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Clapets coupe-feu », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées. Limites : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M14-Q03",
@@ -95,29 +92,28 @@
     ],
     "domain": "Sécurité incendie",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Désenfumage naturel et mécanique » du module M14, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-20 pour « Désenfumage naturel et mécanique » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
+      "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+      "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-20.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Désenfumage naturel et mécanique », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.. Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M14-Q04",
@@ -135,29 +131,27 @@
     ],
     "domain": "Sécurité incendie",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Interfaces ERP et habitation » du module M14, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Interfaces ERP et habitation », que cherchez-vous à déterminer avec CALC-44 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution.",
+      "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution.",
+      "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution.",
+      "Calculer et vérifier réservations et supports dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-44.",
+      "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Interfaces ERP et habitation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Méthode : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M14-Q05",
@@ -175,28 +169,27 @@
     ],
     "domain": "Sécurité incendie",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Asservissements et contrôles » du module M14, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-20 pour « Asservissements et contrôles », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+      "Lois de similitude pour même ventilateur, même rendement supposé et conditions proches. SFP exprimé ici en W/(m³/h).",
+      "Vitesse uniforme équivalente. Une traverse et un profil de vitesse réels sont nécessaires pour une mesure représentative.",
+      "Aucune classe ni coefficient normatif n’est intégré."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-20.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Asservissements et contrôles », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

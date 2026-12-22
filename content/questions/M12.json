@@ -22,29 +22,28 @@
     ],
     "domain": "Électricité",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Monophasé et triphasé » du module M12, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Monophasé et triphasé », que cherchez-vous à déterminer avec CALC-40 ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution.",
+      "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution.",
+      "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution.",
+      "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-40.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Monophasé et triphasé », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier courant et puissance électrique dans une situation d’études d’exécution. Méthode : Monophasé : P=UIcosφ. Triphasé équilibré : P=√3×U×I×cosφ, avec U composée.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M12-Q02",
@@ -69,29 +68,28 @@
     ],
     "domain": "Électricité",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Puissance, courant et cos phi » du module M12, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-40 pour « Puissance, courant et cos phi », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+      "Régime sinusoïdal équilibré. Vérifier si la tension saisie est simple ou composée.",
+      "Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+      "Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-40.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Puissance, courant et cos phi », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Régime sinusoïdal équilibré. Vérifier si la tension saisie est simple ou composée. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M12-Q03",
@@ -116,29 +114,27 @@
     ],
     "domain": "Électricité",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Chute de tension et câbles » du module M12, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-41 pour « Chute de tension et câbles » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+      "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+      "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
+      "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-41.",
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Chute de tension et câbles », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.. Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M12-Q04",
@@ -163,29 +159,27 @@
     ],
     "domain": "Électricité",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Protections et moteurs » du module M12, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Protections et moteurs », que cherchez-vous à déterminer avec CALC-41 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution.",
+      "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution.",
+      "Calculer et vérifier réservations et supports dans une situation d’études d’exécution.",
+      "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-41.",
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Protections et moteurs », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier chute de tension et câble dans une situation d’études d’exécution. Méthode : Triphasé cosφ=1 : ΔU=√3×ρ×L×I/S. Monophasé : ΔU=2×ρ×L×I/S.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M12-Q05",
@@ -210,28 +204,26 @@
     ],
     "domain": "Électricité",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Variateurs de vitesse » du module M12, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-41 pour « Variateurs de vitesse », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections.",
+      "Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+      "Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne.",
+      "Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-41.",
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Variateurs de vitesse », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle résistif à cosφ=1 et température imposée. Ne dimensionne pas les protections. Limites : Vérifier méthode normative, cosφ, température, pose, protections et norme applicable.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier méthode normative, cosφ, température, pose, protections et norme applicable."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "user-data",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Synthèse EXE",
   "duration_minutes": 60,
+  "introduction": "Mobiliser les acquis dans des dossiers complets, de l’analyse du besoin jusqu’aux essais et au DOE.",
   "objectives": [
-    "Analyser une situation EXE liée à analyse du dossier et bases de calcul.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Construire une note de calcul et ses hypothèses.",
+    "Coordonner dimensionnement, plans, DPGF et visa.",
+    "Conclure par les essais, les réserves et le DOE."
   ],
   "official_ids": [
     "T1",
@@ -53,18 +54,23 @@
     {
       "id": "M22-S1",
       "title": "Analyse du dossier et bases de calcul",
-      "summary": "Cette séquence replace « Analyse du dossier et bases de calcul » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+        "Domaine de validité : Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-03 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Analyse du dossier et bases de calcul », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-03 : Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -73,100 +79,117 @@
     {
       "id": "M22-S2",
       "title": "Dimensionnement et choix techniques",
-      "summary": "Cette séquence replace « Dimensionnement et choix techniques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-10 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+        "Domaine de validité : Colebrook pour écoulement turbulent en conduite pleine. Solveurs à 100 itérations maximum et tolérance 1e-12.",
+        "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+        "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
       ],
-      "formula": "Utiliser CALC-10 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Dimensionnement et choix techniques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le régime transitionnel n’est pas couvert par une corrélation unique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+        "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-10 : Nombre de Reynolds = 50000 sans unité ; Rugosité relative ε/D = 0,0002 sans unité ; Diamètre intérieur = 0,05 m. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Résultats du vecteur nominal : Facteur de Darcy = 0,021593 sans unité."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psu-colebrook"
       ]
     },
     {
       "id": "M22-S3",
       "title": "Plans et réservations",
-      "summary": "Cette séquence replace « Plans et réservations » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+        "Domaine de validité : Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé.",
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
-      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Plans et réservations », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier la pression et le domaine avant usage.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-24 : Température sèche = 25 °C ; Humidité relative = 50 % ; Pression atmosphérique absolue si altitude = 0 = 101325 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M22-S4",
       "title": "DPGF et consultation",
-      "summary": "Cette séquence replace « DPGF et consultation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « DPGF et consultation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M22-S5",
       "title": "Visa et suivi de chantier",
-      "summary": "Cette séquence replace « Visa et suivi de chantier » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Visa et suivi de chantier », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M22-S6",
       "title": "Essais, réception et DOE",
-      "summary": "Cette séquence replace « Essais, réception et DOE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Essais, réception et DOE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -174,17 +197,17 @@
   "examples": [
     {
       "id": "M22-EX1",
-      "title": "Exemple synthétique : Analyse du dossier et bases de calcul",
-      "statement": "Un dossier pédagogique demande de vérifier analyse du dossier et bases de calcul avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Analyse du dossier et bases de calcul",
+      "statement": "Exemple avec CALC-03 : Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M22-EX2",
-      "title": "Exemple synthétique : Dimensionnement et choix techniques",
-      "statement": "Un dossier pédagogique demande de vérifier dimensionnement et choix techniques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Dimensionnement et choix techniques",
+      "statement": "Exemple avec CALC-10 : Nombre de Reynolds = 50000 sans unité ; Rugosité relative ε/D = 0,0002 sans unité ; Diamètre intérieur = 0,05 m. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2 Résultats du vecteur nominal : Facteur de Darcy = 0,021593 sans unité.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Le régime transitionnel n’est pas couvert par une corrélation unique."
     }
   ],
   "exercise_ids": [
@@ -201,6 +224,6 @@
     "M22-Q11",
     "M22-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

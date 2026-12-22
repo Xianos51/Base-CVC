@@ -12,9 +12,9 @@ L’hébergement GitHub Pages reçoit néanmoins les requêtes HTTP normales, do
 
 ## Stockage et imports
 
-Les données restent dans `localStorage` sous une clé versionnée, avec une seconde clé pour le brouillon de diagnostic. Le Cache API contient uniquement les ressources applicatives, pas la progression ou les scénarios.
+Les données restent dans `localStorage` sous une clé versionnée, avec une seconde clé pour le brouillon de diagnostic, y compris terminé afin de conserver les corrections. Le Cache API contient uniquement les ressources applicatives, pas la progression ou les scénarios.
 
-L’import est limité à 2 Mo et 50 scénarios. Il vérifie la version, la structure, le brouillon de diagnostic et ses réponses booléennes ou « not_studied », les nombres finis, les résultats, les compteurs, les dates ISO UTC, les intervalles et les routes locales. Les champs inconnus ne sont pas recopiés. Un import invalide ne remplace pas l’état courant.
+L’import est limité à 2 Mo et 50 scénarios. Il vérifie la version, la structure, le brouillon de diagnostic, ses réponses booléennes ou « not_studied » et les positions choisies bornées, les nombres finis, les résultats, les compteurs, les dates ISO UTC, les intervalles et les routes locales. Les champs inconnus ne sont pas recopiés. Un import invalide ne remplace pas l’état courant.
 
 Les contenus importés sont rendus comme texte React. Aucune API `dangerouslySetInnerHTML` n’est utilisée. Le validateur recherche aussi cette API dans `App.tsx` et `Footer.tsx`.
 

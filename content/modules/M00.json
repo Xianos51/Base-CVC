@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Socle",
   "duration_minutes": 35,
+  "introduction": "Reprendre les outils de calcul indispensables avant les modules CVC. Chaque notion est expliquée avec un exemple résolu, puis un calculateur et un quiz pour vérifier ce que vous avez compris.",
   "objectives": [
-    "Analyser une situation EXE liée à unités et conversions.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Convertir une grandeur sans changer sa valeur et vérifier le résultat par le calcul inverse.",
+    "Résoudre les équations, surfaces et variations utilisées dans les notes de calcul CVC.",
+    "Interpréter une moyenne, un écart et une incertitude avant de conclure."
   ],
   "official_ids": [
     "S3",
@@ -26,18 +27,22 @@
     {
       "id": "M00-S1",
       "title": "Unités et conversions",
-      "summary": "Cette séquence replace « Unités et conversions » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Une conversion multiplie ou divise par un facteur : elle change un nombre et son unité, pas la grandeur physique. On convertit dans une unité commune, puis on contrôle par l’opération inverse.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "1 kW = 1 000 W et 1 m³/h = 1/3 600 m³/s.",
+        "L’unité du résultat doit correspondre à la grandeur cherchée.",
+        "T(K) = T(°C) + 273,15, mais un écart de température a la même valeur numérique en K et en °C."
       ],
-      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Unités et conversions », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Valeur cible = valeur initiale × facteur vers SI / facteur depuis SI. Exemple : 36 m³/h ÷ 3 600 = 0,01 m³/s.",
+      "decision": "Après la conversion, refaites le calcul inverse et vérifiez que vous retrouvez la valeur initiale.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas ajouter 273,15 à un écart de température.",
+        "Vérifier si une pression est absolue ou relative avant de la convertir."
       ],
+      "example": {
+        "statement": "Un débit de 36 m³/h doit être utilisé dans une formule qui attend des m³/s.",
+        "solution": "36 ÷ 3 600 = 0,01 m³/s. Contrôle inverse : 0,01 × 3 600 = 36 m³/h."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -46,18 +51,22 @@
     {
       "id": "M00-S2",
       "title": "Algèbre et résolution d’équations",
-      "summary": "Cette séquence replace « Algèbre et résolution d’équations » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Résoudre une équation consiste à isoler la grandeur cherchée en effectuant la même opération des deux côtés. On peut réarranger une formule avant de remplacer les lettres par des nombres.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "4x + 8 = 24 donne 4x = 16, puis x = 4.",
+        "Une division par zéro est impossible : vérifier le dénominateur avant le calcul.",
+        "Remplacer la solution dans l’équation initiale permet de la contrôler."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Algèbre et résolution d’équations », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "P = qm × cp × ΔT, donc qm = P / (cp × ΔT), avec cp × ΔT différent de zéro.",
+      "decision": "Écrivez la formule, isolez la grandeur, remplacez avec les unités, puis vérifiez le résultat dans la formule initiale.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas supprimer un dénominateur sans vérifier qu’il est non nul.",
+        "Conserver les unités pendant le réarrangement de la formule."
       ],
+      "example": {
+        "statement": "Une puissance de 10 000 W est transmise avec cp = 4 180 J/(kg·K) et ΔT = 10 K. Quel est le débit massique ?",
+        "solution": "qm = 10 000 / (4 180 × 10) = 0,239 kg/s environ. Le contrôle donne 0,239 × 4 180 × 10 ≈ 10 000 W."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -66,18 +75,22 @@
     {
       "id": "M00-S3",
       "title": "Géométrie et trigonométrie",
-      "summary": "Cette séquence replace « Géométrie et trigonométrie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Les surfaces, volumes, pentes et triangles rectangles permettent de passer des plans aux grandeurs utilisées dans les calculs de réseaux et d’encombrement.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Aire d’un rectangle : L × l ; aire d’un disque : πD²/4.",
+        "Dans un triangle rectangle, le théorème de Pythagore relie les trois côtés.",
+        "La pente est le dénivelé divisé par la longueur horizontale ; l’angle se calcule avec la tangente."
       ],
-      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Géométrie et trigonométrie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "A = πD²/4 ; pente = dénivelé / longueur ; tan(θ) = côté opposé / côté adjacent.",
+      "decision": "Faites un schéma coté, vérifiez que les longueurs utilisent la même unité et contrôlez la cohérence de l’ordre de grandeur.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas confondre diamètre et rayon.",
+        "Distinguer longueur horizontale, longueur sur la pente et dénivelé."
       ],
+      "example": {
+        "statement": "Une conduite a un diamètre intérieur de 0,10 m. Une canalisation présente un dénivelé de 2 m sur 50 m horizontaux.",
+        "solution": "Section = π × 0,10² / 4 = 0,007854 m². Pente = 2 / 50 = 0,04, soit 4 %. Angle = arctan(0,04) ≈ 2,29°."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -86,18 +99,22 @@
     {
       "id": "M00-S4",
       "title": "Dérivées et intégrales utiles",
-      "summary": "Cette séquence replace « Dérivées et intégrales utiles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "La dérivée mesure une variation instantanée. L’intégrale accumule une grandeur dans le temps ou sur un intervalle. En CVC, elles relient notamment puissance, énergie et évolution d’une mesure.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "La dérivée d’une fonction est la pente de sa courbe.",
+        "L’intégrale correspond à l’aire sous la courbe dans le graphique choisi.",
+        "Si la puissance est constante, l’énergie est simplement puissance × durée."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Dérivées et intégrales utiles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Si E(t) = 5t² kWh, dE/dt = 10t. À t = 2 h, la variation vaut 20 kWh/h. Si P est constante : E = P × Δt.",
+      "decision": "Identifiez ce que représentent les axes et les unités avant de dériver ou d’intégrer.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas confondre puissance et énergie.",
+        "Une intégration numérique dépend du pas et de la variation réelle de la grandeur."
       ],
+      "example": {
+        "statement": "Un équipement consomme une puissance constante de 2 kW pendant 3 h. Quelle énergie consomme-t-il ?",
+        "solution": "E = 2 kW × 3 h = 6 kWh. Une puissance en kW multipliée par une durée en h donne bien une énergie en kWh."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -106,18 +123,22 @@
     {
       "id": "M00-S5",
       "title": "Statistiques et incertitudes",
-      "summary": "Cette séquence replace « Statistiques et incertitudes » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "La moyenne résume un ensemble de mesures, tandis que les écarts et incertitudes indiquent sa dispersion et la confiance que l’on peut accorder à une conclusion.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Moyenne arithmétique = somme des mesures / nombre de mesures.",
+        "L’écart à une cible est mesuré moins cible, avec son signe.",
+        "Pour des incertitudes indépendantes, on compose quadratiquement : racine de la somme des carrés."
       ],
-      "formula": "Utiliser CALC-01 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Statistiques et incertitudes », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "moyenne = Σx / n ; écart = mesure − cible ; u = √(u₁² + u₂² + …).",
+      "decision": "Comparez l’écart à l’incertitude et à la tolérance du projet avant de conclure. Ne masquez pas une dispersion par la seule moyenne.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas additionner directement des incertitudes indépendantes.",
+        "Une moyenne ne remplace pas l’examen des valeurs extrêmes."
       ],
+      "example": {
+        "statement": "Trois relevés valent 12, 15 et 18. Les incertitudes indépendantes valent 1,5 ; 1 et 0,5 dans la même unité.",
+        "solution": "Moyenne = (12 + 15 + 18) / 3 = 15. Incertitude composée = √(1,5² + 1² + 0,5²) ≈ 1,87 dans la même unité."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -126,18 +147,22 @@
     {
       "id": "M00-S6",
       "title": "Physique et thermodynamique",
-      "summary": "Cette séquence replace « Physique et thermodynamique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "La physique relie puissance, énergie, température et chaleur. En thermique, la puissance sensible dépend du débit massique, de la chaleur massique et de l’écart de température.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Puissance en watts : 1 W = 1 J/s. Énergie en joules ou en kWh.",
+        "Chaleur sensible : Q = qm × cp × ΔT.",
+        "Une élévation de température n’est pas une quantité de chaleur : il faut aussi connaître la masse et la nature du fluide."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Physique et thermodynamique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "E = P × t ; Q = qm × cp × ΔT, avec Q en J si qm est en kg/s, cp en J/(kg·K) et ΔT en K.",
+      "decision": "Écrivez le bilan avec les unités, puis vérifiez si la chaleur est sensible ou latente et si les pertes sont incluses.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne pas confondre chaleur sensible et chaleur latente.",
+        "Préciser si le bilan inclut les pertes et le rendement."
       ],
+      "example": {
+        "statement": "On chauffe 2 kg d’eau de 10 K avec cp = 4 180 J/(kg·K). Quelle quantité de chaleur sensible faut-il ?",
+        "solution": "Q = 2 × 4 180 × 10 = 83 600 J, soit 83,6 kJ, hors pertes."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -147,17 +172,17 @@
   "examples": [
     {
       "id": "M00-EX1",
-      "title": "Exemple synthétique : Unités et conversions",
-      "statement": "Un dossier pédagogique demande de vérifier unités et conversions avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Unités et conversions",
+      "statement": "Un débit de 36 m³/h doit être utilisé dans une formule qui attend des m³/s.",
+      "solution": "36 ÷ 3 600 = 0,01 m³/s. Contrôle inverse : 0,01 × 3 600 = 36 m³/h.",
+      "expected_deliverable": "Après la conversion, refaites le calcul inverse et vérifiez que vous retrouvez la valeur initiale."
     },
     {
       "id": "M00-EX2",
-      "title": "Exemple synthétique : Algèbre et résolution d’équations",
-      "statement": "Un dossier pédagogique demande de vérifier algèbre et résolution d’équations avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Algèbre et résolution d’équations",
+      "statement": "Une puissance de 10 000 W est transmise avec cp = 4 180 J/(kg·K) et ΔT = 10 K. Quel est le débit massique ?",
+      "solution": "qm = 10 000 / (4 180 × 10) = 0,239 kg/s environ. Le contrôle donne 0,239 × 4 180 × 10 ≈ 10 000 W.",
+      "expected_deliverable": "Écrivez la formule, isolez la grandeur, remplacez avec les unités, puis vérifiez le résultat dans la formule initiale."
     }
   ],
   "exercise_ids": [
@@ -167,6 +192,6 @@
     "M00-Q04",
     "M00-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Régulation",
   "duration_minutes": 35,
+  "introduction": "Lire les capteurs, les signaux, la régulation PID et la supervision d’une installation.",
   "objectives": [
-    "Analyser une situation EXE liée à capteurs et actionneurs.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Mettre à l’échelle un signal 4-20 mA ou 0-10 V.",
+    "Observer les effets de Kp, Ki et Kd dans une simulation.",
+    "Vérifier saturation, défauts de boucle et points de supervision."
   ],
   "official_ids": [
     "S8.B-B8",
@@ -39,138 +40,165 @@
     {
       "id": "M11-S1",
       "title": "Capteurs et actionneurs",
-      "summary": "Cette séquence replace « Capteurs et actionneurs » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+        "Domaine de validité : Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
-      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Capteurs et actionneurs », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-42 : Valeur brute mesurée = 12 mA ou V ; Minimum de l’échelle brute = 4 mA ou V ; Maximum de l’échelle brute = 20 mA ou V. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M11-S2",
       "title": "Boucles et régulation PID",
-      "summary": "Cette séquence replace « Boucles et régulation PID » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+        "Domaine de validité : Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne.",
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
-      "formula": "Utiliser CALC-43 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Boucles et régulation PID », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne règle pas un automate réel.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-43 : Gain proportionnel Kp = 1,2 sans unité ; Gain intégral Ki = 0,4 1/s ; Gain dérivé Kd = 0,1 s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "internal-method",
+        "fed-consolide"
       ]
     },
     {
       "id": "M11-S3",
       "title": "Listes de points et analyse fonctionnelle",
-      "summary": "Cette séquence replace « Listes de points et analyse fonctionnelle » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+        "Domaine de validité : Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
-      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Listes de points et analyse fonctionnelle », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-42 : Valeur brute mesurée = 12 mA ou V ; Minimum de l’échelle brute = 4 mA ou V ; Maximum de l’échelle brute = 20 mA ou V. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M11-S4",
       "title": "Supervision, alarmes et tendances",
-      "summary": "Cette séquence replace « Supervision, alarmes et tendances » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+        "Domaine de validité : Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne.",
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
-      "formula": "Utiliser CALC-43 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Supervision, alarmes et tendances », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne règle pas un automate réel.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-43 : Gain proportionnel Kp = 1,2 sans unité ; Gain intégral Ki = 0,4 1/s ; Gain dérivé Kd = 0,1 s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "internal-method",
+        "fed-consolide"
       ]
     },
     {
       "id": "M11-S5",
       "title": "Protocoles et interopérabilité",
-      "summary": "Cette séquence replace « Protocoles et interopérabilité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier signaux 4-20 ma et 0-10 v dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-42 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+        "Domaine de validité : Mise à l’échelle linéaire. Les seuils de défaut de boucle dépendent du capteur et doivent être configurés par le projet.",
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
-      "formula": "Utiliser CALC-42 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Protocoles et interopérabilité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate.",
+        "Vérifier saturation, incertitude et câblage."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-42 : Valeur brute mesurée = 12 mA ou V ; Minimum de l’échelle brute = 4 mA ou V ; Maximum de l’échelle brute = 20 mA ou V. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M11-S6",
       "title": "Cybersécurité de base et BACS",
-      "summary": "Cette séquence replace « Cybersécurité de base et BACS » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier régulation pid avec simulation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-43 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+        "Domaine de validité : Simulation pédagogique déterministe à pas fixe. La dérivée sur mesure évite le coup de dérivée sur consigne.",
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
-      "formula": "Utiliser CALC-43 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Cybersécurité de base et BACS », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne règle pas un automate réel.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne règle pas un automate réel.",
+        "Comparer plusieurs jeux de paramètres et vérifier saturation et stabilité."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-43 : Gain proportionnel Kp = 1,2 sans unité ; Gain intégral Ki = 0,4 1/s ; Gain dérivé Kd = 0,1 s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "internal-method",
+        "fed-consolide"
       ]
     }
   ],
   "examples": [
     {
       "id": "M11-EX1",
-      "title": "Exemple synthétique : Capteurs et actionneurs",
-      "statement": "Un dossier pédagogique demande de vérifier capteurs et actionneurs avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Capteurs et actionneurs",
+      "statement": "Exemple avec CALC-42 : Valeur brute mesurée = 12 mA ou V ; Minimum de l’échelle brute = 4 mA ou V ; Maximum de l’échelle brute = 20 mA ou V. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Valeur = Emin + (brut-brutmin)/(brutmax-brutmin)×(Emax-Emin) Résultats du vecteur nominal : Grandeur mise à l’échelle = 50 unité métier ; Position dans l’échelle = 50 %.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Le code défaut est pédagogique et ne remplace pas le diagnostic de l’automate."
     },
     {
       "id": "M11-EX2",
-      "title": "Exemple synthétique : Boucles et régulation PID",
-      "statement": "Un dossier pédagogique demande de vérifier boucles et régulation pid avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Boucles et régulation PID",
+      "statement": "Exemple avec CALC-43 : Gain proportionnel Kp = 1,2 sans unité ; Gain intégral Ki = 0,4 1/s ; Gain dérivé Kd = 0,1 s. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau Saisissez ces valeurs dans CALC-43, puis vérifiez le résultat avec : PID avec saturation 0 à 100 %, dérivée sur mesure et procédé du premier ordre. int = Σerreur×dt ; dx/dt = (gain×commande+perturbation-x)/tau",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne règle pas un automate réel."
     }
   ],
   "exercise_ids": [
@@ -180,6 +208,6 @@
     "M11-Q04",
     "M11-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Acoustique",
   "duration_minutes": 35,
+  "introduction": "Additionner des niveaux sonores et estimer atténuation ou vibrations avec des modèles explicitement limités.",
   "objectives": [
-    "Analyser une situation EXE liée à niveaux en décibels.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Additionner énergiquement des niveaux en decibels.",
+    "Estimer une atténuation avec la distance.",
+    "Vérifier les données fabricant d’un silencieux ou d’un support."
   ],
   "official_ids": [
     "S5.2",
@@ -29,18 +30,23 @@
     {
       "id": "M13-S1",
       "title": "Niveaux en décibels",
-      "summary": "Cette séquence replace « Niveaux en décibels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-38 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+        "Domaine de validité : Niveaux de même nature et même pondération. Atténuation sphérique en champ libre, sans sol ni obstacle.",
+        "La soustraction exige L1 > L2.",
+        "Ne remplace pas une étude acoustique fréquentielle."
       ],
-      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Niveaux en décibels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : La soustraction exige L1 > L2.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "La soustraction exige L1 > L2.",
+        "Ne remplace pas une étude acoustique fréquentielle."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-38 : Niveau 1 = 80 dB ; Niveau 2 = 80 dB ; Niveau 3 facultatif = 75 dB. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Résultats du vecteur nominal : Addition énergétique des trois niveaux = 83,647813 dB ; Atténuation sphérique estimée = 6,0206 dB."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -49,38 +55,48 @@
     {
       "id": "M13-S2",
       "title": "Puissance et pression acoustiques",
-      "summary": "Cette séquence replace « Puissance et pression acoustiques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+        "Domaine de validité : Insertion et vitesse maximale issues du fabricant. Modèle vibratoire à un degré de liberté sans amortissement.",
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
-      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Puissance et pression acoustiques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une sélection de silencieux ou de support.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-39 : Niveau avant traitement = 85 dB ; Insertion acoustique fabricant fournie = 15 dB ; Vitesse d’air = 5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M13-S3",
       "title": "Propagation et distance",
-      "summary": "Cette séquence replace « Propagation et distance » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier acoustique en décibels dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-38 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+        "Domaine de validité : Niveaux de même nature et même pondération. Atténuation sphérique en champ libre, sans sol ni obstacle.",
+        "La soustraction exige L1 > L2.",
+        "Ne remplace pas une étude acoustique fréquentielle."
       ],
-      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Propagation et distance », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : La soustraction exige L1 > L2.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "La soustraction exige L1 > L2.",
+        "Ne remplace pas une étude acoustique fréquentielle."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-38 : Niveau 1 = 80 dB ; Niveau 2 = 80 dB ; Niveau 3 facultatif = 75 dB. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Résultats du vecteur nominal : Addition énergétique des trois niveaux = 83,647813 dB ; Atténuation sphérique estimée = 6,0206 dB."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -89,60 +105,75 @@
     {
       "id": "M13-S4",
       "title": "Transmission dans les gaines",
-      "summary": "Cette séquence replace « Transmission dans les gaines » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+        "Domaine de validité : Insertion et vitesse maximale issues du fabricant. Modèle vibratoire à un degré de liberté sans amortissement.",
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
-      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Transmission dans les gaines », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une sélection de silencieux ou de support.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-39 : Niveau avant traitement = 85 dB ; Insertion acoustique fabricant fournie = 15 dB ; Vitesse d’air = 5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M13-S5",
       "title": "Silencieux et sélection fabricant",
-      "summary": "Cette séquence replace « Silencieux et sélection fabricant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+        "Domaine de validité : Insertion et vitesse maximale issues du fabricant. Modèle vibratoire à un degré de liberté sans amortissement.",
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
-      "formula": "Utiliser CALC-38 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Silencieux et sélection fabricant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une sélection de silencieux ou de support.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-39 : Niveau avant traitement = 85 dB ; Insertion acoustique fabricant fournie = 15 dB ; Vitesse d’air = 5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M13-S6",
       "title": "Supports et découplage vibratoire",
-      "summary": "Cette séquence replace « Supports et découplage vibratoire » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier silencieux et vibrations en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-39 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+        "Domaine de validité : Insertion et vitesse maximale issues du fabricant. Modèle vibratoire à un degré de liberté sans amortissement.",
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
-      "formula": "Utiliser CALC-39 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Supports et découplage vibratoire », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une sélection de silencieux ou de support.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une sélection de silencieux ou de support.",
+        "Vérifier régénération acoustique, chute de pression et données fabricant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-39 : Niveau avant traitement = 85 dB ; Insertion acoustique fabricant fournie = 15 dB ; Vitesse d’air = 5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     }
@@ -150,17 +181,17 @@
   "examples": [
     {
       "id": "M13-EX1",
-      "title": "Exemple synthétique : Niveaux en décibels",
-      "statement": "Un dossier pédagogique demande de vérifier niveaux en décibels avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Niveaux en décibels",
+      "statement": "Exemple avec CALC-38 : Niveau 1 = 80 dB ; Niveau 2 = 80 dB ; Niveau 3 facultatif = 75 dB. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Lsum = 10log10(Σ10^(Li/10)) ; Ldiff = 10log10(10^(L1/10)-10^(L2/10)) ; distance = 20log10(r2/r1) Résultats du vecteur nominal : Addition énergétique des trois niveaux = 83,647813 dB ; Atténuation sphérique estimée = 6,0206 dB.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : La soustraction exige L1 > L2."
     },
     {
       "id": "M13-EX2",
-      "title": "Exemple synthétique : Puissance et pression acoustiques",
-      "statement": "Un dossier pédagogique demande de vérifier puissance et pression acoustiques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Puissance et pression acoustiques",
+      "statement": "Exemple avec CALC-39 : Niveau avant traitement = 85 dB ; Insertion acoustique fabricant fournie = 15 dB ; Vitesse d’air = 5 m/s. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable. Saisissez ces valeurs dans CALC-39, puis vérifiez le résultat avec : Niveau = L-insertion. Isolation approchée = 20log10(r²-1) pour r>√2, sinon non applicable.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une sélection de silencieux ou de support."
     }
   ],
   "exercise_ids": [
@@ -170,6 +201,6 @@
     "M13-Q04",
     "M13-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

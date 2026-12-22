@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Chauffage",
   "duration_minutes": 60,
+  "introduction": "Dimensionner les émetteurs et les pompes à chaleur à partir des besoins et des données fabricant.",
   "objectives": [
-    "Analyser une situation EXE liée à production de chaleur.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Corriger une puissance d’émetteur selon les conditions réelles.",
+    "Relier besoin thermique, température et rendement.",
+    "Vérifier les limites d’une sélection sur documentation fabricant."
   ],
   "official_ids": [
     "S8.B-B1",
@@ -35,18 +36,23 @@
     {
       "id": "M04-S1",
       "title": "Production de chaleur",
-      "summary": "Cette séquence replace « Production de chaleur » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier puissance et débit thermique dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-07 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+        "Domaine de validité : Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Production de chaleur », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "qm = P/(cp×ΔT) ; Qv = qm/ρ",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-07 : Puissance thermique = 10000 W ; Chaleur massique du fluide = 4180 J/(kg.K) ; Écart de température = 10 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "qm = P/(cp×ΔT) ; Qv = qm/ρ Résultats du vecteur nominal : Débit massique = 0,239234 kg/s ; Débit volumique = 0,87882 m³/h."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -55,18 +61,23 @@
     {
       "id": "M04-S2",
       "title": "Radiateurs et ventilo-convecteurs",
-      "summary": "Cette séquence replace « Radiateurs et ventilo-convecteurs » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-13 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Radiateurs et ventilo-convecteurs », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -75,58 +86,68 @@
     {
       "id": "M04-S3",
       "title": "Plancher chauffant",
-      "summary": "Cette séquence replace « Plancher chauffant » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier émetteurs et correction de puissance dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-17 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
+        "Domaine de validité : Aucune loi universelle implémentée. Les quatre données doivent venir de la documentation de l’émetteur.",
+        "Le résultat n’est pas validé sans notice fabricant identifiée."
       ],
-      "formula": "Utiliser CALC-17 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Plancher chauffant », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le résultat n’est pas validé sans notice fabricant identifiée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le résultat n’est pas validé sans notice fabricant identifiée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-17 : Puissance du catalogue = 1200 W ; ΔT de référence du catalogue = 50 K ; ΔT réel du projet = 30 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice Résultats du vecteur nominal : Puissance corrigée = 720 W."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data"
       ]
     },
     {
       "id": "M04-S4",
       "title": "Sous-stations et découplage",
-      "summary": "Cette séquence replace « Sous-stations et découplage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier surchauffe et sous-refroidissement dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-35 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
+        "Domaine de validité : Les températures de saturation doivent être obtenues avec les propriétés validées du fluide et les pressions mesurées.",
+        "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
       ],
-      "formula": "Utiliser CALC-34 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Sous-stations et découplage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : L’interprétation dépend du fabricant, du détendeur et du point de mesure.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "L’interprétation dépend du fabricant, du détendeur et du point de mesure."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-35 : Température mesurée à l’aspiration = 8 °C ; Température de saturation à la pression d’aspiration = 2 °C ; Température mesurée sur la ligne liquide = 35 °C. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide Saisissez ces valeurs dans CALC-35, puis vérifiez le résultat avec : Surchauffe = T_aspiration - T_saturation_aspiration ; sous-refroidissement = T_saturation_condensation - T_liquide"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data",
+        "fed-consolide"
       ]
     },
     {
       "id": "M04-S5",
       "title": "Pompe à chaleur et appoint",
-      "summary": "Cette séquence replace « Pompe à chaleur et appoint » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-35 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Pompe à chaleur et appoint », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -135,18 +156,23 @@
     {
       "id": "M04-S6",
       "title": "Courbes fabricant et régulation",
-      "summary": "Cette séquence replace « Courbes fabricant et régulation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-13 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+        "Domaine de validité : Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Courbes fabricant et régulation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -156,17 +182,17 @@
   "examples": [
     {
       "id": "M04-EX1",
-      "title": "Exemple synthétique : Production de chaleur",
-      "statement": "Un dossier pédagogique demande de vérifier production de chaleur avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Production de chaleur",
+      "statement": "Exemple avec CALC-07 : Puissance thermique = 10000 W ; Chaleur massique du fluide = 4180 J/(kg.K) ; Écart de température = 10 K. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "qm = P/(cp×ΔT) ; Qv = qm/ρ Résultats du vecteur nominal : Débit massique = 0,239234 kg/s ; Débit volumique = 0,87882 m³/h.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M04-EX2",
-      "title": "Exemple synthétique : Radiateurs et ventilo-convecteurs",
-      "statement": "Un dossier pédagogique demande de vérifier radiateurs et ventilo-convecteurs avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Radiateurs et ventilo-convecteurs",
+      "statement": "Exemple avec CALC-13 : Débit = 5 m³/h ; Hauteur manométrique totale = 18 m ; Masse volumique = 980 kg/m³. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur) Saisissez ces valeurs dans CALC-13, puis vérifiez le résultat avec : Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     }
   ],
   "exercise_ids": [
@@ -183,6 +209,6 @@
     "M04-Q11",
     "M04-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

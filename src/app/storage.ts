@@ -49,13 +49,14 @@ const validDiagnosticDraft = (value: unknown): value is DiagnosticDraft => {
   if ((value.adapted && currentBlock === DIAGNOSTIC_INITIAL_IDS) || (!value.adapted && currentBlock !== DIAGNOSTIC_INITIAL_IDS)) return false
   if (!isRecord(value.answers) || Object.keys(value.answers).length > 8) return false
   const allowedAnswerIds = value.adapted ? [...DIAGNOSTIC_INITIAL_IDS, ...questionIds] : DIAGNOSTIC_INITIAL_IDS
-  return Object.entries(value.answers).every(([id, answer]) => allowedAnswerIds.includes(id) && (typeof answer === 'boolean' || answer === 'not_studied'))
+  const validSelections = value.selections === undefined || (isRecord(value.selections) && Object.entries(value.selections).every(([id, selection]) => allowedAnswerIds.includes(id) && Number.isInteger(selection) && Number(selection) >= 0 && Number(selection) <= 4))
+  return validSelections && Object.entries(value.answers).every(([id, answer]) => allowedAnswerIds.includes(id) && (typeof answer === 'boolean' || answer === 'not_studied'))
 }
 
 export const parseDiagnosticDraft = (value: unknown): DiagnosticDraft | null => {
   if (value === null) return null
   assertImport(validDiagnosticDraft(value), 'Brouillon de diagnostic invalide')
-  return { step: Number(value.step), questionIds: [...value.questionIds], answers: { ...value.answers }, adapted: value.adapted }
+  return { step: Number(value.step), questionIds: [...value.questionIds], answers: { ...value.answers }, ...(value.selections ? { selections: { ...value.selections } } : {}), adapted: value.adapted }
 }
 
 export const readDiagnosticDraft = (): DiagnosticDraft | null => {

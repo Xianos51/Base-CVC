@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'cvc-execution-academy-'
-const CACHE_NAME = `${CACHE_PREFIX}v1-0-1`
+const CACHE_NAME = `${CACHE_PREFIX}v1-1-0`
 const BASE = self.registration.scope
 
 const localUrl = path => new URL(path, BASE).href

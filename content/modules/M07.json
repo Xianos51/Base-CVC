@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Ventilation",
   "duration_minutes": 60,
+  "introduction": "Vérifier la ventilation et la qualité d’air en distinguant les exigences du projet, les mesures et les méthodes applicables.",
   "objectives": [
-    "Analyser une situation EXE liée à vmc simple flux.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Relier débits, locaux et usage du bâtiment.",
+    "Analyser filtrage, équilibrage et mesures de qualité d’air.",
+    "Identifier les interfaces incendie sans conclure sans texte applicable."
   ],
   "official_ids": [
     "S5.5",
@@ -35,38 +36,45 @@
     {
       "id": "M07-S1",
       "title": "VMC simple flux",
-      "summary": "Cette séquence replace « VMC simple flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+        "Domaine de validité : Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
-      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « VMC simple flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M07-S2",
       "title": "VMC double flux",
-      "summary": "Cette séquence replace « VMC double flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier mesure au tube de pitot dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-22 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+        "Domaine de validité : Vitesse uniforme équivalente. Une traverse et un profil de vitesse réels sont nécessaires pour une mesure représentative.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « VMC double flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-22 : Pression vitesse moyenne = 25 Pa ; Masse volumique de l’air = 1,2 kg/m³ ; Section de mesure = 0,2 m². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -75,78 +83,92 @@
     {
       "id": "M07-S3",
       "title": "Ventilation des logements",
-      "summary": "Cette séquence replace « Ventilation des logements » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier étanchéité des gaines en données utilisateur dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-23 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+        "Domaine de validité : Aucune classe ni coefficient normatif n’est intégré.",
+        "Le coefficient, l’exposant, la classe et le périmètre d’essai doivent être validés avant conclusion."
       ],
-      "formula": "Utiliser CALC-23 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Ventilation des logements », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le coefficient, l’exposant, la classe et le périmètre d’essai doivent être validés avant conclusion.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le coefficient, l’exposant, la classe et le périmètre d’essai doivent être validés avant conclusion."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-23 : Pression d’essai = 400 Pa ; Coefficient de fuite fourni = 0,01 m³/(h.m².Pa^n) ; Exposant de la méthode fournie = 0,65 sans unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie Saisissez ces valeurs dans CALC-23, puis vérifiez le résultat avec : Fuite = C×S×p^n, avec C et n issus de la méthode datée fournie"
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "user-data"
       ]
     },
     {
       "id": "M07-S4",
       "title": "Ventilation tertiaire et ERP",
-      "summary": "Cette séquence replace « Ventilation tertiaire et ERP » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-28 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+        "Domaine de validité : Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-28 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Ventilation tertiaire et ERP », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-28 : Débit massique d’air sec neuf = 1 kg/s ; Température air neuf = 5 °C ; Température air extrait = 20 °C. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib. Saisissez ces valeurs dans CALC-28, puis vérifiez le résultat avec : Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "user-data"
       ]
     },
     {
       "id": "M07-S5",
       "title": "Cuisines et interfaces incendie",
-      "summary": "Cette séquence replace « Cuisines et interfaces incendie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+        "Domaine de validité : Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
-      "formula": "Utiliser CALC-47 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Cuisines et interfaces incendie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M07-S6",
       "title": "CO2, filtres et qualité d’air",
-      "summary": "Cette séquence replace « CO2, filtres et qualité d’air » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier ventilateur, sfp et similitude dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-21 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
+        "Domaine de validité : Lois de similitude pour même ventilateur, même rendement supposé et conditions proches. SFP exprimé ici en W/(m³/h).",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-21 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « CO2, filtres et qualité d’air », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-21 : Débit = 2000 m³/h ; Pression totale = 400 Pa ; Rendement ventilateur fourni = 65 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr Saisissez ces valeurs dans CALC-21, puis vérifiez le résultat avec : Pair = Q×Δp ; SFP = Pélectrique/Q ; Q2=Q1×N ; Δp2=Δp1×N²×ρr ; P2=P1×N³×ρr"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -155,20 +177,22 @@
     {
       "id": "M07-S7",
       "title": "Mesures et équilibrage",
-      "summary": "Cette séquence replace « Mesures et équilibrage » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier équilibrage air et eau dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-47 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+        "Domaine de validité : Rapport de débits pour un organe. La méthode proportionnelle exige toutes les mesures et la procédure du projet.",
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
-      "formula": "Utiliser CALC-22 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Mesures et équilibrage », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas le rapport d’équilibrage complet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -176,17 +200,17 @@
   "examples": [
     {
       "id": "M07-EX1",
-      "title": "Exemple synthétique : VMC simple flux",
-      "statement": "Un dossier pédagogique demande de vérifier vmc simple flux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : VMC simple flux",
+      "statement": "Exemple avec CALC-47 : Débit de conception = 100 m³/h ; Débit mesuré avant = 82 m³/h ; Débit mesuré après = 98 m³/h. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Ratio = mesuré/conception×100. Contrôle simple avant/après, sans prétendre appliquer à lui seul une méthode proportionnelle complète. Résultats du vecteur nominal : Ratio avant = 82 % ; Ratio après = 98 %.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas le rapport d’équilibrage complet."
     },
     {
       "id": "M07-EX2",
-      "title": "Exemple synthétique : VMC double flux",
-      "statement": "Un dossier pédagogique demande de vérifier vmc double flux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : VMC double flux",
+      "statement": "Exemple avec CALC-22 : Pression vitesse moyenne = 25 Pa ; Masse volumique de l’air = 1,2 kg/m³ ; Section de mesure = 0,2 m². Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²) Saisissez ces valeurs dans CALC-22, puis vérifiez le résultat avec : v = √(2Δpv/ρ) ; Q = v×A×3600 ; uQ = √((uΔp/2)² + uA²)",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     }
   ],
   "exercise_ids": [
@@ -203,6 +227,6 @@
     "M07-Q11",
     "M07-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

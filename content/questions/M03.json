@@ -35,20 +35,18 @@
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "v = 0,02 / 0,01 = 2 m/s. Les m³/s divisés par des m² donnent des m/s.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q02",
@@ -86,20 +84,18 @@
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Reprendre la définition et les unités.",
+      "Refaire le calcul étape par étape avant de choisir."
     ],
     "explanation": "Une heure contient 3 600 secondes, donc 36 / 3 600 = 0,01 m³/s.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Vérifier les unités et refaire le calcul avant de conclure."
     ],
     "source_ids": [
       "internal-method",
       "fed-consolide"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q03",
@@ -128,29 +124,27 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "découverte",
-    "prompt": "En visa ou pendant les essais, pour le thème « Darcy et Colebrook » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-10 (Nombre de Reynolds = 50000 sans unité ; Rugosité relative ε/D = 0,0002 sans unité ; Diamètre intérieur = 0,05 m ; autres valeurs par défaut), quelle est la valeur de « Facteur de Darcy » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "0,010797 sans unité",
+      "0,043186 sans unité",
+      "0,021593 sans unité",
+      "1,021593 sans unité"
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-10.",
+      "Le régime transitionnel n’est pas couvert par une corrélation unique."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Darcy et Colebrook », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 0,021593 sans unité. Relation utilisée : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+      "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psu-colebrook"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q04",
@@ -179,29 +173,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « Pertes singulières » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Pertes singulières », que cherchez-vous à déterminer avec CALC-11 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul."
+      "Calculer et vérifier réseaux série et parallèle dans une situation d’études d’exécution.",
+      "Calculer et vérifier pompe et hmt dans une situation d’études d’exécution.",
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier pertes singulières dans une situation d’études d’exécution."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-11.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Pertes singulières », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier pertes singulières dans une situation d’études d’exécution. Méthode : Δp = ΣK × ρv²/2",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q05",
@@ -230,29 +223,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Réseaux série et parallèle » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-12 pour « Réseaux série et parallèle », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Modèle pédagogique à deux branches et lois quadratiques supposées. Un réseau réel nécessite ses tronçons et courbes.",
+      "Point de fonctionnement fourni. La sélection sur courbe fabricant reste nécessaire.",
+      "Signe de la hauteur statique à adapter à l’installation. Tension de vapeur et NPSH requis issus de données datées.",
+      "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées."
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-12.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Réseaux série et parallèle », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Modèle pédagogique à deux branches et lois quadratiques supposées. Un réseau réel nécessite ses tronçons et courbes. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q06",
@@ -281,29 +273,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "application",
-    "prompt": "En visa ou pendant les essais, pour le thème « Pompe, HMT et point de fonctionnement » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-13 pour « Pompe, HMT et point de fonctionnement » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
+      "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
+      "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)"
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-13.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Pompe, HMT et point de fonctionnement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur). Ph = ρ×g×Q×H ; Pabs = Ph/(rendement_pompe×rendement_moteur)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q07",
@@ -332,29 +323,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "application",
-    "prompt": "En analyse EXE, pour le thème « NPSH et cavitation » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « NPSH et cavitation », que cherchez-vous à déterminer avec CALC-14 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier vase d’expansion pédagogique dans une situation d’études d’exécution.",
+      "Calculer et vérifier vanne kv et autorité dans une situation d’études d’exécution.",
+      "Calculer et vérifier npsh disponible dans une situation d’études d’exécution.",
+      "Calculer et vérifier émetteurs et correction de puissance dans une situation d’études d’exécution."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-14.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « NPSH et cavitation », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier npsh disponible dans une situation d’études d’exécution. Méthode : NPSHd = (p_surface - p_vapeur)/(ρg) + h_statique - Δp_aspiration/(ρg)",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q08",
@@ -383,29 +373,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "application",
-    "prompt": "Dans une note de calcul, pour le thème « Vase d’expansion et sécurité » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-15 pour « Vase d’expansion et sécurité », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses."
+      "Formule Kv pour eau, avec unités précisées. Sélection et réglage sur données fabricant.",
+      "Aucune loi universelle implémentée. Les quatre données doivent venir de la documentation de l’émetteur.",
+      "Propriétés du mélange obligatoirement fournies pour la concentration et la température considérées.",
+      "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées."
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-15.",
+      "Ne dimensionne pas un équipement de sécurité."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Vase d’expansion et sécurité », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Estimation pédagogique uniquement. La méthode contractuelle, les pressions relatives et la notice fabricant doivent être vérifiées. Limites : Ne dimensionne pas un équipement de sécurité. Ne vaut pas vérification réglementaire des équipements sous pression.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne dimensionne pas un équipement de sécurité.",
+      "Ne vaut pas vérification réglementaire des équipements sous pression."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q09",
@@ -434,29 +423,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Vannes Kv et équilibrage » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Quelle relation utilise CALC-15 pour « Vannes Kv et équilibrage » ?",
     "options": [
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
+      "Kv = Q×√(ρ/1000/Δp) ; autorité = Δpvanne/(Δpvanne+Δpcircuit)",
+      "P = Pcatalogue×(ΔTréel/ΔTcatalogue)^n, avec n fourni par la notice",
+      "qm = Qv/3600×ρ ; P = qm×cp×ΔT"
     ],
     "correct_index": 0,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-15.",
+      "Ne dimensionne pas un équipement de sécurité."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Vannes Kv et équilibrage », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation. Vexp = V×coefficient ; acceptation = (pmax-pgonflage)/pmax ; Vutile = Vexp/acceptation",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne dimensionne pas un équipement de sécurité.",
+      "Ne vaut pas vérification réglementaire des équipements sous pression."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q10",
@@ -485,29 +473,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "synthèse",
-    "prompt": "En analyse EXE, pour le thème « Débit, diamètre et vitesse » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Dans le thème « Débit, diamètre et vitesse », que cherchez-vous à déterminer avec CALC-08 ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Calculer et vérifier reynolds et régime d’écoulement dans une situation d’études d’exécution.",
+      "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution.",
+      "Calculer et vérifier darcy et colebrook dans une situation d’études d’exécution.",
+      "Calculer et vérifier pertes singulières dans une situation d’études d’exécution."
     ],
     "correct_index": 1,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-08.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Débit, diamètre et vitesse », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Calculer et vérifier diamètre et vitesse en conduite dans une situation d’études d’exécution. Méthode : v = (Q/3600)/(πD²/4) ; Dcible = √(4×(Q/3600)/(π×vcible))",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q11",
@@ -536,29 +523,28 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "synthèse",
-    "prompt": "Dans une note de calcul, pour le thème « Reynolds et régime d’écoulement » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Avant d’utiliser CALC-09 pour « Reynolds et régime d’écoulement », quel domaine de validité faut-il vérifier ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Colebrook pour écoulement turbulent en conduite pleine. Solveurs à 100 itérations maximum et tolérance 1e-12.",
+      "Les coefficients K doivent provenir d’une source identifiée et correspondre à la même vitesse de référence.",
+      "Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle.",
+      "Modèle pédagogique à deux branches et lois quadratiques supposées. Un réseau réel nécessite ses tronçons et courbes."
     ],
     "correct_index": 2,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-09.",
+      "Ne constitue pas une validation réglementaire."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Reynolds et régime d’écoulement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Conduite circulaire ou diamètre hydraulique approprié. Les seuils sont des repères pédagogiques, pas une règle contractuelle. Limites : Ne constitue pas une validation réglementaire. Faire vérifier les hypothèses et le résultat par un professionnel compétent.",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Ne constitue pas une validation réglementaire.",
+      "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "fed-consolide",
+      "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "M03-Q12",
@@ -587,28 +573,26 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "synthèse",
-    "prompt": "En visa ou pendant les essais, pour le thème « Darcy et Colebrook » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Avec les valeurs nominales de CALC-10 (Nombre de Reynolds = 50000 sans unité ; Rugosité relative ε/D = 0,0002 sans unité ; Diamètre intérieur = 0,05 m ; autres valeurs par défaut), quelle est la valeur de « Facteur de Darcy » ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu.",
-      "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision."
+      "0,010797 sans unité",
+      "0,043186 sans unité",
+      "1,021593 sans unité",
+      "0,021593 sans unité"
     ],
     "correct_index": 3,
     "hints": [
-      "Revenir aux documents du projet et aux grandeurs physiques.",
-      "Chercher quelle vérification permet de passer du calcul à une décision traçable."
+      "Relire l’objectif et la méthode de CALC-10.",
+      "Le régime transitionnel n’est pas couvert par une corrélation unique."
     ],
-    "explanation": "Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision. Pour « Darcy et Colebrook », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le vecteur nominal donne 0,021593 sans unité. Relation utilisée : Laminaire : f = 64/Re. Turbulent : 1/√f = -2 log10(ε/(3,7D) + 2,51/(Re√f)) ; Δp = f×L/D×ρv²/2",
     "common_errors": [
-      "Mélanger les unités ou les référentiels de pression.",
-      "Utiliser une donnée pédagogique comme une exigence normative.",
-      "Oublier de consigner les écarts et les validations."
+      "Le régime transitionnel n’est pas couvert par une corrélation unique.",
+      "La rugosité doit être justifiée pour le matériau et l’état du tuyau."
     ],
     "source_ids": [
-      "internal-method",
-      "fed-consolide"
+      "psu-colebrook"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

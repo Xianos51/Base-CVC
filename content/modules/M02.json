@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Thermique",
   "duration_minutes": 60,
+  "introduction": "Calculer les besoins thermiques d’un bâtiment en reliant parois, températures, air et usages.",
   "objectives": [
-    "Analyser une situation EXE liée à résistances et coefficient u.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Calculer résistance, coefficient U et flux de transmission.",
+    "Évaluer les déperditions et les apports avec des hypothèses explicites.",
+    "Estimer les besoins annuels sans confondre estimation et simulation réglementaire."
   ],
   "official_ids": [
     "S8.A-A1",
@@ -39,38 +40,47 @@
     {
       "id": "M02-S1",
       "title": "Résistances et coefficient U",
-      "summary": "Cette séquence replace « Résistances et coefficient U » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-02 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+        "Domaine de validité : Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-02 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Résistances et coefficient U », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-02 : Surface de la paroi = 12 m² ; Résistance superficielle interne = 0,13 m².K/W ; Résistance superficielle externe = 0,04 m².K/W. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT Résultats du vecteur nominal : Résistance totale = 3,47 m².K/W ; Coefficient U = 0,288184 W/(m².K)."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "fed-consolide"
       ]
     },
     {
       "id": "M02-S2",
       "title": "Ponts thermiques",
-      "summary": "Cette séquence replace « Ponts thermiques » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+        "Domaine de validité : Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-03 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Ponts thermiques », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-03 : Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -79,18 +89,23 @@
     {
       "id": "M02-S3",
       "title": "Déperditions par transmission",
-      "summary": "Cette séquence replace « Déperditions par transmission » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier déperditions par transmission et air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-03 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+        "Domaine de validité : Modèle pédagogique en régime permanent. Les hypothèses du projet et les documents contractuels prévalent.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-04 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Déperditions par transmission », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-03 : Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -99,18 +114,23 @@
     {
       "id": "M02-S4",
       "title": "Apports internes et solaires",
-      "summary": "Cette séquence replace « Apports internes et solaires » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+        "Domaine de validité : Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
-      "formula": "Utiliser CALC-05 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Apports internes et solaires », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas une simulation dynamique thermique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-05 : Apports internes = 1500 W ; Apports solaires calculés séparément = 2000 W ; Apport ventilation sensible = 800 W. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -119,18 +139,23 @@
     {
       "id": "M02-S5",
       "title": "Infiltration et ventilation",
-      "summary": "Cette séquence replace « Infiltration et ventilation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+        "Domaine de validité : Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
-      "formula": "Utiliser CALC-06 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Infiltration et ventilation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas une simulation dynamique thermique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-05 : Apports internes = 1500 W ; Apports solaires calculés séparément = 2000 W ; Apport ventilation sensible = 800 W. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -139,18 +164,23 @@
     {
       "id": "M02-S6",
       "title": "DJU et besoins annuels",
-      "summary": "Cette séquence replace « DJU et besoins annuels » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier apports et besoins de froid simplifiés dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-05 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+        "Domaine de validité : Bilan simplifié en régime permanent, pas une simulation dynamique ni un calcul réglementaire.",
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
-      "formula": "Utiliser CALC-07 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « DJU et besoins annuels », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne remplace pas une simulation dynamique thermique.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne remplace pas une simulation dynamique thermique.",
+        "Les apports solaires doivent être calculés avec une méthode adaptée au projet."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-05 : Apports internes = 1500 W ; Apports solaires calculés séparément = 2000 W ; Apport ventilation sensible = 800 W. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge) Saisissez ces valeurs dans CALC-05, puis vérifiez le résultat avec : Qs = (apports_internes + solaires + ventilation_sensible)×(1+marge) ; Ql = ventilation_latente×(1+marge)"
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -159,38 +189,42 @@
     {
       "id": "M02-S7",
       "title": "Confort d’été",
-      "summary": "Cette séquence replace « Confort d’été » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier résistances et coefficient u dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-02 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+        "Domaine de validité : Paroi plane en régime permanent. Les résistances superficielles sont des hypothèses modifiables et non des valeurs réglementaires.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-02 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Confort d’été », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-02 : Surface de la paroi = 12 m² ; Résistance superficielle interne = 0,13 m².K/W ; Résistance superficielle externe = 0,04 m².K/W. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT Résultats du vecteur nominal : Résistance totale = 3,47 m².K/W ; Coefficient U = 0,288184 W/(m².K)."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "fed-consolide"
       ]
     }
   ],
   "examples": [
     {
       "id": "M02-EX1",
-      "title": "Exemple synthétique : Résistances et coefficient U",
-      "statement": "Un dossier pédagogique demande de vérifier résistances et coefficient u avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Résistances et coefficient U",
+      "statement": "Exemple avec CALC-02 : Surface de la paroi = 12 m² ; Résistance superficielle interne = 0,13 m².K/W ; Résistance superficielle externe = 0,04 m².K/W. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "R = Rsi + Rse + ΣR ; U = 1/R ; Φ = A×U×ΔT + ψ×ΔT Résultats du vecteur nominal : Résistance totale = 3,47 m².K/W ; Coefficient U = 0,288184 W/(m².K).",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M02-EX2",
-      "title": "Exemple synthétique : Ponts thermiques",
-      "statement": "Un dossier pédagogique demande de vérifier ponts thermiques avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Ponts thermiques",
+      "statement": "Exemple avec CALC-03 : Surface déperditive = 50 m² ; Coefficient U moyen = 0,5 W/(m².K) ; Écart intérieur extérieur = 20 K. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Φtransmission = (A×U + Σψ)×ΔT ; Φair = Qv/3600×ρ×cp×ΔT Résultats du vecteur nominal : Transmission surfacique = 600 W ; Déperdition par air = 201,2 W.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     }
   ],
   "exercise_ids": [
@@ -207,6 +241,6 @@
     "M02-Q11",
     "M02-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

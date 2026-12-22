@@ -27,9 +27,9 @@
     "prompt": "Rénovation en site occupé, étape 1 : Analyser le CCTP et lister les pièces manquantes. Quel livrable attendez-vous ?",
     "options": [
       "Analyser le CCTP et lister les pièces manquantes.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Établir la matrice des limites de prestation.",
+      "Déclarer les hypothèses et leurs origines.",
+      "Calculer les besoins thermiques pièce par pièce."
     ],
     "correct_index": 0,
     "hints": [
@@ -38,14 +38,14 @@
     ],
     "explanation": "Analyser le CCTP et lister les pièces manquantes. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q02",
@@ -74,26 +74,26 @@
     "difficulty": "découverte",
     "prompt": "Rénovation en site occupé, étape 2 : Établir la matrice des limites de prestation. Quel livrable attendez-vous ?",
     "options": [
+      "Déclarer les hypothèses et leurs origines.",
       "Établir la matrice des limites de prestation.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Calculer les besoins thermiques pièce par pièce.",
+      "Vérifier les débits et les vitesses."
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Établir la matrice des limites de prestation. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q03",
@@ -122,26 +122,26 @@
     "difficulty": "découverte",
     "prompt": "Rénovation en site occupé, étape 3 : Déclarer les hypothèses et leurs origines. Quel livrable attendez-vous ?",
     "options": [
+      "Calculer les besoins thermiques pièce par pièce.",
+      "Vérifier les débits et les vitesses.",
       "Déclarer les hypothèses et leurs origines.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Calculer les pertes de charge du chemin critique."
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Déclarer les hypothèses et leurs origines. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q04",
@@ -170,26 +170,26 @@
     "difficulty": "découverte",
     "prompt": "Rénovation en site occupé, étape 4 : Calculer les besoins thermiques pièce par pièce. Quel livrable attendez-vous ?",
     "options": [
-      "Calculer les besoins thermiques pièce par pièce.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Vérifier les débits et les vitesses.",
+      "Calculer les pertes de charge du chemin critique.",
+      "Comparer deux solutions techniques.",
+      "Calculer les besoins thermiques pièce par pièce."
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Calculer les besoins thermiques pièce par pièce. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q05",
@@ -219,9 +219,9 @@
     "prompt": "Rénovation en site occupé, étape 5 : Vérifier les débits et les vitesses. Quel livrable attendez-vous ?",
     "options": [
       "Vérifier les débits et les vitesses.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Calculer les pertes de charge du chemin critique.",
+      "Comparer deux solutions techniques.",
+      "Sélectionner les équipements sur données fabricant fictives."
     ],
     "correct_index": 0,
     "hints": [
@@ -230,14 +230,14 @@
     ],
     "explanation": "Vérifier les débits et les vitesses. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q06",
@@ -266,26 +266,26 @@
     "difficulty": "découverte",
     "prompt": "Rénovation en site occupé, étape 6 : Calculer les pertes de charge du chemin critique. Quel livrable attendez-vous ?",
     "options": [
+      "Comparer deux solutions techniques.",
       "Calculer les pertes de charge du chemin critique.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Sélectionner les équipements sur données fabricant fictives.",
+      "Produire le schéma de principe."
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Calculer les pertes de charge du chemin critique. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q07",
@@ -314,26 +314,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 7 : Comparer deux solutions techniques. Quel livrable attendez-vous ?",
     "options": [
+      "Sélectionner les équipements sur données fabricant fictives.",
+      "Produire le schéma de principe.",
       "Comparer deux solutions techniques.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Coordonner les réservations."
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Comparer deux solutions techniques. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q08",
@@ -362,26 +362,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 8 : Sélectionner les équipements sur données fabricant fictives. Quel livrable attendez-vous ?",
     "options": [
-      "Sélectionner les équipements sur données fabricant fictives.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Produire le schéma de principe.",
+      "Coordonner les réservations.",
+      "Vérifier les accès de maintenance.",
+      "Sélectionner les équipements sur données fabricant fictives."
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Sélectionner les équipements sur données fabricant fictives. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q09",
@@ -411,9 +411,9 @@
     "prompt": "Rénovation en site occupé, étape 9 : Produire le schéma de principe. Quel livrable attendez-vous ?",
     "options": [
       "Produire le schéma de principe.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Coordonner les réservations.",
+      "Vérifier les accès de maintenance.",
+      "Établir le quantitatif."
     ],
     "correct_index": 0,
     "hints": [
@@ -422,14 +422,14 @@
     ],
     "explanation": "Produire le schéma de principe. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q10",
@@ -458,26 +458,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 10 : Coordonner les réservations. Quel livrable attendez-vous ?",
     "options": [
+      "Vérifier les accès de maintenance.",
       "Coordonner les réservations.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Établir le quantitatif.",
+      "Chiffrer la DPGF pédagogique."
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Coordonner les réservations. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q11",
@@ -506,26 +506,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 11 : Vérifier les accès de maintenance. Quel livrable attendez-vous ?",
     "options": [
+      "Établir le quantitatif.",
+      "Chiffrer la DPGF pédagogique.",
       "Vérifier les accès de maintenance.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Comparer une variante chiffrée."
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Vérifier les accès de maintenance. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q12",
@@ -554,26 +554,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 12 : Établir le quantitatif. Quel livrable attendez-vous ?",
     "options": [
-      "Établir le quantitatif.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Chiffrer la DPGF pédagogique.",
+      "Comparer une variante chiffrée.",
+      "Rédiger la note de calcul.",
+      "Établir le quantitatif."
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Établir le quantitatif. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q13",
@@ -603,9 +603,9 @@
     "prompt": "Rénovation en site occupé, étape 13 : Chiffrer la DPGF pédagogique. Quel livrable attendez-vous ?",
     "options": [
       "Chiffrer la DPGF pédagogique.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Comparer une variante chiffrée.",
+      "Rédiger la note de calcul.",
+      "Préparer la fiche de visa."
     ],
     "correct_index": 0,
     "hints": [
@@ -614,14 +614,14 @@
     ],
     "explanation": "Chiffrer la DPGF pédagogique. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q14",
@@ -650,26 +650,26 @@
     "difficulty": "application",
     "prompt": "Rénovation en site occupé, étape 14 : Comparer une variante chiffrée. Quel livrable attendez-vous ?",
     "options": [
+      "Rédiger la note de calcul.",
       "Comparer une variante chiffrée.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Préparer la fiche de visa.",
+      "Définir les essais et les critères de mesure."
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Comparer une variante chiffrée. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q15",
@@ -698,26 +698,26 @@
     "difficulty": "synthèse",
     "prompt": "Rénovation en site occupé, étape 15 : Rédiger la note de calcul. Quel livrable attendez-vous ?",
     "options": [
+      "Préparer la fiche de visa.",
+      "Définir les essais et les critères de mesure.",
       "Rédiger la note de calcul.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Analyser les incertitudes."
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Rédiger la note de calcul. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q16",
@@ -746,26 +746,26 @@
     "difficulty": "synthèse",
     "prompt": "Rénovation en site occupé, étape 16 : Préparer la fiche de visa. Quel livrable attendez-vous ?",
     "options": [
-      "Préparer la fiche de visa.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Définir les essais et les critères de mesure.",
+      "Analyser les incertitudes.",
+      "Rédiger le rapport d’essais.",
+      "Préparer la fiche de visa."
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Préparer la fiche de visa. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q17",
@@ -795,9 +795,9 @@
     "prompt": "Rénovation en site occupé, étape 17 : Définir les essais et les critères de mesure. Quel livrable attendez-vous ?",
     "options": [
       "Définir les essais et les critères de mesure.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Analyser les incertitudes.",
+      "Rédiger le rapport d’essais.",
+      "Constituer le DOE et les réserves à lever."
     ],
     "correct_index": 0,
     "hints": [
@@ -806,14 +806,14 @@
     ],
     "explanation": "Définir les essais et les critères de mesure. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q18",
@@ -842,26 +842,26 @@
     "difficulty": "synthèse",
     "prompt": "Rénovation en site occupé, étape 18 : Analyser les incertitudes. Quel livrable attendez-vous ?",
     "options": [
+      "Rédiger le rapport d’essais.",
       "Analyser les incertitudes.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Constituer le DOE et les réserves à lever.",
+      "Analyser le CCTP et lister les pièces manquantes."
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Analyser les incertitudes. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q19",
@@ -890,26 +890,26 @@
     "difficulty": "synthèse",
     "prompt": "Rénovation en site occupé, étape 19 : Rédiger le rapport d’essais. Quel livrable attendez-vous ?",
     "options": [
+      "Constituer le DOE et les réserves à lever.",
+      "Analyser le CCTP et lister les pièces manquantes.",
       "Rédiger le rapport d’essais.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Établir la matrice des limites de prestation."
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Rédiger le rapport d’essais. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   },
   {
     "id": "CASE-04-Q20",
@@ -938,25 +938,25 @@
     "difficulty": "synthèse",
     "prompt": "Rénovation en site occupé, étape 20 : Constituer le DOE et les réserves à lever. Quel livrable attendez-vous ?",
     "options": [
-      "Constituer le DOE et les réserves à lever.",
-      "Une conclusion sans hypothèses ni source.",
-      "Une valeur normative inventée pour accélérer le dossier.",
-      "Un choix équipement sans vérification."
+      "Analyser le CCTP et lister les pièces manquantes.",
+      "Établir la matrice des limites de prestation.",
+      "Déclarer les hypothèses et leurs origines.",
+      "Constituer le DOE et les réserves à lever."
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "hints": [
       "Relire le contexte et les contraintes du dossier.",
       "Identifier la preuve attendue à ce stade."
     ],
     "explanation": "Constituer le DOE et les réserves à lever. La correction attendue doit utiliser uniquement les données synthétiques du dossier et signaler les validations restantes.",
     "common_errors": [
-      "Oublier une interface.",
+      "Confondre ce livrable avec une étape voisine.",
       "Présenter une hypothèse comme une exigence.",
-      "Ne pas tracer les écarts."
+      "Ne pas tracer les écarts et les validations."
     ],
     "source_ids": [
       "internal-method"
     ],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-22"
   }
 ]

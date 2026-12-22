@@ -16,9 +16,9 @@ Cette URL est une cible de déploiement, pas une affirmation que la publication 
 
 - installation avec `npm ci` ;
 - lint, typage et validateurs ;
-- 234 tests et seuils de couverture ;
+- 243 tests et seuils de couverture ;
 - audit npm ;
-- build et 27 tests Playwright sur Chromium, Firefox et WebKit.
+- build et 30 tests Playwright sur Chromium, Firefox et WebKit.
 
 `.github/workflows/deploy.yml` répète les contrôles sur `main` et sur déclenchement manuel, puis utilise `configure-pages`, `upload-pages-artifact` et `deploy-pages`. Les actions sont épinglées par SHA complet. Les permissions sont `contents: read`, `pages: write` et `id-token: write`.
 

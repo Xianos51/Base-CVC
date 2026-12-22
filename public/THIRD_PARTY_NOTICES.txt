@@ -1,4 +1,4 @@
-CVC Exécution Academy 1.0.1
+CVC Exécution Academy 1.1.0
 NOTICES TIERCES ET LICENCES
 
 Ce fichier est distribué avec l’application. Les versions exactes sont verrouillées dans package-lock.json.

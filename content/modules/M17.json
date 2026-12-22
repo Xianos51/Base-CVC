@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Qualité",
   "duration_minutes": 60,
+  "introduction": "Organiser le visa, les non-conformités, les essais, la réception et le DOE.",
   "objectives": [
-    "Analyser une situation EXE liée à revue et visa des documents.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Analyser une fiche technique et tracer une réserve.",
+    "Préparer contrôles, essais et réception.",
+    "Constituer un DOE avec les écarts et validations."
   ],
   "official_ids": [
     "T11",
@@ -41,38 +42,46 @@
     {
       "id": "M17-S1",
       "title": "Revue et visa des documents",
-      "summary": "Cette séquence replace « Revue et visa des documents » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Revue et visa des documents », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M17-S2",
       "title": "Fiches techniques et non-conformités",
-      "summary": "Cette séquence replace « Fiches techniques et non-conformités » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+        "Domaine de validité : Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+        "Ne conclut pas à la conformité réglementaire.",
+        "Documenter la méthode métrologique et les incertitudes corrélées le cas échéant."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Fiches techniques et non-conformités », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne conclut pas à la conformité réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne conclut pas à la conformité réglementaire.",
+        "Documenter la méthode métrologique et les incertitudes corrélées le cas échéant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-46 : Capacité ou grandeur mesurée = 98 unité ; Valeur cible contractuelle = 100 unité ; Incertitude instrument = 1,5 ± unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -81,58 +90,68 @@
     {
       "id": "M17-S3",
       "title": "Demandes d’information",
-      "summary": "Cette séquence replace « Demandes d’information » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Demandes d’information », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M17-S4",
       "title": "Contrôles et plans de prévention",
-      "summary": "Cette séquence replace « Contrôles et plans de prévention » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Contrôles et plans de prévention », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M17-S5",
       "title": "Essais et réception",
-      "summary": "Cette séquence replace « Essais et réception » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier incertitude et essais dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-46 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+        "Domaine de validité : Propagation simple pour sources indépendantes, sans coefficient d’élargissement. Le niveau de confiance n’est pas déclaré.",
+        "Ne conclut pas à la conformité réglementaire.",
+        "Documenter la méthode métrologique et les incertitudes corrélées le cas échéant."
       ],
-      "formula": "Utiliser CALC-46 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Essais et réception », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne conclut pas à la conformité réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne conclut pas à la conformité réglementaire.",
+        "Documenter la méthode métrologique et les incertitudes corrélées le cas échéant."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-46 : Capacité ou grandeur mesurée = 98 unité ; Valeur cible contractuelle = 100 unité ; Incertitude instrument = 1,5 ± unité. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -141,20 +160,22 @@
     {
       "id": "M17-S6",
       "title": "OPR, réserves et DOE",
-      "summary": "Cette séquence replace « OPR, réserves et DOE » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « OPR, réserves et DOE », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -162,17 +183,17 @@
   "examples": [
     {
       "id": "M17-EX1",
-      "title": "Exemple synthétique : Revue et visa des documents",
-      "statement": "Un dossier pédagogique demande de vérifier revue et visa des documents avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Revue et visa des documents",
+      "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     },
     {
       "id": "M17-EX2",
-      "title": "Exemple synthétique : Fiches techniques et non-conformités",
-      "statement": "Un dossier pédagogique demande de vérifier fiches techniques et non-conformités avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Fiches techniques et non-conformités",
+      "statement": "Exemple avec CALC-46 : Capacité ou grandeur mesurée = 98 unité ; Valeur cible contractuelle = 100 unité ; Incertitude instrument = 1,5 ± unité. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "u = √(u_instrument²+u_répétabilité²+u_autre²). Conclusion prudente si |mesure-cible| ≤ u. Résultats du vecteur nominal : Incertitude composée quadratique = 1,870829 ± unité ; Écart mesure moins cible = -2 unité.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne conclut pas à la conformité réglementaire."
     }
   ],
   "exercise_ids": [
@@ -189,6 +210,6 @@
     "M17-Q11",
     "M17-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

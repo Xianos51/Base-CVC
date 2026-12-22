@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Économie",
   "duration_minutes": 60,
+  "introduction": "Construire et comparer des quantitatifs, DPGF et offres avec des prix et des périmètres documentés.",
   "objectives": [
-    "Analyser une situation EXE liée à dpgf et bordereaux.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Calculer quantités, main-d’œuvre et totaux.",
+    "Comparer une variante à périmètre identique.",
+    "Identifier les exclusions et hypothèses de prix."
   ],
   "official_ids": [
     "T5",
@@ -42,120 +43,136 @@
     {
       "id": "M16-S1",
       "title": "DPGF et bordereaux",
-      "summary": "Cette séquence replace « DPGF et bordereaux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « DPGF et bordereaux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M16-S2",
       "title": "Unités et ratios de quantité",
-      "summary": "Cette séquence replace « Unités et ratios de quantité » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Unités et ratios de quantité », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M16-S3",
       "title": "Main-d’œuvre et matériel",
-      "summary": "Cette séquence replace « Main-d’œuvre et matériel » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Main-d’œuvre et matériel », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M16-S4",
       "title": "Comparaison des offres",
-      "summary": "Cette séquence replace « Comparaison des offres » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Comparaison des offres », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     },
     {
       "id": "M16-S5",
       "title": "Délais, commandes et avenants",
-      "summary": "Cette séquence replace « Délais, commandes et avenants » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier dpgf et variantes dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-45 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+        "Domaine de validité : Calcul arithmétique DPGF. Prix, unités, frais généraux, marges et taxes à documenter.",
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
-      "formula": "Utiliser CALC-45 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Délais, commandes et avenants », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une estimation de marché sans base de prix validée."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €."
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M16-S6",
       "title": "Coût réel et prévisionnel",
-      "summary": "Cette séquence replace « Coût réel et prévisionnel » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier planning et suivi d’affaire dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-48 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+        "Domaine de validité : Suivi simplifié sans valeur acquise ni chemin critique. Ne remplace pas un outil professionnel de planning.",
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
-      "formula": "Utiliser CALC-48 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Coût réel et prévisionnel », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Interpréter les ratios avec les jalons, le reste à faire et les risques.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Interpréter les ratios avec les jalons, le reste à faire et les risques."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-48 : Charge planifiée = 120 h ; Charge consommée = 135 h ; Avancement planifié = 75 %. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Indicateurs simples : écarts = réel-planifié ; ratio_avancement = réel/planifié ; ratio_coût = réel/prévisionnel Résultats du vecteur nominal : Écart de charge = 15 h ; Écart d’avancement = -10 points de %."
+      },
       "source_ids": [
-        "fed-consolide",
         "internal-method"
       ]
     }
@@ -163,17 +180,17 @@
   "examples": [
     {
       "id": "M16-EX1",
-      "title": "Exemple synthétique : DPGF et bordereaux",
-      "statement": "Un dossier pédagogique demande de vérifier dpgf et bordereaux avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : DPGF et bordereaux",
+      "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée."
     },
     {
       "id": "M16-EX2",
-      "title": "Exemple synthétique : Unités et ratios de quantité",
-      "statement": "Un dossier pédagogique demande de vérifier unités et ratios de quantité avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Unités et ratios de quantité",
+      "statement": "Exemple avec CALC-45 : Quantité = 10 unité ; Prix unitaire fourni = 125 €/unité ; Main-d’œuvre = 8 h. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Base = quantité×PU + heures×taux_horaire + matériel ; écart = variante-base Résultats du vecteur nominal : Total quantité × prix unitaire = 1250 € ; Total main-d’œuvre = 360 €.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une estimation de marché sans base de prix validée."
     }
   ],
   "exercise_ids": [
@@ -190,6 +207,6 @@
     "M16-Q11",
     "M16-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

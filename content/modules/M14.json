@@ -5,10 +5,11 @@
   "status": "essentiel",
   "domain": "Sécurité incendie",
   "duration_minutes": 35,
+  "introduction": "Repérer les interfaces incendie et de désenfumage tout en identifiant les validations qui restent nécessaires.",
   "objectives": [
-    "Analyser une situation EXE liée à compartimentage et reports.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Identifier compartiments, clapets et asservissements.",
+    "Préparer les contrôles et essais avec les lots concernés.",
+    "Reconnaître les limites de compétence et les textes à consulter."
   ],
   "official_ids": [
     "S5.3",
@@ -29,18 +30,23 @@
     {
       "id": "M14-S1",
       "title": "Compartimentage et reports",
-      "summary": "Cette séquence replace « Compartimentage et reports » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+        "Domaine de validité : Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Compartimentage et reports », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-20 : Pression disponible aux branches = 250 Pa ; Résistance branche 1 = 0,02 Pa/(m³/h)² ; Résistance branche 2 = 0,04 Pa/(m³/h)². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -49,38 +55,46 @@
     {
       "id": "M14-S2",
       "title": "Clapets coupe-feu",
-      "summary": "Cette séquence replace « Clapets coupe-feu » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Clapets coupe-feu », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M14-S3",
       "title": "Désenfumage naturel et mécanique",
-      "summary": "Cette séquence replace « Désenfumage naturel et mécanique » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+        "Domaine de validité : Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Désenfumage naturel et mécanique », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-20 : Pression disponible aux branches = 250 Pa ; Résistance branche 1 = 0,02 Pa/(m³/h)² ; Résistance branche 2 = 0,04 Pa/(m³/h)². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -89,38 +103,46 @@
     {
       "id": "M14-S4",
       "title": "Interfaces ERP et habitation",
-      "summary": "Cette séquence replace « Interfaces ERP et habitation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Interfaces ERP et habitation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     },
     {
       "id": "M14-S5",
       "title": "Asservissements et contrôles",
-      "summary": "Cette séquence replace « Asservissements et contrôles » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réseau aéraulique à deux branches dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-20 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+        "Domaine de validité : Outil pédagogique à deux branches. Le réseau réel doit être saisi tronçon par tronçon avec ses raccords.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-20 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Asservissements et contrôles », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-20 : Pression disponible aux branches = 250 Pa ; Résistance branche 1 = 0,02 Pa/(m³/h)² ; Résistance branche 2 = 0,04 Pa/(m³/h)². Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air."
+      },
       "source_ids": [
         "fed-consolide",
         "internal-method"
@@ -129,20 +151,23 @@
     {
       "id": "M14-S6",
       "title": "Limites de compétence et validation",
-      "summary": "Cette séquence replace « Limites de compétence et validation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier réservations et supports dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-44 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+        "Domaine de validité : Registre synthétique. Les charges, espacements et supports doivent provenir de données fabricant sourcées.",
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
-      "formula": "Utiliser CALC-44 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Limites de compétence et validation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis"
+      },
       "source_ids": [
-        "fed-consolide",
+        "user-data",
         "internal-method"
       ]
     }
@@ -150,17 +175,17 @@
   "examples": [
     {
       "id": "M14-EX1",
-      "title": "Exemple synthétique : Compartimentage et reports",
-      "statement": "Un dossier pédagogique demande de vérifier compartimentage et reports avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Compartimentage et reports",
+      "statement": "Exemple avec CALC-20 : Pression disponible aux branches = 250 Pa ; Résistance branche 1 = 0,02 Pa/(m³/h)² ; Résistance branche 2 = 0,04 Pa/(m³/h)². Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air. Saisissez ces valeurs dans CALC-20, puis vérifiez le résultat avec : Modèle quadratique pédagogique identique à CALC-12, appliqué à l’air.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire."
     },
     {
       "id": "M14-EX2",
-      "title": "Exemple synthétique : Clapets coupe-feu",
-      "statement": "Un dossier pédagogique demande de vérifier clapets coupe-feu avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Clapets coupe-feu",
+      "statement": "Exemple avec CALC-44 : Réservations planifiées = 20 nombre ; Réservations validées = 18 nombre ; Conflits de coexistence détectés = 2 nombre. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis Saisissez ces valeurs dans CALC-44, puis vérifiez le résultat avec : Validation = validées/planifiées×100 ; marge = disponible-utilisé ; marge_maintenance = marge-espace_requis",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Le contrôle de coexistence géométrique détaillé reste à réaliser sur les plans."
     }
   ],
   "exercise_ids": [
@@ -170,6 +195,6 @@
     "M14-Q04",
     "M14-Q05"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

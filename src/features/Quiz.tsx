@@ -12,6 +12,12 @@ interface QuizProps {
   onFinished?: (score: number, total: number) => void
 }
 
+interface QuizAnswer {
+  questionId: string
+  selectedText: string
+  correct: boolean
+}
+
 export const Quiz = ({ questions, title = 'Quiz d’application', examDefault = false, onFinished }: QuizProps) => {
   const { setState } = useAppState()
   const [seed, setSeed] = useState(2026)
@@ -21,10 +27,11 @@ export const Quiz = ({ questions, title = 'Quiz d’application', examDefault = 
   const [selected, setSelected] = useState<number | null>(null)
   const [validated, setValidated] = useState(false)
   const [hintCount, setHintCount] = useState(0)
-  const [score, setScore] = useState(0)
-  const [examAnswers, setExamAnswers] = useState<Array<{ questionId: string; correct: boolean }>>([])
+  const [answers, setAnswers] = useState<QuizAnswer[]>([])
+  const [retryIds, setRetryIds] = useState<string[] | null>(null)
   const [finished, setFinished] = useState(false)
-  const ordered = useMemo(() => shuffle(questions, seed + run), [questions, seed, run])
+  const available = useMemo(() => retryIds ? questions.filter(question => retryIds.includes(question.id)) : questions, [questions, retryIds])
+  const ordered = useMemo(() => shuffle(available, seed + run), [available, seed, run])
   const question = ordered[index]
   const optionItems = useMemo(() => question ? shuffle(question.options.map((text, optionIndex) => ({ text, correct: optionIndex === question.correct_index })), seed + run + index * 17) : [], [question, seed, run, index])
 
@@ -32,18 +39,17 @@ export const Quiz = ({ questions, title = 'Quiz d’application', examDefault = 
 
   const validate = () => {
     if (selected === null || validated) return
-    const correct = optionItems[selected].correct
+    const option = optionItems[selected]
+    setAnswers(value => [...value, { questionId: question.id, selectedText: option.text, correct: option.correct }])
     setValidated(true)
-    if (correct) setScore(value => value + 1)
-    if (exam) setExamAnswers(value => [...value, { questionId: question.id, correct }])
-    else setState(previous => recordAnswer(previous, question.id, correct))
+    if (!exam) setState(previous => recordAnswer(previous, question.id, option.correct))
   }
 
   const next = () => {
     if (index + 1 >= ordered.length) {
-      if (exam) setState(previous => examAnswers.reduce((state, answer) => recordAnswer(state, answer.questionId, answer.correct), previous))
+      if (exam) setState(previous => answers.reduce((state, answer) => recordAnswer(state, answer.questionId, answer.correct), previous))
       setFinished(true)
-      onFinished?.(score, ordered.length)
+      onFinished?.(answers.filter(answer => answer.correct).length, ordered.length)
       return
     }
     setIndex(value => value + 1)
@@ -52,33 +58,44 @@ export const Quiz = ({ questions, title = 'Quiz d’application', examDefault = 
     setHintCount(0)
   }
 
-  const restart = () => {
+  const restart = (wrongOnly: boolean) => {
+    setRetryIds(wrongOnly ? answers.filter(answer => !answer.correct).map(answer => answer.questionId) : null)
     setRun(value => value + 1)
     setIndex(0)
     setSelected(null)
     setValidated(false)
     setHintCount(0)
-    setScore(0)
-    setExamAnswers([])
+    setAnswers([])
     setFinished(false)
   }
 
-  if (finished) return (
-    <section className="card quiz-card">
-      <h2>Résultat : {score} / {ordered.length}</h2>
-      <p>Les réussites alimentent votre maîtrise locale et la révision espacée. Les erreurs orientent les rappels ciblés.</p>
-      <button className="button primary" onClick={restart}>Nouvelle variante avec la même graine</button>
-    </section>
-  )
+  if (finished) {
+    const score = answers.filter(answer => answer.correct).length
+    const wrong = ordered.length - score
+    const ratio = ordered.length > 0 ? score / ordered.length : 0
+    const level = ratio >= 0.8 ? 'Acquis' : ratio >= 0.5 ? 'En construction' : 'À revoir'
+    return (
+      <section className="card quiz-card">
+        <h2>Résultat : {score} / {ordered.length}</h2>
+        <p><strong>Niveau de ce quiz : {level}</strong></p>
+        <p>{wrong === 0 ? 'Toutes les réponses sont justes. Ouvrez les corrections pour consolider les méthodes, puis passez à un autre module.' : 'Ouvrez le détail ci-dessous pour comprendre chaque erreur, puis rejouez uniquement les questions ratées.'}</p>
+        <div className="quiz-review">{ordered.map((item, answerIndex) => {
+          const answer = answers.find(value => value.questionId === item.id)
+          return <details key={item.id} className="correction-item"><summary>Question {answerIndex + 1} · {answer?.correct ? 'Réussie' : 'À revoir'}</summary><h3>{item.prompt}</h3><p><strong>Votre réponse :</strong> {answer?.selectedText ?? 'Non répondue'}</p><p><strong>Bonne réponse :</strong> {item.options[item.correct_index]}</p><p><strong>Explication :</strong> {item.explanation}</p></details>
+        })}</div>
+        <div className="button-row">{wrong > 0 && <button className="button primary" onClick={() => restart(true)}>Rejouer les {wrong} question(s) ratée(s)</button>}<button className="button secondary" onClick={() => restart(false)}>Nouvelle variante avec la même graine</button></div>
+      </section>
+    )
+  }
 
   return (
     <section className="card quiz-card" aria-labelledby={`quiz-${question.id}`}>
       <div className="quiz-toolbar">
-        <h2 id={`quiz-${question.id}`}>{title}</h2>
+        <h2 id={`quiz-${question.id}`}>{title}{retryIds ? ' · reprise des erreurs' : ''}</h2>
         <span>Question {index + 1} / {ordered.length}</span>
       </div>
       <div className="quiz-settings">
-        <label>Graine de variante<input type="number" value={seed} onChange={event => { setSeed(Number(event.target.value)); restart() }} disabled={validated} /></label>
+        <label>Graine de variante<input type="number" value={seed} onChange={event => { setSeed(Number(event.target.value)); restart(false) }} disabled={validated} /></label>
         <label className="checkbox-label"><input type="checkbox" checked={exam} onChange={event => setExam(event.target.checked)} disabled={validated || index > 0} /> Mode examen, sans indices ni correction intermédiaire</label>
       </div>
       <progress value={index} max={ordered.length} aria-label="Progression du quiz" />

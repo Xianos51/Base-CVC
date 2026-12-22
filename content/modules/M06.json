@@ -5,10 +5,11 @@
   "status": "approfondi",
   "domain": "Psychrométrie",
   "duration_minutes": 60,
+  "introduction": "Lire et transformer l’air humide avec des bilans de masse et d’énergie, puis vérifier les résultats sur un diagramme.",
   "objectives": [
-    "Analyser une situation EXE liée à propriétés de l’air humide.",
-    "Choisir et justifier une méthode de calcul ou de vérification.",
-    "Tracer les hypothèses, les écarts et les validations nécessaires."
+    "Déterminer humidité, point de rosée et enthalpie.",
+    "Calculer mélange, chauffage, refroidissement et récupération.",
+    "Interpréter une batterie et un diagramme psychrométrique."
   ],
   "official_ids": [
     "S8.A-A4",
@@ -34,198 +35,251 @@
     {
       "id": "M06-S1",
       "title": "Propriétés de l’air humide",
-      "summary": "Cette séquence replace « Propriétés de l’air humide » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+        "Domaine de validité : Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé.",
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
-      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Propriétés de l’air humide », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier la pression et le domaine avant usage.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-24 : Température sèche = 25 °C ; Humidité relative = 50 % ; Pression atmosphérique absolue si altitude = 0 = 101325 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S2",
       "title": "Point de rosée et température humide",
-      "summary": "Cette séquence replace « Point de rosée et température humide » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier propriétés de l’air humide dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-24 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+        "Domaine de validité : Domaine des fonctions PsychroLib et modèle air-vapeur d’eau. La température humide retournée est thermodynamique, pas une température de thermomètre mouillé.",
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
-      "formula": "Utiliser CALC-25 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Point de rosée et température humide », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier la pression et le domaine avant usage.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Vérifier la pression et le domaine avant usage.",
+        "Ne pas confondre température humide thermodynamique, adiabatique et thermomètre mouillé."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-24 : Température sèche = 25 °C ; Humidité relative = 50 % ; Pression atmosphérique absolue si altitude = 0 = 101325 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S3",
       "title": "Mélange de deux flux",
-      "summary": "Cette séquence replace « Mélange de deux flux » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+        "Domaine de validité : Mélange adiabatique sans apport ni retrait d’eau. Chauffage ultérieur à rapport d’humidité constant.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-26 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Mélange de deux flux », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-25 : Débit massique d’air sec 1 = 0,5 kg/s ; Température sèche 1 = 30 °C ; Rapport d’humidité 1 = 0,01 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S4",
       "title": "Chauffage et refroidissement sensible",
-      "summary": "Cette séquence replace « Chauffage et refroidissement sensible » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+        "Domaine de validité : Mélange adiabatique sans apport ni retrait d’eau. Chauffage ultérieur à rapport d’humidité constant.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-27 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Chauffage et refroidissement sensible », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-25 : Débit massique d’air sec 1 = 0,5 kg/s ; Température sèche 1 = 30 °C ; Rapport d’humidité 1 = 0,01 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S5",
       "title": "Refroidissement avec condensation",
-      "summary": "Cette séquence replace « Refroidissement avec condensation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-26 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+        "Domaine de validité : Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
-      "formula": "Utiliser CALC-28 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Refroidissement avec condensation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Détecte la sursaturation et les états incohérents.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-26 : Débit massique d’air sec = 1 kg/s ; Température sèche entrante = 30 °C ; Rapport d’humidité entrant = 0,012 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S6",
       "title": "Batterie froide et facteur de contournement",
-      "summary": "Cette séquence replace « Batterie froide et facteur de contournement » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-26 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+        "Domaine de validité : Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
-      "formula": "Utiliser CALC-29 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Batterie froide et facteur de contournement », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Détecte la sursaturation et les états incohérents.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-26 : Débit massique d’air sec = 1 kg/s ; Température sèche entrante = 30 °C ; Rapport d’humidité entrant = 0,012 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S7",
       "title": "Humidification et bilan de masse",
-      "summary": "Cette séquence replace « Humidification et bilan de masse » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier mélange et processus sur l’air dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-25 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+        "Domaine de validité : Mélange adiabatique sans apport ni retrait d’eau. Chauffage ultérieur à rapport d’humidité constant.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-24 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Humidification et bilan de masse », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-25 : Débit massique d’air sec 1 = 0,5 kg/s ; Température sèche 1 = 30 °C ; Rapport d’humidité 1 = 0,01 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib. Saisissez ces valeurs dans CALC-25, puis vérifiez le résultat avec : Bilans pondérés par les débits d’air sec. Puissance = qm×(h_cible-h_mélange), avec h calculée par PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     },
     {
       "id": "M06-S8",
       "title": "Récupération d’énergie",
-      "summary": "Cette séquence replace « Récupération d’énergie » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier récupération d’énergie dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-28 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+        "Domaine de validité : Efficacités fournies pour les débits et conditions considérés. Pas de courbe fabricant intégrée.",
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
-      "formula": "Utiliser CALC-25 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Récupération d’énergie », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Ne constitue pas une validation réglementaire.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Ne constitue pas une validation réglementaire.",
+        "Faire vérifier les hypothèses et le résultat par un professionnel compétent."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-28 : Débit massique d’air sec neuf = 1 kg/s ; Température air neuf = 5 °C ; Température air extrait = 20 °C. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib. Saisissez ces valeurs dans CALC-28, puis vérifiez le résultat avec : Ts = Te + εs×(Textrait-Te) ; ws = we + εl×(wextrait-we). Bilans avec PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "user-data"
       ]
     },
     {
       "id": "M06-S9",
       "title": "Filtration, givre et régulation",
-      "summary": "Cette séquence replace « Filtration, givre et régulation » dans une décision d’exécution : analyser les données, calculer ou vérifier, puis justifier le choix et ses limites.",
+      "summary": "Calculer et vérifier batterie froide et condensation dans une situation d’études d’exécution. Dans cette séquence, vous apprenez à préparer les données, appliquer CALC-26 et interpréter le résultat.",
       "key_points": [
-        "Identifier les documents et les données d’entrée nécessaires.",
-        "Distinguer valeur normative, fabricant, hypothèse, défaut pédagogique et règle personnelle.",
-        "Relier le résultat à une vérification sur plans, sur site ou lors des essais."
+        "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+        "Domaine de validité : Modèle pédagogique de batterie à surface froide. ADP et BF sont des hypothèses à confrontation avec la sélection fabricant.",
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
-      "formula": "Utiliser CALC-26 avec les unités et le domaine de validité affichés.",
-      "decision": "Pour « Filtration, givre et régulation », consigner la méthode, le résultat, les écarts et la validation attendue.",
+      "formula": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib.",
+      "decision": "Comparez le résultat aux exigences du dossier et vérifiez : Détecte la sursaturation et les états incohérents.",
       "limits": [
-        "Les exemples sont synthétiques et ne remplacent pas les documents du projet.",
-        "Une validation par un professionnel compétent reste nécessaire."
+        "Détecte la sursaturation et les états incohérents.",
+        "Ne remplace pas le profil réel de la batterie."
       ],
+      "example": {
+        "statement": "Exemple avec CALC-26 : Débit massique d’air sec = 1 kg/s ; Température sèche entrante = 30 °C ; Rapport d’humidité entrant = 0,012 kg/kg. Les autres valeurs sont celles par défaut de l’outil.",
+        "solution": "Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib. Saisissez ces valeurs dans CALC-26, puis vérifiez le résultat avec : Modèle à contournement : Ts = ADP + BF×(Te-ADP), ws = wADP + BF×(we-wADP). Bilans sensible, latent et enthalpique avec PsychroLib."
+      },
       "source_ids": [
-        "fed-consolide",
-        "internal-method"
+        "psychrolib",
+        "psychrolib-tests",
+        "mit-psychrometrics"
       ]
     }
   ],
   "examples": [
     {
       "id": "M06-EX1",
-      "title": "Exemple synthétique : Propriétés de l’air humide",
-      "statement": "Un dossier pédagogique demande de vérifier propriétés de l’air humide avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Propriétés de l’air humide",
+      "statement": "Exemple avec CALC-24 : Température sèche = 25 °C ; Humidité relative = 50 % ; Pression atmosphérique absolue si altitude = 0 = 101325 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier la pression et le domaine avant usage."
     },
     {
       "id": "M06-EX2",
-      "title": "Exemple synthétique : Point de rosée et température humide",
-      "statement": "Un dossier pédagogique demande de vérifier point de rosée et température humide avant visa. Les valeurs sont des hypothèses de travail et non des exigences de projet.",
-      "solution": "Lister les entrées et leurs origines, appliquer l’outil associé, vérifier les unités et le domaine, puis rédiger la conclusion et les réserves.",
-      "expected_deliverable": "Note de calcul avec hypothèses, résultat, limite et validation."
+      "title": "Exemple guidé : Point de rosée et température humide",
+      "statement": "Exemple avec CALC-24 : Température sèche = 25 °C ; Humidité relative = 50 % ; Pression atmosphérique absolue si altitude = 0 = 101325 Pa. Les autres valeurs sont celles par défaut de l’outil.",
+      "solution": "PsychroLib 2.5.0, équations ASHRAE 2017 chapitre 1, fonctions GetHumRatioFromRelHum, GetTDewPointFromHumRatio, GetTWetBulbFromHumRatio, GetMoistAirEnthalpy, GetMoistAirVolume, GetMoistAirDensity et GetStandardAtmPressure pour l’altitude Résultats du vecteur nominal : Point de rosée = 13,863973 °C.",
+      "expected_deliverable": "Comparez le résultat aux exigences du dossier et vérifiez : Vérifier la pression et le domaine avant usage."
     }
   ],
   "exercise_ids": [
@@ -242,6 +296,6 @@
     "M06-Q11",
     "M06-Q12"
   ],
-  "reviewed_at": "2026-12-21",
-  "version": "1.0.0"
+  "reviewed_at": "2026-12-22",
+  "version": "1.1.0"
 }

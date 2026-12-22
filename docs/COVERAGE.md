@@ -1,6 +1,6 @@
 # Couverture des contenus
 
-Généré le 2026-12-21 par `npm run validate:content`.
+Généré le 2026-12-22 par `npm run validate:content`.
 
 Total des entrées : **296**.
 
