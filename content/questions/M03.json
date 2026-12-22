@@ -26,19 +26,19 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Débit, diamètre et vitesse » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Un débit de 0,02 m³/s traverse une section de 0,01 m². Avec v = Q / A, quelle est la vitesse ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "2 m/s",
+      "0,002 m/s",
+      "0,2 m/s",
+      "20 m/s"
     ],
     "correct_index": 0,
     "hints": [
       "Revenir aux documents du projet et aux grandeurs physiques.",
       "Chercher quelle vérification permet de passer du calcul à une décision traçable."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Débit, diamètre et vitesse », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "v = 0,02 / 0,01 = 2 m/s. Les m³/s divisés par des m² donnent des m/s.",
     "common_errors": [
       "Mélanger les unités ou les référentiels de pression.",
       "Utiliser une donnée pédagogique comme une exigence normative.",
@@ -77,19 +77,19 @@
     ],
     "domain": "Hydraulique",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Reynolds et régime d’écoulement » du module M03, quelle démarche est la plus défendable ?",
+    "prompt": "Comment convertir un débit de 36 m³/h en m³/s ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "0,01 m³/s",
+      "0,1 m³/s",
+      "1 m³/s",
+      "36 m³/s"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "hints": [
       "Revenir aux documents du projet et aux grandeurs physiques.",
       "Chercher quelle vérification permet de passer du calcul à une décision traçable."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Reynolds et régime d’écoulement », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Une heure contient 3 600 secondes, donc 36 / 3 600 = 0,01 m³/s.",
     "common_errors": [
       "Mélanger les unités ou les référentiels de pression.",
       "Utiliser une donnée pédagogique comme une exigence normative.",

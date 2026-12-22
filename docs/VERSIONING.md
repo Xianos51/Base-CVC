@@ -8,7 +8,7 @@ Le projet utilise une présentation Semantic Versioning :
 - mineur : contenus ou fonctionnalités compatibles ;
 - correctif : correction sans changement d’interface attendue.
 
-La version 1.0.0 correspond au premier noyau complet validé le 21 décembre 2026. Elle ne certifie pas les référentiels réglementaires.
+La version 1.0.0 correspond au premier noyau complet validé le 21 décembre 2026. La version 1.0.1 corrige le diagnostic avec des prérequis dédiés et une option « pas encore étudié ». Elles ne certifient pas les référentiels réglementaires.
 
 Trois versions sont suivies :
 
@@ -54,6 +54,12 @@ Le pied de page affiche version package, date de revue, date de build et commit 
 5. Vérifier les licences, l’absence de secrets et le diff.
 6. Régénérer les icônes avec `npm run generate:icons` si le SVG change, puis tester la mise à jour PWA depuis la version précédente.
 7. Fusionner sur `main`, vérifier le workflow Pages et faire une revue sur le site déployé.
+
+## Journal 1.0.1
+
+- Douze situations de diagnostic dédiées aux prérequis, avec propositions variées et bonnes réponses distribuées.
+- Option « pas encore étudié » compatible avec les exports, imports et recommandations.
+- Contrôles axe et mobile étendus au diagnostic ; 234 tests unitaires et 27 tests E2E.
 
 ## Journal 1.0.0
 

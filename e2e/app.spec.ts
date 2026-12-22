@@ -109,21 +109,28 @@ test('le noyau et un lien profond restent utilisables hors ligne après la premi
 
 test('le diagnostic adapte le second bloc et ne récompense que le premier parcours', async ({ page }) => {
   const questions = await loadQuestions()
-  const answer = async (id: string, correct: boolean) => {
+  const answer = async (id: string, response: boolean | 'not-studied') => {
     const question = questions.get(id)!
     await expect(page.locator('legend')).toHaveText(question.prompt)
-    const choice = correct ? question.correctIndex : (question.correctIndex + 1) % question.optionCount
-    await page.locator('input[name="diagnostic"]').nth(choice).check()
+    if (response === 'not-studied') await page.getByLabel('Je n’ai pas encore étudié cette notion').check()
+    else {
+      const choice = response ? question.correctIndex : (question.correctIndex + 1) % question.optionCount
+      await page.locator('input[name="diagnostic"]').nth(choice).check()
+    }
     await page.getByRole('button', { name: 'Valider et continuer' }).click()
   }
   const initial = ['M00-Q01', 'M02-Q01', 'M03-Q01', 'M06-Q01']
   const remediation = ['M00-Q02', 'M02-Q02', 'M03-Q02', 'M06-Q02']
   const advanced = ['M16-Q08', 'M18-Q08', 'M01-Q08', 'M22-Q08']
   await open(page, '/diagnostic')
-  for (const id of initial) await answer(id, false)
+  await expect(page.locator('input[name="diagnostic"]')).toHaveCount(5)
+  const initialResponses = [false, 'not-studied', false, 'not-studied'] as const
+  for (const [index, id] of initial.entries()) await answer(id, initialResponses[index])
   const remediationDraft = await page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-diagnostic-draft')!))
   expect(remediationDraft.questionIds).toEqual(remediation)
   expect(remediationDraft.adapted).toBe(true)
+  expect(remediationDraft.answers['M02-Q01']).toBe('not_studied')
+  expect(remediationDraft.answers['M06-Q01']).toBe('not_studied')
   for (const id of remediation) await answer(id, true)
   await expect(page.getByRole('heading', { name: 'Votre point de départ recommandé' })).toBeVisible()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-state')!).xp)).toBe(20)
@@ -131,6 +138,7 @@ test('le diagnostic adapte le second bloc et ne récompense que le premier parco
   expect(first.diagnosticCompleted).toBe(true)
   expect(first.badges.filter((badge: string) => badge === 'Diagnostic initial terminé')).toHaveLength(1)
   expect(first.recommendedModules.length).toBeGreaterThan(0)
+  expect(first.recommendedModules).toEqual(expect.arrayContaining(['M02', 'M03', 'M06']))
   expect(await page.evaluate(() => localStorage.getItem('cvc-execution-academy-diagnostic-draft'))).toBeNull()
   await page.getByRole('button', { name: 'Refaire le diagnostic' }).click()
   for (const id of initial) await answer(id, true)
@@ -147,10 +155,10 @@ test('le diagnostic adapte le second bloc et ne récompense que le premier parco
 test('la sauvegarde complète exporte, efface et restaure aussi le brouillon de diagnostic', async ({ page }) => {
   const questions = await loadQuestions()
   await open(page, '/diagnostic')
-  const first = questions.get('M00-Q01')!
-  await page.locator('input[name="diagnostic"]').nth(first.correctIndex).check()
+  await page.getByLabel('Je n’ai pas encore étudié cette notion').check()
   await page.getByRole('button', { name: 'Valider et continuer' }).click()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-diagnostic-draft')!).step)).toBe(1)
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-diagnostic-draft')!).answers['M00-Q01'])).toBe('not_studied')
   await open(page, '/donnees')
   const downloadEvent = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Exporter toutes les données JSON' }).click()
@@ -158,6 +166,7 @@ test('la sauvegarde complète exporte, efface et restaure aussi le brouillon de 
   const path = (await download.path())!
   const backup = JSON.parse(await readFile(path, 'utf8'))
   expect(backup.diagnosticDraft.step).toBe(1)
+  expect(backup.diagnosticDraft.answers['M00-Q01']).toBe('not_studied')
   page.once('dialog', dialog => void dialog.accept())
   await page.getByRole('button', { name: 'Effacer mes données locales' }).click()
   await expect(page.getByRole('status')).toHaveText('Données locales effacées.')
@@ -165,6 +174,7 @@ test('la sauvegarde complète exporte, efface et restaure aussi le brouillon de 
   await page.locator('input[type="file"]').setInputFiles(path)
   await expect(page.getByRole('status')).toHaveText('Sauvegarde importée et validée.')
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-diagnostic-draft')!).step)).toBe(1)
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('cvc-execution-academy-diagnostic-draft')!).answers['M00-Q01'])).toBe('not_studied')
   await open(page, '/diagnostic')
   await expect(page.locator('.quiz-toolbar')).toContainText('Situation 2 sur 4 · bloc 1')
   await expect(page.locator('legend')).toHaveText(questions.get('M02-Q01')!.prompt)
@@ -198,7 +208,7 @@ test('les exports SVG, PNG et CSV du diagramme sont authentiques et conservent l
 })
 
 test('les pages représentatives ne présentent pas de violation axe WCAG A et AA', async ({ page }) => {
-  for (const path of ['/', '/modules/M06', '/calculateurs/CALC-24', '/cas/CASE-01', '/donnees']) {
+  for (const path of ['/', '/diagnostic', '/modules/M06', '/calculateurs/CALC-24', '/cas/CASE-01', '/donnees']) {
     await open(page, path)
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()
     expect(results.violations.map(value => ({ id: value.id, impact: value.impact, nodes: value.nodes.map(node => node.target) })), path).toEqual([])
@@ -207,7 +217,7 @@ test('les pages représentatives ne présentent pas de violation axe WCAG A et A
 
 test('la mise en page mobile ne déborde pas horizontalement', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
-  for (const path of ['/', '/calculateurs/CALC-24', '/cas/CASE-01']) {
+  for (const path of ['/', '/diagnostic', '/calculateurs/CALC-24', '/cas/CASE-01']) {
     await open(page, path)
     const dimensions = await page.evaluate(() => ({ viewport: window.innerWidth, content: document.documentElement.scrollWidth }))
     expect(dimensions.content, path).toBeLessThanOrEqual(dimensions.viewport)

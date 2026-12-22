@@ -18,6 +18,7 @@ Les JSON générés ne sont pas édités manuellement. Les validateurs contrôle
 - `src/domain/common/math.ts` : assertions, nombres finis, Colebrook, graine et formatage.
 - `src/domain/psychrometrics/moistAir.ts` : états d’air humide et processus, avec PsychroLib en SI.
 - `src/domain/controls/pid.ts` : simulation déterministe bornée.
+- `src/domain/diagnostic.ts` : adaptation et recommandations du diagnostic de prérequis.
 - `src/domain/types.ts` : contrats partagés.
 
 Les fonctions de calcul ne modifient pas le stockage et ne dépendent pas du DOM. Elles rejettent les entrées hors bornes, les divisions impossibles et les résultats non finis. Certains résultats indéfinis sont des textes explicites plutôt que `NaN` ou `Infinity`.
@@ -53,4 +54,4 @@ Les données utilisateur ne sont jamais écrites dans ce cache.
 
 ## Stockage versionné
 
-La version 1 de sauvegarde contient XP, thème, diagnostic, recommandations, scénarios, progression, cas terminés, badges et dernière route. La sauvegarde complète ajoute le brouillon de diagnostic, validé avec son étape, ses questions, ses réponses et son indicateur d’adaptation. L’import est limité à 2 Mo et 50 scénarios. Il vérifie les nombres finis, résultats, compteurs, facilités, intervalles, niveaux de maîtrise, dates ISO UTC et routes locales. Les propriétés inconnues sont retirées lors de la reconstruction de l’état. L’effacement tente de retirer les deux clés et signale tout échec dans l’interface.
+La version 1 de sauvegarde contient XP, thème, diagnostic, recommandations, scénarios, progression, cas terminés, badges et dernière route. La sauvegarde complète ajoute le brouillon de diagnostic, validé avec son étape, ses questions, ses réponses booléennes ou « not_studied » et son indicateur d’adaptation. L’import est limité à 2 Mo et 50 scénarios. Il vérifie les nombres finis, résultats, compteurs, facilités, intervalles, niveaux de maîtrise, dates ISO UTC et routes locales. Les propriétés inconnues sont retirées lors de la reconstruction de l’état. L’effacement tente de retirer les deux clés et signale tout échec dans l’interface.

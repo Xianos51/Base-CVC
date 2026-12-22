@@ -13,7 +13,7 @@ Cible : WCAG 2.2 niveau AA. Cette cible ne signifie pas que tous les critères s
 - Contrastes de texte vérifiés par axe sur les pages testées, thèmes clair et sombre disponibles.
 - Respect de `prefers-reduced-motion` et absence d’animation indispensable.
 - Tableaux avec en-têtes portées et conteneur à défilement horizontal plutôt que débordement de page.
-- Mise en page testée à 390 × 844 px sans débordement horizontal sur trois routes.
+- Mise en page testée à 390 × 844 px sans débordement horizontal sur quatre routes.
 - Pied de version à l’écran et dans les styles d’impression.
 - Messages d’erreur et avertissements en texte, sans communication par la seule couleur.
 
@@ -22,12 +22,13 @@ Cible : WCAG 2.2 niveau AA. Cette cible ne signifie pas que tous les critères s
 `e2e/app.spec.ts` exécute axe avec les tags `wcag2a`, `wcag2aa`, `wcag21a`, `wcag21aa` et `wcag22aa` sur :
 
 - le tableau de bord ;
+- le diagnostic de prérequis ;
 - un module ;
 - un calculateur ;
 - une étude de cas ;
 - la page de données locales.
 
-Les 5 pages passent sans violation détectée sur Chromium, Firefox et WebKit au 21 décembre 2026. Le test clavier vérifie aussi le lien d’évitement et la conservation de la route.
+Les 6 pages passent sans violation détectée sur Chromium, Firefox et WebKit au 21 décembre 2026. Le test clavier vérifie aussi le lien d’évitement et la conservation de la route.
 
 ## Contrôles manuels encore requis
 

@@ -20,19 +20,19 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "découverte",
-    "prompt": "En analyse EXE, pour le thème « Propriétés de l’air humide » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Une énergie massique vaut 50 kJ/kg. Que représente le « par kg » ?",
     "options": [
-      "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul.",
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "Par kilomètre parcouru",
+      "Par kilogramme de matière considérée",
+      "Par kelvin d’écart",
+      "Par kilojoule fourni"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "hints": [
       "Revenir aux documents du projet et aux grandeurs physiques.",
       "Chercher quelle vérification permet de passer du calcul à une décision traçable."
     ],
-    "explanation": "Recenser les documents, les hypothèses et les limites de prestation avant tout calcul. Pour « Propriétés de l’air humide », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "Le dénominateur kg indique la masse de référence. Dans un calcul d’air humide, il faut ensuite préciser s’il s’agit d’air sec ou d’air humide.",
     "common_errors": [
       "Mélanger les unités ou les référentiels de pression.",
       "Utiliser une donnée pédagogique comme une exigence normative.",
@@ -65,19 +65,19 @@
     ],
     "domain": "Psychrométrie",
     "difficulty": "découverte",
-    "prompt": "Dans une note de calcul, pour le thème « Point de rosée et température humide » du module M06, quelle démarche est la plus défendable ?",
+    "prompt": "Deux masses de 2 kg et 3 kg sont mélangées. Quelle masse totale utiliser pour rapporter une énergie totale à une énergie massique en kJ/kg ?",
     "options": [
-      "Appliquer une valeur par défaut sans vérifier le dossier ni les unités.",
-      "Expliciter la formule, les unités, le domaine de validité et les hypothèses.",
-      "Choisir un équipement avant d’avoir défini le besoin et les contraintes.",
-      "Conclure à la conformité à partir du seul ordre de grandeur obtenu."
+      "1 kg",
+      "2 kg",
+      "5 kg",
+      "3 kg"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "hints": [
       "Revenir aux documents du projet et aux grandeurs physiques.",
       "Chercher quelle vérification permet de passer du calcul à une décision traçable."
     ],
-    "explanation": "Expliciter la formule, les unités, le domaine de validité et les hypothèses. Pour « Point de rosée et température humide », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.",
+    "explanation": "La masse totale est 2 + 3 = 5 kg. L’énergie massique du mélange est son énergie totale divisée par cette masse de référence.",
     "common_errors": [
       "Mélanger les unités ou les référentiels de pression.",
       "Utiliser une donnée pédagogique comme une exigence normative.",

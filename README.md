@@ -1,6 +1,6 @@
 # CVC Exécution Academy
 
-Application web française de révision et de calcul pédagogique pour les études d’exécution CVC et plomberie. Version 1.0.0, revue le 21 décembre 2026.
+Application web française de révision et de calcul pédagogique pour les études d’exécution CVC et plomberie. Version 1.0.1, revue le 21 décembre 2026.
 
 L’application fonctionne sans compte, sans backend et sans télémétrie. Elle ne valide ni une installation, ni un dossier réglementaire, ni une conformité contractuelle. Ne pas y saisir de données confidentielles de projet.
 
@@ -9,7 +9,7 @@ L’application fonctionne sans compte, sans backend et sans télémétrie. Elle
 - 23 modules M00 à M22 et 48 calculateurs CALC-01 à CALC-48.
 - 333 questions corrigées, 6 études de cas synthétiques de 20 situations et 150 cartes de révision.
 - 296 entrées d’inventaire reliées à un manifeste : 197 `approfondi`, 68 `essentiel`, 26 `repere` et 5 `hors_perimetre`.
-- Diagnostic adaptatif, variantes à graine reproductible, XP, badges et révision espacée locale.
+- Diagnostic de prérequis adaptatif avec option « pas encore étudié », variantes à graine reproductible, XP, badges et révision espacée locale.
 - Exports JSON, CSV, SVG et PNG, impression avec pied de version, thème clair ou sombre.
 - PWA installable selon le navigateur et noyau précaché après une première visite réussie.
 

@@ -210,26 +210,104 @@ const phases = [
   ['En visa ou pendant les essais', 'Comparer le résultat aux exigences du projet, consigner les écarts et faire valider la décision.']
 ]
 const distractors = ['Appliquer une valeur par défaut sans vérifier le dossier ni les unités.', 'Choisir un équipement avant d’avoir défini le besoin et les contraintes.', 'Conclure à la conformité à partir du seul ordre de grandeur obtenu.']
+const diagnosticOverrides = {
+  'M00-Q01': {
+    prompt: 'Un besoin de 2,5 kW doit être saisi en watts. Quelle conversion est exacte ?',
+    options: ['25 W', '250 W', '2 500 W', '25 000 W'],
+    correctIndex: 2,
+    explanation: '1 kW vaut 1 000 W, donc 2,5 kW vaut 2 500 W.'
+  },
+  'M02-Q01': {
+    prompt: 'Une pièce est à 20 °C. Si la température extérieure passe de 0 °C à -5 °C, quel écart entre l’intérieur et l’extérieur faut-il utiliser ?',
+    options: ['5 K', '15 K', '20 K', '25 K'],
+    correctIndex: 3,
+    explanation: 'L’écart passe de 20 − 0 = 20 K à 20 − (−5) = 25 K. Une différence de température en degrés Celsius a la même valeur numérique en kelvins.'
+  },
+  'M03-Q01': {
+    prompt: 'Un débit de 0,02 m³/s traverse une section de 0,01 m². Avec v = Q / A, quelle est la vitesse ?',
+    options: ['2 m/s', '0,002 m/s', '0,2 m/s', '20 m/s'],
+    correctIndex: 0,
+    explanation: 'v = 0,02 / 0,01 = 2 m/s. Les m³/s divisés par des m² donnent des m/s.'
+  },
+  'M06-Q01': {
+    prompt: 'Une énergie massique vaut 50 kJ/kg. Que représente le « par kg » ?',
+    options: ['Par kilomètre parcouru', 'Par kilogramme de matière considérée', 'Par kelvin d’écart', 'Par kilojoule fourni'],
+    correctIndex: 1,
+    explanation: 'Le dénominateur kg indique la masse de référence. Dans un calcul d’air humide, il faut ensuite préciser s’il s’agit d’air sec ou d’air humide.'
+  },
+  'M00-Q02': {
+    prompt: 'Quelle valeur de x satisfait l’équation 4x + 8 = 24 ?',
+    options: ['x = 2', 'x = 4', 'x = 6', 'x = 8'],
+    correctIndex: 1,
+    explanation: '4x = 24 − 8 = 16, donc x = 16 / 4 = 4.'
+  },
+  'M02-Q02': {
+    prompt: 'Une résistance thermique passe de 2 à 3 m²·K/W. Par quel facteur est-elle multipliée ?',
+    options: ['0,5', '2', '3', '1,5'],
+    correctIndex: 3,
+    explanation: 'Le facteur vaut 3 / 2 = 1,5. La résistance a augmenté de 50 %.'
+  },
+  'M03-Q02': {
+    prompt: 'Comment convertir un débit de 36 m³/h en m³/s ?',
+    options: ['0,01 m³/s', '0,1 m³/s', '1 m³/s', '36 m³/s'],
+    correctIndex: 0,
+    explanation: 'Une heure contient 3 600 secondes, donc 36 / 3 600 = 0,01 m³/s.'
+  },
+  'M06-Q02': {
+    prompt: 'Deux masses de 2 kg et 3 kg sont mélangées. Quelle masse totale utiliser pour rapporter une énergie totale à une énergie massique en kJ/kg ?',
+    options: ['1 kg', '2 kg', '5 kg', '3 kg'],
+    correctIndex: 2,
+    explanation: 'La masse totale est 2 + 3 = 5 kg. L’énergie massique du mélange est son énergie totale divisée par cette masse de référence.'
+  },
+  'M16-Q08': {
+    prompt: 'Un budget de 8 000 € augmente de 5 %. Quel est le nouveau budget ?',
+    options: ['8 050 €', '8 400 €', '8 500 €', '40 000 €'],
+    correctIndex: 1,
+    explanation: 'L’augmentation vaut 8 000 × 0,05 = 400 €, donc le nouveau budget est 8 400 €.'
+  },
+  'M18-Q08': {
+    prompt: 'Trois relevés donnent 12, 15 et 18 avec la même unité. Quelle est leur moyenne arithmétique ?',
+    options: ['12', '45', '15', '18'],
+    correctIndex: 2,
+    explanation: 'La somme vaut 45 et le nombre de relevés vaut 3, donc la moyenne est 45 / 3 = 15.'
+  },
+  'M01-Q08': {
+    prompt: 'Une donnée indispensable manque dans le CCTP. Quelle est la première décision traçable ?',
+    options: ['Inventer une valeur prudente', 'Utiliser la valeur d’un autre chantier', 'Choisir l’équipement le plus cher', 'Demander une clarification et consigner la réponse'],
+    correctIndex: 3,
+    explanation: 'Une donnée contractuelle manquante doit faire l’objet d’une demande de clarification. En attendant la réponse, toute hypothèse provisoire doit être identifiée et validée.'
+  },
+  'M22-Q08': {
+    prompt: 'Un calcul donne une puissance en kW alors que le CCTP l’exprime en W. Que faire avant de comparer les valeurs ?',
+    options: ['Convertir dans la même unité et vérifier le domaine de validité', 'Comparer directement les nombres', 'Arrondir le résultat avant de convertir', 'Modifier le CCTP pour correspondre au calcul'],
+    correctIndex: 0,
+    explanation: 'Il faut convertir dans une unité commune, conserver une précision adaptée et vérifier que les deux valeurs décrivent le même domaine et la même grandeur.'
+  }
+}
 const makeQuestion = (module, topic, index) => {
+  const id = `${module.id}-Q${String(index + 1).padStart(2, '0')}`
+  const custom = diagnosticOverrides[id]
   const phase = phases[index % phases.length]
   const correct = phase[1]
   const rotation = index % 4
-  const options = [...distractors]
-  options.splice(rotation, 0, correct)
-  options.length = 4
+  const options = custom ? [...custom.options] : [...distractors]
+  if (!custom) {
+    options.splice(rotation, 0, correct)
+    options.length = 4
+  }
   return {
-    id: `${module.id}-Q${String(index + 1).padStart(2, '0')}`,
+    id,
     module_id: module.id,
     official_ids: module.official,
     calculator_ids: module.calculators,
     case_ids: module.cases,
     domain: module.domain,
     difficulty: index < 3 ? 'découverte' : index < 8 ? 'application' : 'synthèse',
-    prompt: `${phase[0]}, pour le thème « ${topic} » du module ${module.id}, quelle démarche est la plus défendable ?`,
+    prompt: custom?.prompt ?? `${phase[0]}, pour le thème « ${topic} » du module ${module.id}, quelle démarche est la plus défendable ?`,
     options,
-    correct_index: rotation,
+    correct_index: custom?.correctIndex ?? rotation,
     hints: ['Revenir aux documents du projet et aux grandeurs physiques.', 'Chercher quelle vérification permet de passer du calcul à une décision traçable.'],
-    explanation: `${correct} Pour « ${topic} », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.`,
+    explanation: custom?.explanation ?? `${correct} Pour « ${topic} », le résultat doit toujours être relié à une hypothèse, une unité, une limite et une validation.`,
     common_errors: ['Mélanger les unités ou les référentiels de pression.', 'Utiliser une donnée pédagogique comme une exigence normative.', 'Oublier de consigner les écarts et les validations.'],
     source_ids: ['internal-method', 'fed-consolide'],
     reviewed_at: reviewedAt
@@ -348,7 +426,7 @@ await writeJson('content/manifest.json', manifest)
 await writeJson('content/calculators.json', calculators)
 await writeJson('content/questions/index.json', allQuestions.map(question => ({ id: question.id, module_id: question.module_id, case_id: question.case_id ?? null, file: `${question.case_id ?? question.module_id}.json` })))
 await writeJson('content/flashcards.json', flashcards)
-await writeJson('content/meta.json', { content_version: '1.0.0', app_version: packageInfo.version, generated_at: generatedAt, reviewed_at: reviewedAt, next_review_at: '2027-06-21', official_inventory_version: '1.0.0', calculator_registry_version: '1.0.0', coverage_report: 'docs/COVERAGE.md', calculation_validation: 'docs/CALCULATION_VALIDATION.md', no_telemetry: true, storage_version: 1 })
+await writeJson('content/meta.json', { content_version: packageInfo.version, app_version: packageInfo.version, generated_at: generatedAt, reviewed_at: reviewedAt, next_review_at: '2027-06-21', official_inventory_version: '1.0.0', calculator_registry_version: '1.0.0', coverage_report: 'docs/COVERAGE.md', calculation_validation: 'docs/CALCULATION_VALIDATION.md', no_telemetry: true, storage_version: 1 })
 await writeJson('content/regulatory-values.json', [
   { id: 'RV-RE2020-001', value: 'Extension de la RE2020 à plusieurs bâtiments tertiaires et industriels à compter du 1er mai 2026', origin: 'normative', source_id: 're2020', locator: 'Page RE2020, rubrique entrée en vigueur, mise à jour du 18 septembre 2026', effective_date: '2026-05-01', scope: 'Construction neuve, périmètres listés sur la page officielle', reviewed_at: reviewedAt },
   { id: 'RV-EET-001', value: 'Objectifs affichés de réduction de consommation d’énergie finale : -40 % en 2030, -50 % en 2040, -60 % en 2050 par rapport à 2010', origin: 'normative', source_id: 'eet', locator: 'Page Éco Énergie Tertiaire, rubrique Objectifs, mise à jour du 9 septembre 2025', effective_date: '2030-01-01', scope: 'Bâtiments tertiaires concernés par le dispositif', reviewed_at: reviewedAt },
